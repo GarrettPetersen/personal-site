@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-03T17:53:53.398Z",
-  "brief": "Scope the next game’s Steam demand test.",
+  "reviewedAt": "2026-12-04T16:03:02.143Z",
+  "brief": "Set the next game’s demand test.",
   "projects": [
     {
       "id": "marque-and-reprisal",
       "name": "Marque & Reprisal",
       "group": "focus",
       "health": "moving",
-      "stage": "Live · Sailors’ tales",
+      "stage": "Live · Harbours and shipyards",
       "summary": "Build for history and sailing enthusiasts; prioritize long-term play and word of mouth.",
       "next": "Support the current build and confirm the retail Workshop play path.",
       "blocker": "Workshop promotion needs a clean public install and measurable reach.",
       "repo": "GarrettPetersen/polyglobe",
       "url": "https://marque-and-reprisal.com/",
       "activity": {
-        "checkedAt": "2026-12-03T16:16:53.368Z",
-        "lastCommitAt": "2026-12-03T12:57:14Z",
+        "checkedAt": "2026-12-04T16:00:07.734Z",
+        "lastCommitAt": "2026-12-04T15:47:40Z",
         "openPullRequests": 0,
         "openIssues": 0,
         "ci": {
           "status": "completed",
-          "conclusion": "failure",
-          "createdAt": "2026-12-03T13:32:39Z"
+          "conclusion": "success",
+          "createdAt": "2026-12-03T22:01:44Z"
         }
       }
     },
@@ -34,11 +34,11 @@
       "stage": "Selected for a Steam demand test",
       "summary": "A finished trailer and playable opening support a small audience test.",
       "next": "Scope the page, audience, measurement window and wishlist target.",
-      "blocker": "The Steam page scope and owner approval are pending. The workspace transfer is still in progress.",
+      "blocker": "Steam test scope and owner approval are pending. Workspace cutover awaits a clean verification pass.",
       "repo": "GarrettPetersen/subject-and-sovereign",
       "url": "https://subject-and-sovereign.garrett-m-petersen.workers.dev/",
       "activity": {
-        "checkedAt": "2026-12-03T16:16:53.368Z",
+        "checkedAt": "2026-12-04T16:00:07.734Z",
         "lastCommitAt": "2026-11-25T01:05:38Z",
         "openPullRequests": 0,
         "openIssues": 0,
@@ -57,7 +57,7 @@
       "repo": "GarrettPetersen/anime-games",
       "url": null,
       "activity": {
-        "checkedAt": "2026-12-03T16:16:53.368Z",
+        "checkedAt": "2026-12-04T16:00:07.734Z",
         "lastCommitAt": "2026-11-01T12:45:37Z",
         "openPullRequests": 0,
         "openIssues": 0,
@@ -76,11 +76,11 @@
       "stage": "142 nonempty glossary chapters live",
       "summary": "The glossary has 8,865 public person pages across 142 nonempty chapters.",
       "next": "Verify the next chapters live after protected checks and release.",
-      "blocker": "The local disk reserve is below the build threshold. The next chapter revisions still need protected checks.",
+      "blocker": "Local build capacity is below reserve. The next chapter revisions still need protected checks.",
       "repo": "GarrettPetersen/records-of-the-grand-historian",
       "url": "https://24histories.com/progress",
       "activity": {
-        "checkedAt": "2026-12-03T16:16:53.368Z",
+        "checkedAt": "2026-12-04T16:00:07.734Z",
         "lastCommitAt": "2026-12-02T16:01:21Z",
         "openPullRequests": 304,
         "openIssues": 0,
@@ -175,11 +175,11 @@
       "title": "Scope the Subject & Sovereign demand test",
       "owner": "Garrett",
       "priority": "now",
-      "source": "November 30 allocation review, existing trailer and December 3 project check",
+      "source": "November 30 allocation review, existing trailer and December 4 project check",
       "note": "Use the existing trailer to scope one test with historical strategy players. Choose a channel with measurable reach and agree minimum tracked visits and a wishlist goal for seven days after Steam page launch. Allow 30–45 minutes to scope and roughly 3–6 owner hours for preparation and review.",
       "status": "open",
       "due": null,
-      "checkedAt": "2026-12-03T17:53:53.398Z",
+      "checkedAt": "2026-12-04T16:03:02.143Z",
       "completedOn": null,
       "completionKind": null,
       "lane": "active",
@@ -1066,14 +1066,14 @@
       "priority": "now",
       "status": "open",
       "due": null,
-      "checkedAt": "2026-12-03T17:53:53.398Z",
+      "checkedAt": "2026-12-04T16:03:02.143Z",
       "completedOn": null,
       "completionKind": null,
       "lane": "active",
       "title": "Check blockers on the current Steam build",
       "owner": "Release team",
-      "source": "Current Steam defaults, release record and hosted checks",
-      "note": "Check repeatable blockers on full 27108060 and demo 27108096. Chart warnings rose in the opt-in feed. Check build context and whether the warnings describe one recurring issue.",
+      "source": "Current Steam defaults and release records",
+      "note": "Check repeatable launch, save and progression blockers on full 27147681 and demo 27147723. Verify the shipped Windows gray-window fix on an affected configuration when available.",
       "importance": 4,
       "effortMinutes": {
         "min": 10,
@@ -1556,7 +1556,7 @@
     {
       "id": "restore-build-capacity",
       "projectId": null,
-      "checkedAt": "2026-12-03T17:53:53.398Z",
+      "checkedAt": "2026-12-04T16:03:02.143Z",
       "priority": "next",
       "due": null,
       "completedOn": null,
@@ -1572,9 +1572,9 @@
         "max": 30
       },
       "source": "Current disk guard and workspace transfer report",
-      "signal": "The Histories local disk reserve is below its build threshold.",
+      "signal": "The Histories local build reserve is critically low. Workspace cutover is pending.",
       "outcome": "The affected project guard passes before a large local run.",
-      "note": "Histories is below the local disk reserve. The Subject & Sovereign transfer resumed and cutover remains pending. The project teams should recheck capacity before large local builds."
+      "note": "Resolve the Subject & Sovereign copy discrepancies and verify the cutover with the owning team. Recheck the Histories disk guard before large local work."
     },
     {
       "id": "creator-outreach-2026-11-28",
@@ -1678,7 +1678,7 @@
     {
       "id": "marque-workshop-promotion-gate",
       "projectId": "marque-and-reprisal",
-      "checkedAt": "2026-12-03T17:53:53.398Z",
+      "checkedAt": "2026-12-04T16:03:02.143Z",
       "priority": "next",
       "due": null,
       "completedOn": null,
@@ -1686,7 +1686,7 @@
       "title": "Qualify one measurable Workshop promotion",
       "owner": "Release and marketing teams",
       "source": "Full-price sales review and Workshop release",
-      "note": "The public sample is listed. Verify it from subscription through a clean play session on the new full build and confirm one relevant channel with trackable visits.",
+      "note": "The public sample is listed. Verify it from Steam subscription through a clean play session on the new full build and confirm one relevant channel with trackable visits.",
       "status": "open",
       "lane": "waiting"
     },
@@ -1836,7 +1836,7 @@
     {
       "id": "creator-outreach-2026-12-03",
       "projectId": "marque-and-reprisal",
-      "checkedAt": "2026-12-03T17:53:53.398Z",
+      "checkedAt": "2026-12-04T16:03:02.143Z",
       "priority": "next",
       "due": "2026-12-03",
       "completedOn": null,
@@ -1844,9 +1844,9 @@
       "title": "Qualify one naval-game Shorts creator",
       "owner": "Marketing team",
       "source": "Short-form footage and creator research",
-      "note": "Check one creator from the short-form shortlist for recent naval or trade-story coverage, prior contact and a measurable Steam referral path.",
+      "note": "The short-form candidate list is available. A matched placement and referral path still need verification.",
       "status": "open",
-      "lane": "active"
+      "lane": "waiting"
     },
     {
       "id": "conquest-campaigns-release-2026-12-02",
@@ -1889,6 +1889,77 @@
       "source": "Public glossary publication status",
       "note": "Verified 8,865 person pages across 142 nonempty chapters, one more chapter than the previous public snapshot.",
       "status": "done"
+    },
+    {
+      "id": "creator-outreach-2026-12-04",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-04T16:03:02.143Z",
+      "priority": "next",
+      "due": "2026-12-04",
+      "completedOn": null,
+      "completionKind": null,
+      "title": "Match one finished globe Short to a creator",
+      "owner": "Marketing team",
+      "source": "Four finished globe Shorts and creator research",
+      "note": "Check one creator who has covered game simulations for audience fit and prior contacts. Pick one finished clip and identify how the placement could be measured in Steam.",
+      "status": "open",
+      "lane": "active"
+    },
+    {
+      "id": "ship-storage-release-2026-12-03",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-04T16:03:02.143Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "title": "A berth of your own update shipped",
+      "owner": "Release team",
+      "source": "Storefront release record",
+      "note": "The release record confirms full 27128805 and demo 27128847 shipped ship storage and improved wakes.",
+      "status": "done"
+    },
+    {
+      "id": "windows-launch-release-2026-12-03",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-04T16:03:02.143Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "title": "Windows launch and itch demo fixes shipped",
+      "owner": "Release team",
+      "source": "Steam and itch release record",
+      "note": "Full 27132698 and demo 27132706 shipped the Windows gray-window fix. The repaired itch embed reached the title screen. Verification on the affected Windows machine remains pending.",
+      "status": "done"
+    },
+    {
+      "id": "harbours-and-shipyards-release-2026-12-04",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-04T16:03:02.143Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": "2026-12-04",
+      "completionKind": null,
+      "title": "Harbours and shipyards update shipped",
+      "owner": "Release team",
+      "source": "Steam defaults and December 4 release record",
+      "note": "Full 27147681 and demo 27147723 at 184c39c2 are live. The release audit checked docking at 332 ports and future colony sites.",
+      "status": "done"
+    },
+    {
+      "id": "globe-shorts-export-2026-12-03",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-04T16:03:02.143Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": "2026-12-03",
+      "completionKind": null,
+      "title": "Four globe Shorts exported",
+      "owner": "Video team",
+      "source": "Video work handoff and exported files",
+      "note": "Four finished vertical cuts are available for a measured distribution test.",
+      "status": "done"
     }
   ],
   "metrics": [
@@ -1896,27 +1967,27 @@
       "id": "wishlists",
       "projectId": "marque-and-reprisal",
       "label": "Outstanding wishlists",
-      "value": 35452,
+      "value": 35525,
       "note": "Steam lifetime outstanding",
-      "observedAt": "2026-12-03T17:36:39.573Z",
+      "observedAt": "2026-12-04T16:01:26.233Z",
       "total": null
     },
     {
       "id": "wishlist-week",
       "projectId": "marque-and-reprisal",
       "label": "Net wishlists / week",
-      "value": 1015,
-      "note": "Nov 26–Dec 2 · −90% vs. prior week",
-      "observedAt": "2026-12-03T17:36:39.573Z",
+      "value": 947,
+      "note": "Nov 27–Dec 3 · −82% vs. prior week",
+      "observedAt": "2026-12-04T16:01:26.233Z",
       "total": null
     },
     {
       "id": "steam-units",
       "projectId": "marque-and-reprisal",
       "label": "Steam purchases",
-      "value": 3394,
-      "note": "2,738 kept lifetime · 653 player refunds.",
-      "observedAt": "2026-12-03T17:36:39.573Z",
+      "value": 3414,
+      "note": "Package report: 3,416 gross · 2,757 kept.",
+      "observedAt": "2026-12-04T16:01:26.233Z",
       "total": null
     },
     {
@@ -2056,56 +2127,56 @@
     {
       "id": "github",
       "label": "GitHub",
-      "checkedAt": "2026-12-03T16:16:53.368Z",
+      "checkedAt": "2026-12-04T16:00:07.734Z",
       "note": "Default-branch activity, open work and CI. Activity does not measure product progress."
     },
     {
       "id": "email",
       "label": "Project email",
-      "checkedAt": "2026-12-03T17:53:53.398Z",
+      "checkedAt": "2026-12-04T16:03:02.143Z",
       "note": "Reviewed recent project mail. Creative BC remains in review and Steam Deck compatibility remains queued."
     },
     {
       "id": "steam",
       "label": "Steamworks",
-      "checkedAt": "2026-12-03T17:36:39.573Z",
-      "note": "Dec 3: 3,394 purchases, 35,452 outstanding wishlists, US$30,082 net store sales before Valve’s share and 42 minutes median playtime. Dec 2 sold 25 copies at full price."
+      "checkedAt": "2026-12-04T16:01:26.233Z",
+      "note": "Dec 4 app overview: 3,414 purchases, 35,525 outstanding wishlists, US$30,309 net store sales before Valve’s share and 42 minutes median playtime. Dec 3 sold 24 copies at full price."
     },
     {
       "id": "glossary",
       "label": "Published glossary data",
-      "checkedAt": "2026-12-03T16:16:53.368Z",
+      "checkedAt": "2026-12-04T16:00:07.734Z",
       "note": "Published output retains its source date. Separately, 2,051 extracted chapters are intermediate work (source: 2026-12-02 Pacific), not published completion."
     },
     {
       "id": "marketing",
       "label": "M&R Marketing",
-      "checkedAt": "2026-12-03T17:36:39.573Z",
-      "note": "Nov 26–Dec 2 GMT: 20,404 store visits. Steam Home supplied 24.79% and Discovery Queue 6.31%. The Workshop sample is listed. Clean retail playback and a trackable promotion channel remain unverified."
+      "checkedAt": "2026-12-04T16:01:26.233Z",
+      "note": "Nov 27–Dec 3 GMT: 19,355 store visits. Steam Home supplied 23.37% and Discovery Queue 5.30%. Four short clips are ready. Public Workshop playback and a trackable promotion channel remain unverified."
     },
     {
       "id": "histories-coordinator",
       "label": "24 Histories coordinator handoff",
-      "checkedAt": "2026-12-03T17:53:53.398Z",
-      "note": "Live coverage reached 142 nonempty chapters and 8,865 person pages. The local disk reserve failed. Protected validation and publication remain separate steps."
+      "checkedAt": "2026-12-04T16:03:02.143Z",
+      "note": "The public tally remains 142 nonempty chapters and 8,865 person pages. The local disk reserve is critically low. Protected checks and publication remain pending for the next revisions."
     },
     {
       "id": "prototype-strategy",
       "label": "Next-game strategy",
-      "checkedAt": "2026-12-03T17:53:53.398Z",
-      "note": "The owning team reports that the workspace transfer resumed. Cutover and owner approval for the Steam demand test remain pending."
+      "checkedAt": "2026-12-04T16:03:02.143Z",
+      "note": "The full workspace copy was scanned and the latest verification found discrepancies. Cutover is pending. The existing trailer is available to scope a seven-day test."
     },
     {
       "id": "marque-ci",
       "label": "M&R CI rerun",
-      "checkedAt": "2026-12-03T17:53:53.398Z",
-      "note": "Hosted runtime checks failed on later revision c688b6d0. The live 4cc07843 release record documents 11,819 Node tests, 47 frozen-save restores and fresh-profile packaged launch checks."
+      "checkedAt": "2026-12-04T16:03:02.143Z",
+      "note": "The live 184c39c2 release record documents source and smoke gates, 11,843 Node tests, 48 frozen-save restores and macOS packaged launches. The latest hosted success was the separate 52e1a77f website deploy."
     },
     {
       "id": "kdp-publishing",
       "label": "KDP publishing",
-      "checkedAt": "2026-12-03T17:36:39.573Z",
-      "note": "Royalties Estimator across all books, marketplaces and formats: CA$278.12 for Jun 1–Aug 29, CA$246.30 for Aug 30–Nov 27 and CA$9.40 for Nov 28–Dec 3. December currently shows CA$0.00. Detailed export ends Nov 12."
+      "checkedAt": "2026-12-04T16:01:26.233Z",
+      "note": "Royalties Estimator across all books, marketplaces and formats: CA$278.12 for Jun 1–Aug 29, CA$246.30 for Aug 30–Nov 27 and CA$9.40 for Nov 28–Dec 4. December currently shows CA$0.00. Detailed export ends Nov 12."
     },
     {
       "id": "kdp-introductions",
@@ -2140,14 +2211,14 @@
     {
       "id": "marque-telemetry",
       "label": "M&R live telemetry · 24h",
-      "checkedAt": "2026-12-03T16:16:53.368Z",
-      "note": "24h opt-in snapshot at 2026-12-03T16:17:14.517Z: 111 installations, 177 sessions, 0 crash reports and 15 chart warnings. Reports are not distinct bugs. No diagnostic cursor changed."
+      "checkedAt": "2026-12-04T16:00:07.734Z",
+      "note": "24h opt-in snapshot at 2026-12-04T16:00:26.174Z: 163 installations, 253 sessions, 0 crash reports and 2 chart warnings. Reports are not distinct bugs. No diagnostic cursor changed."
     },
     {
       "id": "marque-feedback",
       "label": "M&R remote feedback review",
-      "checkedAt": "2026-12-03T17:53:53.398Z",
-      "note": "Reviewed remote feedback and telemetry notes at c688b6d0. Steam defaults 27108060 and 27108096 are live. Public Workshop playback remains unverified."
+      "checkedAt": "2026-12-04T16:03:02.143Z",
+      "note": "Reviewed remote feedback and telemetry notes at de532f1b. Steam defaults 27147681 and 27147723 are live. A Windows startup fix shipped, with the affected configuration still to verify."
     },
     {
       "id": "supporter-pack",
@@ -2260,8 +2331,8 @@
     {
       "id": "steam-package-returns",
       "label": "Steam package returns",
-      "checkedAt": "2026-12-03T17:36:39.573Z",
-      "note": "Launch week Nov 18–24: 2,965 gross units, 514 player refunds, 535 total returns and 2,430 kept. Dec 3 lifetime package: 3,394 gross units, 653 player refunds, 656 total returns and 2,738 kept. Total returns also include chargebacks, fraud and payment failures."
+      "checkedAt": "2026-12-04T16:01:26.233Z",
+      "note": "Launch week Nov 18–24: 2,965 gross units, 514 player refunds, 535 total returns and 2,430 kept. Dec 4 lifetime package: 3,416 gross units, 656 player refunds, 659 total returns and 2,757 kept. Total returns also include chargebacks, fraud and payment failures."
     }
   ],
   "prototypeStrategy": {
@@ -2273,14 +2344,14 @@
       "id": "kdp",
       "label": "KDP ebooks",
       "projectId": "histories-kdp",
-      "note": "Dec 1–3: CA$0.00 observed · November estimate: CA$47.64.",
+      "note": "Dec 1–4: CA$0.00 observed · November estimate: CA$47.64.",
       "report": {
         "amountCents": 53382,
         "currency": "CAD",
         "periodStart": "2026-06-01",
-        "periodEnd": "2026-12-03",
+        "periodEnd": "2026-12-04",
         "basis": "estimated",
-        "observedAt": "2026-12-03T17:36:39.573Z",
+        "observedAt": "2026-12-04T16:01:26.233Z",
         "source": "KDP Royalties Estimator · all books & marketplaces"
       }
     },
@@ -2288,7 +2359,7 @@
       "id": "steam",
       "label": "Steam · Marque & Reprisal",
       "projectId": "marque-and-reprisal",
-      "note": "US$30,082 net store sales as of Dec 3 before Valve’s share. Publisher earnings pending.",
+      "note": "US$30,309 net store sales as of Dec 4 before Valve’s share. Publisher earnings pending.",
       "report": null
     },
     {
@@ -2507,20 +2578,20 @@
     }
   ],
   "dailyPlan": {
-    "date": "2026-12-03",
-    "checkedAt": "2026-12-03T17:53:53.398Z",
+    "date": "2026-12-04",
+    "checkedAt": "2026-12-04T16:03:02.143Z",
     "taskIds": [
       "prototype-comparison"
     ],
-    "focus": "Use the existing Subject & Sovereign trailer to scope one seven-day Steam wishlist test. Keep M&R on live support until public Workshop playback and a trackable promotion channel are verified.",
-    "basis": "M&R averaged 42 gross purchases per day across seven full-price days. Histories reached 142 glossary chapters, and its local build reserve is below the required floor."
+    "focus": "Set the audience, tracked channel and wishlist target for a seven-day Subject & Sovereign Steam test using the existing trailer. Keep M&R on live support until public Workshop playback and a trackable promotion channel are verified.",
+    "basis": "M&R averaged 49 gross purchases per day in its first four full-price days and 31 in the next four. Subject & Sovereign can scope its test from the existing trailer while workspace verification continues."
   },
   "telemetry": {
-    "observedAt": "2026-12-03T16:17:14.517Z",
+    "observedAt": "2026-12-04T16:00:26.174Z",
     "windowDays": 1,
-    "installations": 111,
-    "sessions": 177,
+    "installations": 163,
+    "sessions": 253,
     "crashReports": 0,
-    "chartWarnings": 15
+    "chartWarnings": 2
   }
 }
