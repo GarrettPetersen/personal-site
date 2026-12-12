@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-11T16:09:11.178Z",
-  "brief": "Scope the wishlist test. Review the finished Book of Jin package.",
+  "reviewedAt": "2026-12-12T16:00:01.967Z",
+  "brief": "Book of Jin is live. Scope the Subject & Sovereign wishlist test.",
   "projects": [
     {
       "id": "marque-and-reprisal",
@@ -10,19 +10,19 @@
       "health": "moving",
       "stage": "Live · Steam Deck Playable",
       "summary": "Build for history and sailing enthusiasts; prioritize long-term play and word of mouth.",
-      "next": "Support the live release and verify Steam Deck gaps. Screen showcase entries with existing assets.",
+      "next": "Check Deck graphics recovery on hardware and screen showcase entries with existing assets.",
       "blocker": "Workshop promotion needs a clean public install and measurable reach.",
       "repo": "GarrettPetersen/polyglobe",
       "url": "https://marque-and-reprisal.com/",
       "activity": {
-        "checkedAt": "2026-12-11T16:04:10.341Z",
-        "lastCommitAt": "2026-12-11T14:13:17Z",
+        "checkedAt": "2026-12-12T15:56:55.160Z",
+        "lastCommitAt": "2026-12-12T03:49:52Z",
         "openPullRequests": 0,
         "openIssues": 0,
         "ci": {
           "status": "completed",
           "conclusion": "failure",
-          "createdAt": "2026-12-11T04:27:58Z"
+          "createdAt": "2026-12-12T04:17:48Z"
         }
       }
     },
@@ -38,7 +38,7 @@
       "repo": "GarrettPetersen/subject-and-sovereign",
       "url": "https://subject-and-sovereign.garrett-m-petersen.workers.dev/",
       "activity": {
-        "checkedAt": "2026-12-11T16:04:10.341Z",
+        "checkedAt": "2026-12-12T15:56:55.160Z",
         "lastCommitAt": "2026-11-25T01:05:38Z",
         "openPullRequests": 0,
         "openIssues": 0,
@@ -57,7 +57,7 @@
       "repo": "GarrettPetersen/anime-games",
       "url": null,
       "activity": {
-        "checkedAt": "2026-12-11T16:04:10.341Z",
+        "checkedAt": "2026-12-12T15:56:55.160Z",
         "lastCommitAt": "2026-11-01T12:45:37Z",
         "openPullRequests": 0,
         "openIssues": 0,
@@ -73,21 +73,21 @@
       "name": "Twenty-Four Histories",
       "group": "secondary",
       "health": "moving",
-      "stage": "168 nonempty glossary chapters live",
-      "summary": "The glossary has 9,970 public person pages across 168 nonempty chapters.",
+      "stage": "178 nonempty glossary chapters live",
+      "summary": "The glossary has 10,447 public person pages across 178 nonempty chapters.",
       "next": "Continue editorial review and verify each new chapter on the public site.",
       "blocker": "Editorial and release checks still gate each chapter.",
       "repo": "GarrettPetersen/records-of-the-grand-historian",
       "url": "https://24histories.com/progress",
       "activity": {
-        "checkedAt": "2026-12-11T16:04:10.341Z",
-        "lastCommitAt": "2026-12-11T15:48:12Z",
-        "openPullRequests": 339,
+        "checkedAt": "2026-12-12T15:56:55.160Z",
+        "lastCommitAt": "2026-12-12T10:36:59Z",
+        "openPullRequests": 346,
         "openIssues": 0,
         "ci": {
-          "status": "in_progress",
-          "conclusion": null,
-          "createdAt": "2026-12-11T15:48:15Z"
+          "status": "completed",
+          "conclusion": "success",
+          "createdAt": "2026-12-12T11:06:43Z"
         }
       }
     },
@@ -95,11 +95,11 @@
       "id": "histories-kdp",
       "name": "24 Histories · KDP ebooks",
       "group": "secondary",
-      "health": "attention",
-      "stage": "4 of 26 live · Book of Jin ready for upload review",
+      "health": "moving",
+      "stage": "5 of 26 works live · Book of Jin published",
       "summary": "Publish all Twenty-Four Histories, Zizhi Tongjian and the Draft History of Qing as Kindle ebooks.",
-      "next": "Review the Book of Jin Kindle listing and prepared files with KDP.",
-      "blocker": "Account-side review is pending. Future books need researched, human-written introductions.",
+      "next": "Compare first-month Book of Jin sales with existing titles before scheduling the next introduction.",
+      "blocker": "Future books need researched, human-written introductions.",
       "repo": null,
       "url": "https://24histories.com/",
       "activity": null
@@ -179,7 +179,7 @@
       "note": "Approve the existing trailer and historical-strategy audience. Set one trackable creator placement, a minimum attributable visit count and a wishlist goal for the first seven days. If reach is below the minimum, try a better channel. Review any weak result at adequate reach before investing further.",
       "status": "open",
       "due": null,
-      "checkedAt": "2026-12-11T16:09:11.178Z",
+      "checkedAt": "2026-12-12T16:00:01.967Z",
       "completedOn": null,
       "completionKind": null,
       "lane": "active",
@@ -1065,14 +1065,14 @@
       "priority": "now",
       "status": "open",
       "due": null,
-      "checkedAt": "2026-12-11T16:09:11.178Z",
+      "checkedAt": "2026-12-12T16:00:01.967Z",
       "completedOn": null,
       "completionKind": null,
       "lane": "active",
       "title": "Check blockers on the current Steam build",
       "owner": "Release team",
-      "source": "December 11 Steam defaults and remote feedback",
-      "note": "Check repeatable launch, save and progression blockers on full 27315726 and demo 27315728. Verify reported Steam Deck exits on the matching retail build.",
+      "source": "December 12 Steam defaults and remote feedback",
+      "note": "Check repeatable launch, save and progression blockers on full 27334360 and demo 27334370. Recheck graphics recovery on a physical Steam Deck before treating the reported resets as resolved.",
       "importance": 4,
       "effortMinutes": {
         "min": 10,
@@ -2202,25 +2202,16 @@
     {
       "id": "jinshu-kdp-upload-review",
       "projectId": "histories-kdp",
-      "checkedAt": "2026-12-11T16:09:11.178Z",
+      "checkedAt": "2026-12-12T15:58:01.688Z",
       "priority": "next",
       "due": null,
-      "completedOn": null,
+      "completedOn": "2026-12-11",
       "completionKind": null,
       "owner": "Garrett",
-      "status": "open",
-      "lane": "active",
-      "title": "Review the Book of Jin for KDP upload",
-      "source": "Verified ebook package and KDP Bookshelf",
-      "note": "Check the listing, cover, and decision to use this edition without a glossary. Set the owner upload and account review step.",
-      "importance": 3,
-      "tone": "gold",
-      "effortMinutes": {
-        "min": 30,
-        "max": 60
-      },
-      "signal": "The Kindle files are ready, with the human-written introduction included.",
-      "outcome": "Owner clears the prepared edition or identifies a specific listing change."
+      "status": "done",
+      "title": "Book of Jin published on Kindle",
+      "source": "KDP Bookshelf and publication confirmation",
+      "note": "The Kindle edition went live December 11. Five of 26 planned works are live."
     },
     {
       "id": "jinshu-kdp-package-2026-12-10",
@@ -2267,17 +2258,17 @@
     {
       "id": "creator-outreach-2026-12-11",
       "projectId": "subject-and-sovereign",
-      "checkedAt": "2026-12-11T16:09:11.178Z",
+      "checkedAt": "2026-12-12T16:00:01.967Z",
       "priority": "next",
       "due": "2026-12-11",
       "completedOn": null,
       "completionKind": null,
       "owner": "Marketing team",
       "status": "open",
-      "lane": "active",
+      "lane": "waiting",
       "title": "Estimate reach for one wishlist-test placement",
       "source": "Historical-strategy comparable and existing trailer",
-      "note": "Use recent comparable uploads from one qualified creator to estimate a range of trackable Steam visits. Check audience fit and organic placement availability before proposing outreach."
+      "note": "A comparable character-roleplay video confirms audience fit. A credible range for tracked Steam visits still needs organic placement or referral evidence."
     },
     {
       "id": "marque-showcase-screen-2027",
@@ -2293,6 +2284,49 @@
       "title": "Screen two earned showcase entries",
       "source": "BIG Festival rules and MGN2027 open call",
       "note": "Check existing localized trailers and demo for BIG Festival and MGN2027. Estimate owner effort and expected reach. Bring only the viable entries forward for approval."
+    },
+    {
+      "id": "creator-outreach-2026-12-12",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-12T16:00:01.967Z",
+      "priority": "next",
+      "due": "2026-12-12",
+      "completedOn": null,
+      "completionKind": null,
+      "owner": "Marketing team",
+      "status": "open",
+      "lane": "active",
+      "title": "Check one creator fit for the fishing Short",
+      "source": "Refreshed short-form export and outreach ledger",
+      "note": "Compare one active naval or sailing creator’s recent clips for topic and audience fit. Check contact history and a trackable link opportunity."
+    },
+    {
+      "id": "deck-graphics-release-2026-12-12",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-12T16:00:01.967Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": "2026-12-11",
+      "completionKind": null,
+      "owner": "Release team",
+      "status": "done",
+      "title": "Steam Deck graphics compatibility mode shipped",
+      "source": "Verified Steam defaults and release changelog",
+      "note": "An optional graphics compatibility mode is live in full 27334360 and demo 27334370. Verify recovery on physical hardware."
+    },
+    {
+      "id": "glossary-178-chapters-2026-12-12",
+      "projectId": "dynastic-histories",
+      "checkedAt": "2026-12-12T16:00:01.967Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "owner": "Histories project",
+      "status": "done",
+      "title": "Glossary reaches 178 chapters",
+      "source": "Public glossary publication status",
+      "note": "Verified 10,447 public person pages, up ten nonempty chapters and 477 people."
     }
   ],
   "metrics": [
@@ -2300,36 +2334,36 @@
       "id": "wishlists",
       "projectId": "marque-and-reprisal",
       "label": "Outstanding wishlists",
-      "value": 36047,
+      "value": 36061,
       "note": "Steam lifetime outstanding",
-      "observedAt": "2026-12-11T16:05:59.683Z",
+      "observedAt": "2026-12-12T15:58:01.688Z",
       "total": null
     },
     {
       "id": "wishlist-week",
       "projectId": "marque-and-reprisal",
       "label": "Net wishlists / week",
-      "value": 523,
-      "note": "Dec 4–10 · −45% vs. prior week",
-      "observedAt": "2026-12-11T16:05:59.683Z",
+      "value": 474,
+      "note": "Dec 5–11 · −48% vs. prior week",
+      "observedAt": "2026-12-12T15:58:01.688Z",
       "total": null
     },
     {
       "id": "steam-units",
       "projectId": "marque-and-reprisal",
       "label": "Steam purchases",
-      "value": 3608,
-      "note": "Package report: 3,609 gross · 2,903 kept.",
-      "observedAt": "2026-12-11T16:05:59.683Z",
+      "value": 3630,
+      "note": "Package report: 3,630 gross · 2,915 kept.",
+      "observedAt": "2026-12-12T15:58:01.688Z",
       "total": null
     },
     {
       "id": "glossary",
       "projectId": "dynastic-histories",
       "label": "Person pages published",
-      "value": 9970,
-      "note": "168 nonempty chapters published.",
-      "observedAt": "2026-12-11T15:22:54.401Z",
+      "value": 10447,
+      "note": "178 nonempty chapters published.",
+      "observedAt": "2026-12-12T10:50:45.620Z",
       "total": null
     }
   ],
@@ -2433,6 +2467,16 @@
       "note": "Showcase entry is under consideration using the localized demo.",
       "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfFYnsc-6XCdjHePjMDrB2p6vDXcofhlorSTQYo7oOfUMJ6NA/viewform",
       "verifiedAt": "2026-12-11T16:09:11.178Z"
+    },
+    {
+      "id": "book-of-jin-kindle-release",
+      "projectId": "histories-kdp",
+      "date": "2026-12-11",
+      "title": "Book of Jin released on Kindle",
+      "kind": "confirmed",
+      "note": "The fifth work in the Kindle catalogue.",
+      "sourceUrl": null,
+      "verifiedAt": "2026-12-12T15:58:01.688Z"
     }
   ],
   "archive": [
@@ -2490,38 +2534,38 @@
     {
       "id": "github",
       "label": "GitHub",
-      "checkedAt": "2026-12-11T16:04:10.341Z",
+      "checkedAt": "2026-12-12T15:56:55.160Z",
       "note": "Default-branch activity, open work and CI. Activity does not measure product progress."
     },
     {
       "id": "email",
       "label": "Project email",
-      "checkedAt": "2026-12-11T16:09:11.178Z",
-      "note": "Checked project mail and one recent creator pitch. No new Creative BC decision or request was found."
+      "checkedAt": "2026-12-12T16:00:01.967Z",
+      "note": "KDP confirmed Book of Jin publication. No matching pending outreach draft or new Creative BC decision was found."
     },
     {
       "id": "steam",
       "label": "Steamworks",
-      "checkedAt": "2026-12-11T16:05:59.683Z",
-      "note": "Dec 11 app overview: 3,608 purchases, 36,047 outstanding wishlists, US$32,233 net store sales before Valve’s share and 44 minutes median playtime. Dec 4–10 recorded 199 full-price purchases."
+      "checkedAt": "2026-12-12T15:58:01.688Z",
+      "note": "Dec 12 app overview: 3,630 purchases, 36,061 outstanding wishlists, US$32,375 net store sales before Valve’s share and 44 minutes median playtime. Dec 5–11 recorded 183 full-price purchases."
     },
     {
       "id": "glossary",
       "label": "Published glossary data",
-      "checkedAt": "2026-12-11T16:04:10.341Z",
-      "note": "Published output retains its source date. Separately, 2,052 extracted chapters are intermediate work (source: 2026-12-11 Pacific), not published completion."
+      "checkedAt": "2026-12-12T15:56:55.160Z",
+      "note": "Published output retains its source date. Separately, 2,052 extracted chapters are intermediate work (source: 2026-12-12 Pacific), not published completion."
     },
     {
       "id": "marketing",
       "label": "M&R Marketing",
-      "checkedAt": "2026-12-11T16:05:59.683Z",
-      "note": "Dec 4–10 GMT: 13,577 store visits. Steam Home supplied 10.51% and Discovery Queue 4.57%. Clean public Workshop playback and trackable promotion reach remain unverified."
+      "checkedAt": "2026-12-12T15:58:01.688Z",
+      "note": "Dec 5–11 GMT: 12,501 store visits. Steam Home supplied 7.72% and Discovery Queue 4.98%. Clean public Workshop playback and trackable promotion reach remain unverified."
     },
     {
       "id": "histories-coordinator",
       "label": "24 Histories coordinator handoff",
-      "checkedAt": "2026-12-11T16:09:11.178Z",
-      "note": "Public status confirms 168 nonempty chapters and 9,970 person pages, up ten chapters and 354 people. Editorial and release validation are ongoing."
+      "checkedAt": "2026-12-12T16:00:01.967Z",
+      "note": "Public status confirms 178 nonempty chapters and 10,447 person pages, up ten chapters and 477 people. Editorial checks continue."
     },
     {
       "id": "prototype-strategy",
@@ -2532,14 +2576,14 @@
     {
       "id": "marque-ci",
       "label": "M&R CI rerun",
-      "checkedAt": "2026-12-11T16:09:11.178Z",
-      "note": "Hosted game/runtime checks failed on the earlier dd7cc28f revision. The release record reports passing packaged checks on live 2c818241. Steamworks confirms the matching defaults."
+      "checkedAt": "2026-12-12T16:00:01.967Z",
+      "note": "Hosted game/runtime checks failed at d6575519. The release team recorded passing packaged checks at shipped 0525f020. Steamworks confirms the matching defaults."
     },
     {
       "id": "kdp-publishing",
       "label": "KDP publishing",
-      "checkedAt": "2026-12-11T16:06:46.207Z",
-      "note": "Royalties Estimator across all books, marketplaces and formats: CA$278.12 for Jun 1–Aug 29, CA$246.30 for Aug 30–Nov 27 and CA$47.87 for Nov 28–Dec 11. December to date: CA$38.47. Detailed export ends Nov 12."
+      "checkedAt": "2026-12-12T15:58:15.479Z",
+      "note": "Royalties Estimator across all books, marketplaces and formats: CA$278.12 for Jun 1–Aug 29, CA$246.30 for Aug 30–Nov 27 and CA$47.80 for Nov 28–Dec 12. December to date: CA$38.40. Detailed export ends Nov 12."
     },
     {
       "id": "kdp-introductions",
@@ -2574,14 +2618,14 @@
     {
       "id": "marque-telemetry",
       "label": "M&R live telemetry · 24h",
-      "checkedAt": "2026-12-11T16:04:10.341Z",
-      "note": "24h opt-in snapshot at 2026-12-11T16:04:28.355Z: 142 installations, 218 sessions, 0 crash reports and 2 chart warnings. Reports are not distinct bugs. No diagnostic cursor changed."
+      "checkedAt": "2026-12-12T15:56:55.160Z",
+      "note": "24h opt-in snapshot at 2026-12-12T15:57:13.742Z: 95 installations, 132 sessions, 0 crash reports and 2 chart warnings. Reports are not distinct bugs. No diagnostic cursor changed."
     },
     {
       "id": "marque-feedback",
       "label": "M&R remote feedback review",
-      "checkedAt": "2026-12-11T16:09:11.178Z",
-      "note": "Reviewed the remote feedback and release records at 275139b5. Steam defaults 27315726 and 27315728 match the shipyard supply release. Steam Deck reports remain in live support."
+      "checkedAt": "2026-12-12T16:00:01.967Z",
+      "note": "Reviewed remote feedback and release records at d6575519. Full 27334360 and demo 27334370 are live. The Deck graphics compatibility mode shipped. Physical Deck verification is pending."
     },
     {
       "id": "supporter-pack",
@@ -2694,14 +2738,14 @@
     {
       "id": "steam-package-returns",
       "label": "Steam package returns",
-      "checkedAt": "2026-12-11T16:05:59.683Z",
-      "note": "Launch week Nov 18–24: 2,965 gross units, 514 player refunds, 535 total returns and 2,430 kept. Dec 11 lifetime package: 3,609 gross units, 703 player refunds, 706 total returns and 2,903 kept. Total returns also include chargebacks, fraud and payment failures."
+      "checkedAt": "2026-12-12T15:58:01.688Z",
+      "note": "Launch week Nov 18–24: 2,965 gross units, 514 player refunds, 535 total returns and 2,430 kept. Dec 12 lifetime package: 3,630 gross units, 712 player refunds, 715 total returns and 2,915 kept. Total returns also include chargebacks, fraud and payment failures."
     },
     {
       "id": "jinshu-kdp-upload-package",
       "label": "Book of Jin Kindle package",
-      "checkedAt": "2026-12-11T16:09:11.178Z",
-      "note": "All 130 chapters and the human-written introduction are in the no-glossary EPUB. Package checksums match and the publishing team reports a clean Kindle Previewer check. Bookshelf still shows four live works."
+      "checkedAt": "2026-12-12T15:58:01.688Z",
+      "note": "KDP Bookshelf lists the Book of Jin Kindle edition live, bringing the catalogue to five works. Revised source files passed technical checks. Storefront file revision remains unverified."
     }
   ],
   "prototypeStrategy": {
@@ -2713,14 +2757,14 @@
       "id": "kdp",
       "label": "KDP ebooks",
       "projectId": "histories-kdp",
-      "note": "Dec 1–11: CA$38.47 estimated · November estimate: CA$47.64.",
+      "note": "Dec 1–12: CA$38.40 estimated · November estimate: CA$47.64.",
       "report": {
-        "amountCents": 57229,
+        "amountCents": 57222,
         "currency": "CAD",
         "periodStart": "2026-06-01",
-        "periodEnd": "2026-12-11",
+        "periodEnd": "2026-12-12",
         "basis": "estimated",
-        "observedAt": "2026-12-11T16:06:46.207Z",
+        "observedAt": "2026-12-12T15:58:15.479Z",
         "source": "KDP Royalties Estimator · all books & marketplaces"
       }
     },
@@ -2728,7 +2772,7 @@
       "id": "steam",
       "label": "Steam · Marque & Reprisal",
       "projectId": "marque-and-reprisal",
-      "note": "US$32,233 net store sales as of Dec 11 before Valve’s share. Publisher earnings pending.",
+      "note": "US$32,375 net store sales as of Dec 12 before Valve’s share. Publisher earnings pending.",
       "report": null
     },
     {
@@ -2788,9 +2832,9 @@
     {
       "id": "kdp-next-book",
       "projectId": "histories-kdp",
-      "name": "KDP · Book of Jin",
+      "name": "KDP · next book",
       "kind": "Earn",
-      "priority": "next",
+      "priority": "later",
       "returnKind": "kdp-history",
       "returnNote": "Historical / title / month · US",
       "demand": {
@@ -2798,32 +2842,32 @@
         "label": "Sales history"
       },
       "delivery": {
-        "level": 3,
-        "label": "Package checked"
+        "level": 2,
+        "label": "Five published titles"
       },
-      "effort": "0.5–1 h",
-      "effortNote": "Listing and files review",
-      "gate": "Clear the finished edition for KDP upload and account review.",
+      "effort": "12–24 h",
+      "effortNote": "Research and human writing",
+      "gate": "Use Book of Jin’s first month and earlier title sales to decide whether to start another introduction.",
       "milestones": [
         {
-          "label": "Your intro",
+          "label": "Book of Jin live",
           "state": "done"
         },
         {
-          "label": "Package",
-          "state": "done"
-        },
-        {
-          "label": "KDP review",
+          "label": "Review sales",
           "state": "next"
         },
         {
-          "label": "Live",
+          "label": "Next intro",
+          "state": "later"
+        },
+        {
+          "label": "Publish",
           "state": "later"
         }
       ],
-      "timing": "After the wishlist-test scope",
-      "effortAssumptions": "Estimate for owner listing and file review. Account and store review time are separate. Future researched introductions still take a provisional 12–24 human hours each."
+      "timing": "After a first month of sales",
+      "effortAssumptions": "Provisional owner hours for researching, writing and revising one introduction. Ebook packaging and retailer review run separately."
     },
     {
       "id": "mobile-feasibility",
@@ -2947,20 +2991,19 @@
     }
   ],
   "dailyPlan": {
-    "date": "2026-12-11",
-    "checkedAt": "2026-12-11T16:09:11.178Z",
+    "date": "2026-12-12",
+    "checkedAt": "2026-12-12T16:00:01.967Z",
     "taskIds": [
-      "prototype-comparison",
-      "jinshu-kdp-upload-review"
+      "prototype-comparison"
     ],
-    "focus": "Use the next owner block to scope one seven-day Subject & Sovereign wishlist test. Then clear the Book of Jin upload review; keep M&R on live support and leave new production behind the demand test.",
-    "basis": "Book of Jin has a complete no-glossary package. M&R averaged 28 gross purchases a day Dec 4–10 versus 49 in its first four full-price days. Workshop promotion still needs verified playback and trackable reach."
+    "focus": "Use the next owner block to scope one seven-day Subject & Sovereign wishlist test with the existing trailer. Keep M&R on live support and let Book of Jin sales inform the next writing commitment.",
+    "basis": "Five Kindle works are live. M&R averaged 26 gross purchases a day Dec 5–11 versus 49 in its first four full-price days. Workshop promotion needs clean public playback and trackable reach."
   },
   "telemetry": {
-    "observedAt": "2026-12-11T16:04:28.355Z",
+    "observedAt": "2026-12-12T15:57:13.742Z",
     "windowDays": 1,
-    "installations": 142,
-    "sessions": 218,
+    "installations": 95,
+    "sessions": 132,
     "crashReports": 0,
     "chartWarnings": 2
   }
