@@ -107,15 +107,16 @@ export function validateDesk(data) {
   required(data.platformExpansion && ["model", "timing", "gates"].every((key) => text(data.platformExpansion[key])), "platform expansion needs its model, tentative timing and release gates");
   for (const field of ["projects", "tasks", "metrics", "events", "archive", "sources"]) required(Array.isArray(data[field]), `${field} must be an array`);
   const ids = new Set();
+  const archivedIds = new Set(data.archive.map(project => project.id));
   for (const project of data.projects) {
-    required(id(project.id) && !ids.has(project.id), "project IDs must be unique slugs");
+    required(id(project.id) && !ids.has(project.id) && !archivedIds.has(project.id), "project IDs must be unique slugs");
     ids.add(project.id);
     required(["focus", "prototype", "secondary"].includes(project.group), `invalid group for ${project.id}`);
     required(["attention", "moving", "exploring"].includes(project.health), `invalid health for ${project.id}`);
     for (const field of ["name", "stage", "summary", "next", "blocker"]) required(text(project[field]), `${project.id} needs ${field}`);
     required(project.url === null || url(project.url), "invalid project URL");
     required(project.repo === null || /^[\w.-]+\/[\w.-]+$/.test(project.repo), "invalid repository");
-    required(project.activity !== undefined && (project.activity !== null || (project.repo === null && project.group === "secondary")), "repository projects need activity evidence");
+    required(project.activity !== undefined && (project.activity !== null || project.repo === null), "repository projects need activity evidence");
   }
   summarizeRevenue(data.revenue);
   for (const stream of data.revenue) required(stream.projectId === null || ids.has(stream.projectId), "unknown revenue project");
@@ -135,7 +136,10 @@ export function validateDesk(data) {
     for (const item of group) {
       required(id(item.id) && !itemIds.has(item.id), "item IDs must be unique slugs within a group");
       itemIds.add(item.id);
-      if (item.projectId) required(ids.has(item.projectId), `unknown project ${item.projectId}`);
+      if (item.projectId) {
+        const archivedTask = group === data.tasks && item.status !== "open" && archivedIds.has(item.projectId);
+        required(ids.has(item.projectId) || archivedTask, `unknown project ${item.projectId}`);
+      }
     }
   }
   for (const task of data.tasks) {

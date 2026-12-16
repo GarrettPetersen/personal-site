@@ -186,6 +186,13 @@ test("invalid references and misleading progress fail before publication", () =>
   const badProject = structuredClone(snapshot);
   badProject.tasks[0].projectId = "missing-project";
   assert.throws(() => validateDesk(badProject), /unknown project/);
+  const archivedTask = structuredClone(snapshot);
+  const task = archivedTask.tasks.find(task => task.status === "open" && !archivedTask.dailyPlan.taskIds.includes(task.id));
+  task.projectId = archivedTask.archive[0].id;
+  assert.throws(() => validateDesk(archivedTask), /unknown project/);
+  task.status = "done";
+  delete task.lane;
+  assert.equal(validateDesk(archivedTask), archivedTask);
   const badMetric = structuredClone(snapshot);
   badMetric.metrics[0].total = 0;
   assert.throws(() => validateDesk(badMetric), /denominator/);

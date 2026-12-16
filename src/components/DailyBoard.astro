@@ -6,7 +6,8 @@ import "../styles/daily.css";
 type DailyTask = (typeof snapshot.tasks)[number] & { effortMinutes: { min: number; max: number }; tone: string; signal: string; outcome: string };
 const picks = dailyTasks(snapshot.tasks, snapshot.dailyPlan) as DailyTask[];
 const complete = snapshot.tasks.filter(task => task.status === 'done').sort((a,b) => (b.completedOn || b.checkedAt).localeCompare(a.completedOn || a.checkedAt));
-const project = (id:string|null) => id === null ? 'Portfolio' : snapshot.projects.find(project => project.id === id)!.name;
+const projectNames = new Map([...snapshot.projects, ...snapshot.archive].map(project => [project.id, project.name]));
+const project = (id:string|null) => id === null ? 'Portfolio' : projectNames.get(id)!;
 ---
 <section class="daily-board" aria-labelledby="daily-title" data-daily-date={snapshot.dailyPlan.date}>
   <aside class="daily-focus" aria-label="Big picture"><span>Big picture</span><p>{snapshot.dailyPlan.focus}</p></aside>

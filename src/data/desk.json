@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-15T16:00:43.545Z",
-  "brief": "Keep the wishlist pilot first. M&R’s startup and voyage updates are live.",
+  "reviewedAt": "2026-12-16T17:16:24.229Z",
+  "brief": "Bombshells 1942 is the next game. Choose the first scenario to show.",
   "projects": [
     {
       "id": "marque-and-reprisal",
@@ -10,84 +10,55 @@
       "health": "moving",
       "stage": "Live · Steam Deck Playable",
       "summary": "Build for history and sailing enthusiasts; prioritize long-term play and word of mouth.",
-      "next": "Verify startup and long-voyage recovery on current builds. Check Winter Sale eligibility Dec 18.",
+      "next": "Verify first-voyage playability on the current build. Check Winter Sale eligibility Dec 18.",
       "blocker": "Workshop promotion needs a clean public install and measurable reach.",
       "repo": "GarrettPetersen/polyglobe",
       "url": "https://marque-and-reprisal.com/",
       "activity": {
-        "checkedAt": "2026-12-15T15:58:28.934Z",
-        "lastCommitAt": "2026-12-15T15:09:39Z",
+        "checkedAt": "2026-12-16T17:09:49.923Z",
+        "lastCommitAt": "2026-12-16T03:01:01Z",
         "openPullRequests": 0,
         "openIssues": 0,
         "ci": {
           "status": "completed",
           "conclusion": "failure",
-          "createdAt": "2026-12-15T08:43:57Z"
+          "createdAt": "2026-12-16T05:04:01Z"
         }
       }
     },
     {
-      "id": "subject-and-sovereign",
-      "name": "Subject & Sovereign",
+      "id": "bombshells-1942",
+      "name": "Bombshells 1942",
       "group": "prototype",
-      "health": "exploring",
-      "stage": "Selected for a Steam demand test",
-      "summary": "A finished trailer and playable opening support a small audience test.",
-      "next": "Approve the seven-day test and verify reach from one historical-strategy creator.",
-      "blocker": "Owner approval and a creator placement with credible reach are pending.",
-      "repo": "GarrettPetersen/subject-and-sovereign",
-      "url": "https://subject-and-sovereign.garrett-m-petersen.workers.dev/",
-      "activity": {
-        "checkedAt": "2026-12-15T15:58:28.934Z",
-        "lastCommitAt": "2026-11-25T01:05:38Z",
-        "openPullRequests": 0,
-        "openIssues": 0,
-        "ci": null
-      }
-    },
-    {
-      "id": "shaolin-london",
-      "name": "Shaolin London",
-      "group": "prototype",
-      "health": "exploring",
-      "stage": "Steam page + trailer test",
-      "summary": "Playable Hong Kong chase and combat studies. The latest local flurry demo shows seven distinct strikes and guarded reactions.",
-      "next": "Finish a compelling chase/combat trailer slice and prepare its Steam page for a wishlist test.",
-      "blocker": "Steam demand is unmeasured. The last hosted prototype run failed its test gate.",
-      "repo": "GarrettPetersen/anime-games",
+      "health": "moving",
+      "stage": "Next game · first playable slice",
+      "summary": "World War II strategy game selected for development.",
+      "next": "Choose one playable scenario for the first trailer and Steam page.",
+      "blocker": "The first scenario, footage and audience test are still being scoped.",
+      "repo": null,
       "url": null,
-      "activity": {
-        "checkedAt": "2026-12-15T15:58:28.934Z",
-        "lastCommitAt": "2026-11-01T12:45:37Z",
-        "openPullRequests": 0,
-        "openIssues": 0,
-        "ci": {
-          "status": "completed",
-          "conclusion": "failure",
-          "createdAt": "2026-11-01T12:45:45Z"
-        }
-      }
+      "activity": null
     },
     {
       "id": "dynastic-histories",
       "name": "Twenty-Four Histories",
       "group": "secondary",
       "health": "moving",
-      "stage": "201 nonempty glossary chapters live",
-      "summary": "The glossary has 11,269 public person pages across 201 nonempty chapters.",
+      "stage": "203 nonempty glossary chapters live",
+      "summary": "The glossary has 11,287 public person pages across 203 nonempty chapters.",
       "next": "Continue editorial review and verify each new chapter on the public site.",
       "blocker": "Editorial and release checks still gate each chapter.",
       "repo": "GarrettPetersen/records-of-the-grand-historian",
       "url": "https://24histories.com/progress",
       "activity": {
-        "checkedAt": "2026-12-15T15:58:28.934Z",
-        "lastCommitAt": "2026-12-15T07:10:39Z",
+        "checkedAt": "2026-12-16T17:09:49.923Z",
+        "lastCommitAt": "2026-12-16T05:13:17Z",
         "openPullRequests": 351,
         "openIssues": 0,
         "ci": {
           "status": "completed",
           "conclusion": "success",
-          "createdAt": "2026-12-15T07:39:52Z"
+          "createdAt": "2026-12-16T05:52:08Z"
         }
       }
     },
@@ -177,12 +148,11 @@
       "priority": "now",
       "source": "November 30 allocation review, existing trailer and December 13 proposal",
       "note": "Use the existing trailer and one Steam UTM link for character-driven historical-strategy players. Proposed seven-day floor: 200 tracked visits. Goal: 10% attributed wishlist adds. Allow the last visits’ 72-hour conversion window before reading results. Below 200, improve reach. With enough visits and weak conversion, revise the pitch. A pass earns one more small test.",
-      "status": "open",
+      "status": "dismissed",
       "due": null,
-      "checkedAt": "2026-12-15T16:00:43.545Z",
+      "checkedAt": "2026-12-16T17:16:24.229Z",
       "completedOn": null,
       "completionKind": null,
-      "lane": "active",
       "importance": 5,
       "tone": "sage",
       "effortMinutes": {
@@ -190,7 +160,8 @@
         "max": 45
       },
       "signal": "One tracked placement can test the trailer’s appeal before a larger commitment.",
-      "outcome": "Approve the audience, traffic floor and wishlist goal. The team validates one placement before launch."
+      "outcome": "Approve the audience, traffic floor and wishlist goal. The team validates one placement before launch.",
+      "dismissedReason": "Owner pivoted to Bombshells 1942 on December 16."
     },
     {
       "id": "grant-submitted",
@@ -359,12 +330,12 @@
       "priority": "later",
       "source": "Owner strategy",
       "note": "After the M&R launch: finish the chase/combat scenes needed for the trailer and Steam page. Measure wishlists before expanding production; revise marketing or choose another game if momentum is weak.",
-      "status": "open",
+      "status": "dismissed",
       "due": null,
-      "checkedAt": "2026-11-12T18:49:29.958Z",
+      "checkedAt": "2026-12-16T17:16:24.229Z",
       "completedOn": null,
       "completionKind": null,
-      "lane": "backburner"
+      "dismissedReason": "Owner pivoted to Bombshells 1942 on December 16."
     },
     {
       "id": "globe-local-prototype-packaged",
@@ -1065,14 +1036,14 @@
       "priority": "now",
       "status": "open",
       "due": null,
-      "checkedAt": "2026-12-15T16:00:43.545Z",
+      "checkedAt": "2026-12-16T17:16:24.229Z",
       "completedOn": null,
       "completionKind": null,
       "lane": "active",
       "title": "Check blockers on the current Steam build",
       "owner": "Release team",
-      "source": "December 15 Steam defaults and remote feedback",
-      "note": "Check startup, save and long-voyage blockers on full 27414124 and demo 27414133. Verify recovery against the reported Windows and Steam Deck cases.",
+      "source": "December 16 Steam defaults and remote feedback",
+      "note": "Check first-voyage playability, saves and shoreline recovery on full 27430648 and demo 27430655. Verify the reported Windows and Steam Deck recovery cases.",
       "importance": 4,
       "effortMinutes": {
         "min": 10,
@@ -1961,7 +1932,7 @@
     {
       "id": "creator-outreach-2026-12-05",
       "projectId": "subject-and-sovereign",
-      "checkedAt": "2026-12-06T16:02:14.051Z",
+      "checkedAt": "2026-12-16T17:16:24.229Z",
       "priority": "next",
       "due": "2026-12-05",
       "completedOn": null,
@@ -1970,8 +1941,8 @@
       "owner": "Marketing team",
       "source": "Seven-day test scope and Steam homepage baseline",
       "note": "A comparable roleplay channel was identified. Independent game coverage and realistic referral reach still need checking.",
-      "status": "open",
-      "lane": "waiting"
+      "status": "dismissed",
+      "dismissedReason": "Owner pivoted to Bombshells 1942 on December 16."
     },
     {
       "id": "smoother-shorelines-release-2026-12-04",
@@ -2018,7 +1989,7 @@
     {
       "id": "creator-outreach-2026-12-06",
       "projectId": "subject-and-sovereign",
-      "checkedAt": "2026-12-07T16:03:54.805Z",
+      "checkedAt": "2026-12-16T17:16:24.229Z",
       "priority": "next",
       "due": "2026-12-06",
       "completedOn": null,
@@ -2027,8 +1998,8 @@
       "owner": "Marketing team",
       "source": "Recent Crusader Kings roleplay coverage",
       "note": "A comparable roleplay channel is identified. Independent-game coverage and realistic reach are still to verify.",
-      "status": "open",
-      "lane": "waiting"
+      "status": "dismissed",
+      "dismissedReason": "Owner pivoted to Bombshells 1942 on December 16."
     },
     {
       "id": "prize-confirmations-release-2026-12-05",
@@ -2258,17 +2229,17 @@
     {
       "id": "creator-outreach-2026-12-11",
       "projectId": "subject-and-sovereign",
-      "checkedAt": "2026-12-12T16:00:01.967Z",
+      "checkedAt": "2026-12-16T17:16:24.229Z",
       "priority": "next",
       "due": "2026-12-11",
       "completedOn": null,
       "completionKind": null,
       "owner": "Marketing team",
-      "status": "open",
-      "lane": "waiting",
+      "status": "dismissed",
       "title": "Estimate reach for one wishlist-test placement",
       "source": "Historical-strategy comparable and existing trailer",
-      "note": "A comparable character-roleplay video confirms audience fit. A credible range for tracked Steam visits still needs organic placement or referral evidence."
+      "note": "A comparable character-roleplay video confirms audience fit. A credible range for tracked Steam visits still needs organic placement or referral evidence.",
+      "dismissedReason": "Owner pivoted to Bombshells 1942 on December 16."
     },
     {
       "id": "marque-showcase-screen-2027",
@@ -2331,17 +2302,17 @@
     {
       "id": "creator-outreach-2026-12-13",
       "projectId": "subject-and-sovereign",
-      "checkedAt": "2026-12-14T16:06:28.275Z",
+      "checkedAt": "2026-12-16T17:16:24.229Z",
       "priority": "next",
       "due": "2026-12-13",
       "completedOn": null,
       "completionKind": null,
       "owner": "Marketing team",
-      "status": "open",
-      "lane": "waiting",
+      "status": "dismissed",
       "title": "Check whether one creator can reach the pilot floor",
       "source": "Historical-strategy previews and proposed 200-visit floor",
-      "note": "One outlet covers early modern indie strategy. Comparable link traffic is unavailable, so reach for the 200-visit pilot remains unverified."
+      "note": "One outlet covers early modern indie strategy. Comparable link traffic is unavailable, so reach for the 200-visit pilot remains unverified.",
+      "dismissedReason": "Owner pivoted to Bombshells 1942 on December 16."
     },
     {
       "id": "shore-recovery-release-2026-12-12",
@@ -2375,16 +2346,16 @@
       "id": "creator-outreach-2026-12-14",
       "projectId": "subject-and-sovereign",
       "priority": "next",
-      "checkedAt": "2026-12-15T16:00:43.545Z",
+      "checkedAt": "2026-12-16T17:16:24.229Z",
       "due": "2026-12-14",
       "completedOn": null,
       "completionKind": null,
       "owner": "Marketing team",
-      "status": "open",
-      "lane": "waiting",
+      "status": "dismissed",
       "title": "Verify one comparable preview’s reach",
       "source": "Public pike-and-shot first look and inbox history",
-      "note": "Check first-week views and link placement on one early modern indie preview. Record whether one similar organic placement could plausibly deliver 200 tracked visits."
+      "note": "Check first-week views and link placement on one early modern indie preview. Record whether one similar organic placement could plausibly deliver 200 tracked visits.",
+      "dismissedReason": "Owner pivoted to Bombshells 1942 on December 16."
     },
     {
       "id": "marque-winter-sale-eligibility",
@@ -2419,13 +2390,13 @@
       "id": "creator-outreach-2026-12-15",
       "projectId": "marque-and-reprisal",
       "priority": "next",
-      "checkedAt": "2026-12-15T16:00:43.545Z",
+      "checkedAt": "2026-12-16T17:16:24.229Z",
       "due": "2026-12-15",
       "completedOn": null,
       "completionKind": null,
       "owner": "Marketing team",
       "status": "open",
-      "lane": "active",
+      "lane": "waiting",
       "title": "Find one organic fit for the ways-to-play Short",
       "source": "Completed gameplay explainer export and comparable coverage",
       "note": "Check one sailing or strategy creator’s coverage for audience fit, previous contact and a measurable Steam link. Use the existing Short if the fit is strong."
@@ -2471,6 +2442,58 @@
       "title": "Glossary passes 200 chapters",
       "source": "Public glossary publication status",
       "note": "Verified 201 nonempty chapters and 11,269 public person pages."
+    },
+    {
+      "id": "creator-outreach-2026-12-16",
+      "projectId": "bombshells-1942",
+      "priority": "next",
+      "checkedAt": "2026-12-16T17:16:24.229Z",
+      "due": "2026-12-16",
+      "completedOn": null,
+      "completionKind": null,
+      "owner": "Marketing team",
+      "status": "open",
+      "lane": "active",
+      "title": "Qualify one WWII strategy creator for the Steam page",
+      "source": "Recent independent historical strategy coverage",
+      "note": "Check one creator’s recent first looks for audience fit and organic Steam link placement. Keep the candidate ready for the trailer."
+    },
+    {
+      "id": "bombshells-first-scenario",
+      "projectId": "bombshells-1942",
+      "priority": "now",
+      "checkedAt": "2026-12-16T17:16:24.229Z",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "owner": "Garrett",
+      "status": "open",
+      "lane": "active",
+      "importance": 5,
+      "tone": "sage",
+      "effortMinutes": {
+        "min": 30,
+        "max": 60
+      },
+      "title": "Choose the first Bombshells 1942 scenario",
+      "source": "December 16 portfolio decision",
+      "note": "Choose one scenario and one player role that show the game’s appeal. Define what the player can do, what a short clip must show and how a small playtest will tell us whether it works.",
+      "signal": "A representative scene gives the Steam page and trailer a concrete player experience to show.",
+      "outcome": "One scenario, footage goal and small playtest agreed."
+    },
+    {
+      "id": "steadier-helm-release-2026-12-16",
+      "projectId": "marque-and-reprisal",
+      "priority": "next",
+      "checkedAt": "2026-12-16T17:16:24.229Z",
+      "due": null,
+      "completedOn": "2026-12-15",
+      "completionKind": null,
+      "owner": "Release team",
+      "status": "done",
+      "title": "A Steadier Helm shipped",
+      "source": "Verified Steam defaults and release changelog",
+      "note": "Shoreline movement and trawling received updates. Full 27430648 and demo 27430655 are live at 3863c1e4."
     }
   ],
   "metrics": [
@@ -2478,36 +2501,36 @@
       "id": "wishlists",
       "projectId": "marque-and-reprisal",
       "label": "Outstanding wishlists",
-      "value": 36206,
+      "value": 36247,
       "note": "Steam lifetime outstanding",
-      "observedAt": "2026-12-15T15:59:26.950Z",
+      "observedAt": "2026-12-16T17:12:13.365Z",
       "total": null
     },
     {
       "id": "wishlist-week",
       "projectId": "marque-and-reprisal",
       "label": "Net wishlists / week",
-      "value": 339,
-      "note": "Dec 8–14 · Prior week +671",
-      "observedAt": "2026-12-15T15:59:26.950Z",
+      "value": 321,
+      "note": "Dec 9–15 · Prior week +661",
+      "observedAt": "2026-12-16T17:12:13.365Z",
       "total": null
     },
     {
       "id": "steam-units",
       "projectId": "marque-and-reprisal",
       "label": "Steam purchases",
-      "value": 3686,
-      "note": "Package report: 3,686 gross · 2,961 kept.",
-      "observedAt": "2026-12-15T15:59:26.950Z",
+      "value": 3709,
+      "note": "Package report: 3,709 gross · 2,979 kept.",
+      "observedAt": "2026-12-16T17:12:13.365Z",
       "total": null
     },
     {
       "id": "glossary",
       "projectId": "dynastic-histories",
       "label": "Person pages published",
-      "value": 11269,
-      "note": "201 nonempty chapters published.",
-      "observedAt": "2026-12-15T07:24:42.553Z",
+      "value": 11287,
+      "note": "203 nonempty chapters published.",
+      "observedAt": "2026-12-16T05:30:12.485Z",
       "total": null
     }
   ],
@@ -2682,62 +2705,76 @@
       "name": "Hilton–Zhao Counterexample",
       "status": "Published",
       "url": "https://github.com/GarrettPetersen/math"
+    },
+    {
+      "id": "subject-and-sovereign",
+      "name": "Subject & Sovereign",
+      "status": "On hold",
+      "url": "https://subject-and-sovereign.garrett-m-petersen.workers.dev/",
+      "description": "English Civil War strategy RPG with a finished trailer and playable opening."
+    },
+    {
+      "id": "shaolin-london",
+      "name": "Shaolin London",
+      "status": "On hold",
+      "url": null,
+      "description": "Action prototype with playable chase and combat studies."
     }
   ],
   "sources": [
     {
       "id": "github",
       "label": "GitHub",
-      "checkedAt": "2026-12-15T15:58:28.934Z",
+      "checkedAt": "2026-12-16T17:09:49.923Z",
       "note": "Default-branch activity, open work and CI. Activity does not measure product progress."
     },
     {
       "id": "email",
       "label": "Project email",
-      "checkedAt": "2026-12-15T16:00:43.545Z",
-      "note": "No new Creative BC decision or clarification request was found. New earned coverage remains unconfirmed."
+      "checkedAt": "2026-12-16T17:16:24.229Z",
+      "note": "No new Creative BC decision, clarification request or confirmed coverage was found."
     },
     {
       "id": "steam",
       "label": "Steamworks",
-      "checkedAt": "2026-12-15T15:59:26.950Z",
-      "note": "Dec 15 app overview: 3,686 purchases, 36,206 outstanding wishlists, US$32,984 net store sales before Valve’s share and 44 minutes median playtime. Dec 8–14 recorded 123 full-price purchases."
+      "checkedAt": "2026-12-16T17:12:13.365Z",
+      "note": "Dec 16 app overview: 3,709 purchases, 36,247 outstanding wishlists, US$33,214 net store sales before Valve’s share and 44 minutes median playtime. Dec 9–15 recorded 127 full-price purchases."
     },
     {
       "id": "glossary",
       "label": "Published glossary data",
-      "checkedAt": "2026-12-15T15:58:28.934Z",
-      "note": "Published output retains its source date. Separately, 2,053 extracted chapters are intermediate work (source: 2026-12-14 Pacific), not published completion."
+      "checkedAt": "2026-12-16T17:09:49.923Z",
+      "note": "Published output retains its source date. Separately, 2,053 extracted chapters are intermediate work (source: 2026-12-15 Pacific), not published completion."
     },
     {
       "id": "marketing",
       "label": "M&R Marketing",
-      "checkedAt": "2026-12-15T15:59:26.950Z",
-      "note": "Dec 8–14 GMT: 15,473 store visits. Steam Home supplied 1.95% and Discovery Queue 3.03%. Clean Workshop playback and trackable promotion reach remain unverified."
+      "checkedAt": "2026-12-16T17:12:13.365Z",
+      "note": "Dec 9–15 GMT: 15,905 store visits. Steam Home supplied 1.70% and Discovery Queue 2.84%. Clean Workshop playback and trackable promotion reach remain unverified."
     },
     {
       "id": "histories-coordinator",
       "label": "24 Histories coordinator handoff",
-      "checkedAt": "2026-12-15T16:00:43.545Z",
-      "note": "Public status confirms 201 nonempty chapters and 11,269 person pages, up two chapters and 79 people. Further chapters await final approval."
+      "checkedAt": "2026-12-16T17:16:24.229Z",
+      "note": "Public status confirms 203 nonempty glossary chapters and 11,287 person pages. Yuan Shi 071 is published. Further chapters await final approval."
     },
     {
       "id": "prototype-strategy",
       "label": "Next-game strategy",
-      "checkedAt": "2026-12-13T16:06:09.208Z",
-      "note": "The existing trailer is available. Proposed seven-day pilot: 200 Steam-tracked visits and 10% attributed wishlist conversion. Approval and credible creator reach are pending."
+      "checkedAt": "2026-12-16T17:16:24.229Z",
+      "note": "The owner selected Bombshells 1942 on December 16. Scope one representative playable scenario and use it to prepare the Steam page and trailer. Set the audience and wishlist test when the footage and reachable channel are clear."
     },
     {
       "id": "marque-ci",
       "label": "M&R CI rerun",
-      "checkedAt": "2026-12-15T16:00:43.545Z",
-      "note": "Hosted game/runtime checks failed at earlier 9e18a2ba. The release team recorded passing packaged checks and native macOS launches on live 422e752c. Windows and Linux native launches were outside those checks."
+      "checkedAt": "2026-12-16T17:16:24.229Z",
+      "note": "Hosted game/runtime checks failed at daa1009d. The release team recorded passing packaged checks at shipped 3863c1e4. Steamworks confirms the matching defaults."
     },
     {
       "id": "kdp-publishing",
       "label": "KDP publishing",
-      "checkedAt": "2026-12-15T15:59:34.356Z",
-      "note": "Royalties Estimator across all books, marketplaces and formats: CA$278.12 for Jun 1–Aug 29, CA$246.30 for Aug 30–Nov 27 and CA$57.60 for Nov 28–Dec 15. December to date: CA$48.20. Detailed export ends Nov 12."
+      "checkedAt": "2026-12-16T17:12:39.426Z",
+      "note": "Royalties Estimator across all books, marketplaces and formats: CA$278.12 for Jun 1–Aug 29, CA$246.30 for Aug 30–Nov 27 and CA$96.09 for Nov 28–Dec 16. December to date: CA$86.69. Detailed export ends Nov 12."
     },
     {
       "id": "kdp-introductions",
@@ -2772,14 +2809,14 @@
     {
       "id": "marque-telemetry",
       "label": "M&R live telemetry · 24h",
-      "checkedAt": "2026-12-15T15:58:28.934Z",
-      "note": "24h opt-in snapshot at 2026-12-15T15:58:47.676Z: 92 installations, 235 sessions, 0 crash reports and 2 chart warnings. Reports are not distinct bugs. No diagnostic cursor changed."
+      "checkedAt": "2026-12-16T17:09:49.923Z",
+      "note": "24h opt-in snapshot at 2026-12-16T17:10:08.736Z: 94 installations, 128 sessions, 0 crash reports and 3 chart warnings. Reports are not distinct bugs. No diagnostic cursor changed."
     },
     {
       "id": "marque-feedback",
       "label": "M&R remote feedback review",
-      "checkedAt": "2026-12-15T16:00:43.545Z",
-      "note": "Remote release and feedback records checked at 340d2ef7. Steam full 27414124 and demo 27414133 match Lighter Voyages. Native Windows renderer recovery and physical Steam Deck recovery remain unverified."
+      "checkedAt": "2026-12-16T17:16:24.229Z",
+      "note": "Remote release and feedback records checked at daa1009d. Full 27430648 and demo 27430655 match A Steadier Helm. Windows renderer and physical Steam Deck recovery remain unverified."
     },
     {
       "id": "supporter-pack",
@@ -2892,8 +2929,8 @@
     {
       "id": "steam-package-returns",
       "label": "Steam package returns",
-      "checkedAt": "2026-12-15T15:59:26.950Z",
-      "note": "Launch week Nov 18–24: 2,965 gross units, 514 player refunds, 535 total returns and 2,430 kept. Dec 15 lifetime package: 3,686 gross units, 722 player refunds, 725 total returns and 2,961 kept. Total returns also include chargebacks, fraud and payment failures."
+      "checkedAt": "2026-12-16T17:12:13.365Z",
+      "note": "Launch week Nov 18–24: 2,965 gross units, 514 player refunds, 535 total returns and 2,430 kept. Dec 16 lifetime package: 3,709 gross units, 727 player refunds, 730 total returns and 2,979 kept. Total returns also include chargebacks, fraud and payment failures."
     },
     {
       "id": "jinshu-kdp-upload-package",
@@ -2909,22 +2946,22 @@
     }
   ],
   "prototypeStrategy": {
-    "approach": "For paid Steam games, page and trailer first. Build only enough for polished footage, including staged prototype scenes.",
-    "decision": "Test wishlist momentum before full production; if it stalls, change the marketing approach or move on."
+    "approach": "For Bombshells 1942, build one representative playable scenario for the Steam page and trailer.",
+    "decision": "Use measured audience response and wishlist growth to size the next production commitment."
   },
   "revenue": [
     {
       "id": "kdp",
       "label": "KDP ebooks",
       "projectId": "histories-kdp",
-      "note": "Dec 1–15: CA$48.20 estimated · November estimate: CA$47.64.",
+      "note": "Dec 1–16: CA$86.69 estimated · November estimate: CA$47.64.",
       "report": {
-        "amountCents": 58202,
+        "amountCents": 62051,
         "currency": "CAD",
         "periodStart": "2026-06-01",
-        "periodEnd": "2026-12-15",
+        "periodEnd": "2026-12-16",
         "basis": "estimated",
-        "observedAt": "2026-12-15T15:59:34.356Z",
+        "observedAt": "2026-12-16T17:12:39.426Z",
         "source": "KDP Royalties Estimator · all books & marketplaces"
       }
     },
@@ -2932,7 +2969,7 @@
       "id": "steam",
       "label": "Steam · Marque & Reprisal",
       "projectId": "marque-and-reprisal",
-      "note": "US$32,984 net store sales as of Dec 15 before Valve’s share. Publisher earnings pending.",
+      "note": "US$33,214 net store sales as of Dec 16 before Valve’s share. Publisher earnings pending.",
       "report": null
     },
     {
@@ -3070,101 +3107,61 @@
       "effortAssumptions": "AI builds the prototypes; you test devices and review results. Full ports: very roughly 20–50 hands-on hours if feasible."
     },
     {
-      "id": "subject-demand-test",
-      "projectId": "subject-and-sovereign",
-      "name": "Subject & Sovereign",
+      "id": "bombshells-first-slice",
+      "projectId": "bombshells-1942",
+      "name": "Bombshells 1942",
       "kind": "Learn",
       "priority": "now",
       "returnKind": "unknown",
-      "returnNote": "Page test first",
-      "demand": {
-        "level": 0,
-        "label": "Untested"
-      },
-      "delivery": {
-        "level": 2,
-        "label": "Trailer and playable opening"
-      },
-      "effort": "3–6 h",
-      "effortNote": "Page + test setup",
-      "gate": "Approve the seven-day pilot. Verify one historical-strategy placement can plausibly reach the proposed 200 Steam-tracked visits.",
-      "milestones": [
-        {
-          "label": "Trailer cut",
-          "state": "done"
-        },
-        {
-          "label": "Steam page",
-          "state": "next"
-        },
-        {
-          "label": "Demand test",
-          "state": "later"
-        },
-        {
-          "label": "Production",
-          "state": "later"
-        }
-      ],
-      "timing": "Next owner block",
-      "effortAssumptions": "Rough owner time for page decisions, human wording and review using the existing cut. Steam review is separate."
-    },
-    {
-      "id": "shaolin-demand-test",
-      "projectId": "shaolin-london",
-      "name": "Shaolin London",
-      "kind": "Learn",
-      "priority": "later",
-      "returnKind": "unknown",
-      "returnNote": "Page test first",
+      "returnNote": "Steam demand unmeasured",
       "demand": {
         "level": 0,
         "label": "Untested"
       },
       "delivery": {
         "level": 1,
-        "label": "Prototype"
+        "label": "Project selected"
       },
-      "effort": "8–16 h",
-      "effortNote": "Page + trailer",
-      "gate": "Launch page/trailer; test wishlist momentum.",
+      "effort": "0.5–1 h",
+      "effortNote": "Pick the first scenario",
+      "gate": "Choose one playable scenario that shows the game’s appeal and can supply representative trailer footage.",
       "milestones": [
         {
-          "label": "Prototype",
+          "label": "Project picked",
           "state": "done"
         },
         {
-          "label": "Page/trailer",
+          "label": "Playable slice",
           "state": "next"
+        },
+        {
+          "label": "Steam page and trailer",
+          "state": "later"
         },
         {
           "label": "Demand test",
           "state": "later"
-        },
-        {
-          "label": "Production",
-          "state": "later"
         }
       ],
-      "timing": "After Subject & Sovereign’s demand test",
-      "effortAssumptions": "AI implements, captures and edits. You supply the pitch, art direction and review. Allow roughly 1–2 weeks elapsed plus store review."
+      "timing": "Next owner block",
+      "effortAssumptions": "Estimate for defining the first playable scenario and deciding what it must show. Implementation, playtesting and Steam review are separate."
     }
   ],
   "dailyPlan": {
-    "date": "2026-12-15",
-    "checkedAt": "2026-12-15T16:00:43.545Z",
+    "date": "2026-12-16",
+    "checkedAt": "2026-12-16T17:16:24.229Z",
     "taskIds": [
-      "prototype-comparison"
+      "bombshells-first-scenario"
     ],
-    "focus": "Approve the seven-day Subject & Sovereign wishlist pilot. Keep M&R on live support and revisit Winter Sale entry once the package’s eligibility is confirmed.",
-    "basis": "Pilot proposal: 200 tracked visits and 10% attributed wishlist conversion. M&R averaged 18 gross purchases a day Dec 8–14 versus 49 in its first four full-price days."
+    "focus": "Choose one small, playable Bombshells 1942 scenario for the Steam page and trailer. Keep M&R on live support and check Winter Sale eligibility Dec 18.",
+    "basis": "Bombshells 1942 is the new development priority. Subject & Sovereign and Shaolin London are on hold. M&R averaged 18 gross purchases a day Dec 9–15."
   },
   "telemetry": {
-    "observedAt": "2026-12-15T15:58:47.676Z",
+    "observedAt": "2026-12-16T17:10:08.736Z",
     "windowDays": 1,
-    "installations": 92,
-    "sessions": 235,
+    "installations": 94,
+    "sessions": 128,
     "crashReports": 0,
-    "chartWarnings": 2
+    "chartWarnings": 3
   }
 }
