@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-16T17:16:24.229Z",
-  "brief": "Bombshells 1942 is the next game. Choose the first scenario to show.",
+  "reviewedAt": "2026-12-17T16:04:03.090Z",
+  "brief": "Pick one Bombshells 1942 scenario for the first trailer.",
   "projects": [
     {
       "id": "marque-and-reprisal",
@@ -10,19 +10,19 @@
       "health": "moving",
       "stage": "Live · Steam Deck Playable",
       "summary": "Build for history and sailing enthusiasts; prioritize long-term play and word of mouth.",
-      "next": "Verify first-voyage playability on the current build. Check Winter Sale eligibility Dec 18.",
+      "next": "Verify the current build on affected devices. Check Winter Sale eligibility Dec 18 and track the trailer casting call.",
       "blocker": "Workshop promotion needs a clean public install and measurable reach.",
       "repo": "GarrettPetersen/polyglobe",
       "url": "https://marque-and-reprisal.com/",
       "activity": {
-        "checkedAt": "2026-12-16T17:09:49.923Z",
-        "lastCommitAt": "2026-12-16T03:01:01Z",
+        "checkedAt": "2026-12-17T16:00:53.839Z",
+        "lastCommitAt": "2026-12-17T15:45:48Z",
         "openPullRequests": 0,
         "openIssues": 0,
         "ci": {
           "status": "completed",
           "conclusion": "failure",
-          "createdAt": "2026-12-16T05:04:01Z"
+          "createdAt": "2026-12-16T20:19:38Z"
         }
       }
     },
@@ -33,7 +33,7 @@
       "health": "moving",
       "stage": "Next game · first playable slice",
       "summary": "World War II strategy game selected for development.",
-      "next": "Choose one playable scenario for the first trailer and Steam page.",
+      "next": "Choose one playable scenario and one visible handoff between roles.",
       "blocker": "The first scenario, footage and audience test are still being scoped.",
       "repo": null,
       "url": null,
@@ -44,21 +44,21 @@
       "name": "Twenty-Four Histories",
       "group": "secondary",
       "health": "moving",
-      "stage": "203 nonempty glossary chapters live",
-      "summary": "The glossary has 11,287 public person pages across 203 nonempty chapters.",
+      "stage": "205 nonempty glossary chapters live",
+      "summary": "The glossary has 11,298 public person pages across 205 nonempty chapters.",
       "next": "Continue editorial review and verify each new chapter on the public site.",
       "blocker": "Editorial and release checks still gate each chapter.",
       "repo": "GarrettPetersen/records-of-the-grand-historian",
       "url": "https://24histories.com/progress",
       "activity": {
-        "checkedAt": "2026-12-16T17:09:49.923Z",
-        "lastCommitAt": "2026-12-16T05:13:17Z",
+        "checkedAt": "2026-12-17T16:00:53.839Z",
+        "lastCommitAt": "2026-12-17T02:55:37Z",
         "openPullRequests": 351,
         "openIssues": 0,
         "ci": {
           "status": "completed",
           "conclusion": "success",
-          "createdAt": "2026-12-16T05:52:08Z"
+          "createdAt": "2026-12-17T03:23:14Z"
         }
       }
     },
@@ -1036,14 +1036,14 @@
       "priority": "now",
       "status": "open",
       "due": null,
-      "checkedAt": "2026-12-16T17:16:24.229Z",
+      "checkedAt": "2026-12-17T16:04:03.090Z",
       "completedOn": null,
       "completionKind": null,
       "lane": "active",
       "title": "Check blockers on the current Steam build",
       "owner": "Release team",
-      "source": "December 16 Steam defaults and remote feedback",
-      "note": "Check first-voyage playability, saves and shoreline recovery on full 27430648 and demo 27430655. Verify the reported Windows and Steam Deck recovery cases.",
+      "source": "December 17 Steam defaults and remote feedback",
+      "note": "Check current startup and voyage blockers on full 27475677 and demo 27475686. Verify the affected Windows and Steam Deck cases.",
       "importance": 4,
       "effortMinutes": {
         "min": 10,
@@ -2447,13 +2447,13 @@
       "id": "creator-outreach-2026-12-16",
       "projectId": "bombshells-1942",
       "priority": "next",
-      "checkedAt": "2026-12-16T17:16:24.229Z",
+      "checkedAt": "2026-12-17T16:04:03.090Z",
       "due": "2026-12-16",
       "completedOn": null,
       "completionKind": null,
       "owner": "Marketing team",
       "status": "open",
-      "lane": "active",
+      "lane": "waiting",
       "title": "Qualify one WWII strategy creator for the Steam page",
       "source": "Recent independent historical strategy coverage",
       "note": "Check one creator’s recent first looks for audience fit and organic Steam link placement. Keep the candidate ready for the trailer."
@@ -2462,7 +2462,7 @@
       "id": "bombshells-first-scenario",
       "projectId": "bombshells-1942",
       "priority": "now",
-      "checkedAt": "2026-12-16T17:16:24.229Z",
+      "checkedAt": "2026-12-17T16:04:03.090Z",
       "due": null,
       "completedOn": null,
       "completionKind": null,
@@ -2477,9 +2477,9 @@
       },
       "title": "Choose the first Bombshells 1942 scenario",
       "source": "December 16 portfolio decision",
-      "note": "Choose one scenario and one player role that show the game’s appeal. Define what the player can do, what a short clip must show and how a small playtest will tell us whether it works.",
+      "note": "Choose one scenario with a clear handoff between two roles. For the trailer, show the first player’s decision and the next player’s visible result. Check whether a newcomer can explain the handoff after a short playtest.",
       "signal": "A representative scene gives the Steam page and trailer a concrete player experience to show.",
-      "outcome": "One scenario, footage goal and small playtest agreed."
+      "outcome": "One scenario, a trailer moment, and a short playtest agreed."
     },
     {
       "id": "steadier-helm-release-2026-12-16",
@@ -2494,6 +2494,50 @@
       "title": "A Steadier Helm shipped",
       "source": "Verified Steam defaults and release changelog",
       "note": "Shoreline movement and trawling received updates. Full 27430648 and demo 27430655 are live at 3863c1e4."
+    },
+    {
+      "id": "creator-outreach-2026-12-17",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-17T16:04:03.090Z",
+      "priority": "next",
+      "due": "2026-12-17",
+      "completedOn": null,
+      "completionKind": null,
+      "owner": "Marketing team",
+      "status": "open",
+      "lane": "active",
+      "title": "Find one organic fit for the inland cities Short",
+      "source": "Revised gameplay explainer and recent creator coverage",
+      "note": "Check one strategy creator’s coverage of map or world design. Verify fit, prior contact and a trackable Steam link opportunity."
+    },
+    {
+      "id": "clearer-menus-release-2026-12-17",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-17T16:04:03.090Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": "2026-12-17",
+      "completionKind": null,
+      "owner": "Release team",
+      "status": "done",
+      "title": "Clearer Menus and Smoother Sailing shipped",
+      "source": "Verified Steam defaults and release changelog",
+      "note": "Improves dialogue layout, berth exchanges and sailing redraw work. Full 27475677 and demo 27475686 are live at 853d4588."
+    },
+    {
+      "id": "marque-trailer-casting-review",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-17T16:04:03.090Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "owner": "Marketing team",
+      "status": "open",
+      "lane": "waiting",
+      "title": "Prepare an M&R trailer audition shortlist",
+      "source": "Public trailer casting call",
+      "note": "After the submission deadline, summarize delivery and recording quality for a short owner review."
     }
   ],
   "metrics": [
@@ -2501,36 +2545,36 @@
       "id": "wishlists",
       "projectId": "marque-and-reprisal",
       "label": "Outstanding wishlists",
-      "value": 36247,
+      "value": 36288,
       "note": "Steam lifetime outstanding",
-      "observedAt": "2026-12-16T17:12:13.365Z",
+      "observedAt": "2026-12-17T16:02:22.654Z",
       "total": null
     },
     {
       "id": "wishlist-week",
       "projectId": "marque-and-reprisal",
       "label": "Net wishlists / week",
-      "value": 321,
-      "note": "Dec 9–15 · Prior week +661",
-      "observedAt": "2026-12-16T17:12:13.365Z",
+      "value": 312,
+      "note": "Dec 10–16 · Prior week +579",
+      "observedAt": "2026-12-17T16:02:22.654Z",
       "total": null
     },
     {
       "id": "steam-units",
       "projectId": "marque-and-reprisal",
       "label": "Steam purchases",
-      "value": 3709,
-      "note": "Package report: 3,709 gross · 2,979 kept.",
-      "observedAt": "2026-12-16T17:12:13.365Z",
+      "value": 3725,
+      "note": "Package report: 3,727 gross · 2,994 kept.",
+      "observedAt": "2026-12-17T16:02:22.654Z",
       "total": null
     },
     {
       "id": "glossary",
       "projectId": "dynastic-histories",
       "label": "Person pages published",
-      "value": 11287,
-      "note": "203 nonempty chapters published.",
-      "observedAt": "2026-12-16T05:30:12.485Z",
+      "value": 11298,
+      "note": "205 nonempty chapters published.",
+      "observedAt": "2026-12-17T03:09:14.594Z",
       "total": null
     }
   ],
@@ -2654,6 +2698,16 @@
       "note": "The Steam sale runs Dec 17–Jan 4. Check the package once its release cooldown is expected to end.",
       "sourceUrl": "https://partner.steamgames.com/doc/marketing/discounts",
       "verifiedAt": "2026-12-14T16:06:28.275Z"
+    },
+    {
+      "id": "marque-trailer-casting-deadline",
+      "projectId": "marque-and-reprisal",
+      "date": "2026-12-30",
+      "title": "M&R trailer audition deadline",
+      "kind": "confirmed",
+      "note": "The public listing closes at the start of December 30, midnight Pacific.",
+      "sourceUrl": "https://www.castingcall.club/projects/iron-pagoda-games",
+      "verifiedAt": "2026-12-17T16:04:03.090Z"
     }
   ],
   "archive": [
@@ -2725,38 +2779,38 @@
     {
       "id": "github",
       "label": "GitHub",
-      "checkedAt": "2026-12-16T17:09:49.923Z",
+      "checkedAt": "2026-12-17T16:00:53.839Z",
       "note": "Default-branch activity, open work and CI. Activity does not measure product progress."
     },
     {
       "id": "email",
       "label": "Project email",
-      "checkedAt": "2026-12-16T17:16:24.229Z",
-      "note": "No new Creative BC decision, clarification request or confirmed coverage was found."
+      "checkedAt": "2026-12-17T16:04:03.090Z",
+      "note": "No new Creative BC decision, clarification request or ready outreach draft was found."
     },
     {
       "id": "steam",
       "label": "Steamworks",
-      "checkedAt": "2026-12-16T17:12:13.365Z",
-      "note": "Dec 16 app overview: 3,709 purchases, 36,247 outstanding wishlists, US$33,214 net store sales before Valve’s share and 44 minutes median playtime. Dec 9–15 recorded 127 full-price purchases."
+      "checkedAt": "2026-12-17T16:02:22.654Z",
+      "note": "Dec 17 app overview shows 3,725 purchases, 36,288 outstanding wishlists, US$33,379 in net store sales before Valve’s share and 44 minutes median playtime. Dec 10–16 recorded 131 full-price purchases."
     },
     {
       "id": "glossary",
       "label": "Published glossary data",
-      "checkedAt": "2026-12-16T17:09:49.923Z",
-      "note": "Published output retains its source date. Separately, 2,053 extracted chapters are intermediate work (source: 2026-12-15 Pacific), not published completion."
+      "checkedAt": "2026-12-17T16:00:53.839Z",
+      "note": "Published output retains its source date. Separately, 2,053 extracted chapters are intermediate work (source: 2026-12-16 Pacific), not published completion."
     },
     {
       "id": "marketing",
       "label": "M&R Marketing",
-      "checkedAt": "2026-12-16T17:12:13.365Z",
-      "note": "Dec 9–15 GMT: 15,905 store visits. Steam Home supplied 1.70% and Discovery Queue 2.84%. Clean Workshop playback and trackable promotion reach remain unverified."
+      "checkedAt": "2026-12-17T16:02:22.654Z",
+      "note": "Dec 10–16 GMT had 16,161 store visits. Steam Home supplied 1.58% and Discovery Queue 2.77%. Clean Workshop playback and a trackable promotion channel still need verification."
     },
     {
       "id": "histories-coordinator",
       "label": "24 Histories coordinator handoff",
-      "checkedAt": "2026-12-16T17:16:24.229Z",
-      "note": "Public status confirms 203 nonempty glossary chapters and 11,287 person pages. Yuan Shi 071 is published. Further chapters await final approval."
+      "checkedAt": "2026-12-17T16:04:03.090Z",
+      "note": "Public status confirms 205 nonempty chapters and 11,298 person pages. Further editorial batches are in review."
     },
     {
       "id": "prototype-strategy",
@@ -2767,14 +2821,14 @@
     {
       "id": "marque-ci",
       "label": "M&R CI rerun",
-      "checkedAt": "2026-12-16T17:16:24.229Z",
-      "note": "Hosted game/runtime checks failed at daa1009d. The release team recorded passing packaged checks at shipped 3863c1e4. Steamworks confirms the matching defaults."
+      "checkedAt": "2026-12-17T16:04:03.090Z",
+      "note": "Hosted runtime checks failed at earlier f8e22924. The release record reports passing package tests and macOS launches at shipped 853d4588. Steamworks confirms the matching default builds."
     },
     {
       "id": "kdp-publishing",
       "label": "KDP publishing",
-      "checkedAt": "2026-12-16T17:12:39.426Z",
-      "note": "Royalties Estimator across all books, marketplaces and formats: CA$278.12 for Jun 1–Aug 29, CA$246.30 for Aug 30–Nov 27 and CA$96.09 for Nov 28–Dec 16. December to date: CA$86.69. Detailed export ends Nov 12."
+      "checkedAt": "2026-12-17T16:02:50.648Z",
+      "note": "All-book Royalties Estimator shows CA$278.12 for Jun 1–Aug 29, CA$246.30 for Aug 30–Nov 27 and CA$96.14 for Nov 28–Dec 17. December to date is CA$86.74. The detailed export ends Nov 12."
     },
     {
       "id": "kdp-introductions",
@@ -2809,14 +2863,14 @@
     {
       "id": "marque-telemetry",
       "label": "M&R live telemetry · 24h",
-      "checkedAt": "2026-12-16T17:09:49.923Z",
-      "note": "24h opt-in snapshot at 2026-12-16T17:10:08.736Z: 94 installations, 128 sessions, 0 crash reports and 3 chart warnings. Reports are not distinct bugs. No diagnostic cursor changed."
+      "checkedAt": "2026-12-17T16:00:53.839Z",
+      "note": "24h opt-in snapshot at 2026-12-17T16:01:03.333Z: 82 installations, 249 sessions, 0 crash reports and 4 chart warnings. Reports are not distinct bugs. No diagnostic cursor changed."
     },
     {
       "id": "marque-feedback",
       "label": "M&R remote feedback review",
-      "checkedAt": "2026-12-16T17:16:24.229Z",
-      "note": "Remote release and feedback records checked at daa1009d. Full 27430648 and demo 27430655 match A Steadier Helm. Windows renderer and physical Steam Deck recovery remain unverified."
+      "checkedAt": "2026-12-17T16:04:03.090Z",
+      "note": "Reviewed feedback and the release at d31acd78. Full 27475677 and demo 27475686 are live. The release fixes the berth-swap menu and reduces sailing redraw work. Affected Windows and Steam Deck recovery still need verification."
     },
     {
       "id": "supporter-pack",
@@ -2929,8 +2983,8 @@
     {
       "id": "steam-package-returns",
       "label": "Steam package returns",
-      "checkedAt": "2026-12-16T17:12:13.365Z",
-      "note": "Launch week Nov 18–24: 2,965 gross units, 514 player refunds, 535 total returns and 2,430 kept. Dec 16 lifetime package: 3,709 gross units, 727 player refunds, 730 total returns and 2,979 kept. Total returns also include chargebacks, fraud and payment failures."
+      "checkedAt": "2026-12-17T16:02:22.654Z",
+      "note": "Launch week Nov 18–24 had 2,965 gross units, 514 player refunds, 535 total returns and 2,430 kept. The Dec 17 lifetime package has 3,727 gross units, 730 player refunds, 733 total returns and 2,994 kept. Total returns include chargebacks, fraud and payment failures."
     },
     {
       "id": "jinshu-kdp-upload-package",
@@ -2954,14 +3008,14 @@
       "id": "kdp",
       "label": "KDP ebooks",
       "projectId": "histories-kdp",
-      "note": "Dec 1–16: CA$86.69 estimated · November estimate: CA$47.64.",
+      "note": "Dec 1–17: CA$86.74 estimated · November estimate: CA$47.64.",
       "report": {
-        "amountCents": 62051,
+        "amountCents": 62056,
         "currency": "CAD",
         "periodStart": "2026-06-01",
-        "periodEnd": "2026-12-16",
+        "periodEnd": "2026-12-17",
         "basis": "estimated",
-        "observedAt": "2026-12-16T17:12:39.426Z",
+        "observedAt": "2026-12-17T16:02:50.648Z",
         "source": "KDP Royalties Estimator · all books & marketplaces"
       }
     },
@@ -2969,7 +3023,7 @@
       "id": "steam",
       "label": "Steam · Marque & Reprisal",
       "projectId": "marque-and-reprisal",
-      "note": "US$33,214 net store sales as of Dec 16 before Valve’s share. Publisher earnings pending.",
+      "note": "US$33,379 net store sales as of Dec 17 before Valve’s share. Publisher earnings pending.",
       "report": null
     },
     {
@@ -3148,20 +3202,20 @@
     }
   ],
   "dailyPlan": {
-    "date": "2026-12-16",
-    "checkedAt": "2026-12-16T17:16:24.229Z",
+    "date": "2026-12-17",
+    "checkedAt": "2026-12-17T16:04:03.090Z",
     "taskIds": [
       "bombshells-first-scenario"
     ],
-    "focus": "Choose one small, playable Bombshells 1942 scenario for the Steam page and trailer. Keep M&R on live support and check Winter Sale eligibility Dec 18.",
-    "basis": "Bombshells 1942 is the new development priority. Subject & Sovereign and Shaolin London are on hold. M&R averaged 18 gross purchases a day Dec 9–15."
+    "focus": "Use one playable Bombshells 1942 scenario to show how a player’s action changes what another role can do. Keep M&R on live support and check Winter Sale eligibility Dec 18.",
+    "basis": "The playable scenario comes before the Steam page and demand test. M&R averaged 19 gross purchases a day Dec 10–16 versus 49 in its first four full-price days."
   },
   "telemetry": {
-    "observedAt": "2026-12-16T17:10:08.736Z",
+    "observedAt": "2026-12-17T16:01:03.333Z",
     "windowDays": 1,
-    "installations": 94,
-    "sessions": 128,
+    "installations": 82,
+    "sessions": 249,
     "crashReports": 0,
-    "chartWarnings": 3
+    "chartWarnings": 4
   }
 }
