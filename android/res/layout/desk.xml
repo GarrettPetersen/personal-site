@@ -1,0 +1,18 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/panel" android:orientation="vertical" android:background="@drawable/panel"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:paddingStart="16dp" android:paddingEnd="12dp" android:paddingBottom="10dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="48dp"
+        android:gravity="center_vertical" android:orientation="horizontal">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Desk ↗" android:textSize="20sp" android:textStyle="bold" android:textColor="#FFFFFF"/>
+        <TextView android:id="@+id/date" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:gravity="end" android:textColor="#BDCBDF" android:textSize="13sp"/>
+        <TextView android:id="@+id/refresh" android:layout_width="48dp" android:layout_height="48dp"
+            android:text="↻" android:contentDescription="Refresh priorities" android:gravity="center"
+            android:textSize="26sp" android:textColor="#91BFFF"/>
+    </LinearLayout>
+    <TextView android:id="@+id/first" style="@style/Pick" android:text="Loading priorities…"/>
+    <TextView android:id="@+id/second" style="@style/Pick"/>
+    <TextView android:id="@+id/third" style="@style/Pick"/>
+</LinearLayout>
