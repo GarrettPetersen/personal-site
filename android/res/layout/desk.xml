@@ -1,18 +1,49 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/panel" android:orientation="vertical" android:background="@drawable/panel"
     android:layout_width="match_parent" android:layout_height="match_parent"
-    android:paddingStart="16dp" android:paddingEnd="12dp" android:paddingBottom="10dp">
-    <LinearLayout android:layout_width="match_parent" android:layout_height="48dp"
+    android:paddingHorizontal="14dp" android:paddingBottom="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="46dp"
         android:gravity="center_vertical" android:orientation="horizontal">
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:text="Desk ↗" android:textSize="20sp" android:textStyle="bold" android:textColor="#FFFFFF"/>
-        <TextView android:id="@+id/date" android:layout_width="0dp" android:layout_weight="1"
-            android:layout_height="wrap_content" android:gravity="end" android:textColor="#BDCBDF" android:textSize="13sp"/>
-        <TextView android:id="@+id/refresh" android:layout_width="48dp" android:layout_height="48dp"
+            android:text="Project Desk ↗" android:textSize="19sp" android:textStyle="bold" android:textColor="#19202C"/>
+        <TextView android:id="@+id/date" style="@style/Label" android:layout_width="0dp"
+            android:layout_weight="1" android:gravity="end" android:textColor="#646C78" android:textSize="12sp"/>
+        <TextView android:id="@+id/refresh" android:layout_width="40dp" android:layout_height="match_parent"
             android:text="↻" android:contentDescription="Refresh priorities" android:gravity="center"
-            android:textSize="26sp" android:textColor="#91BFFF"/>
+            android:textSize="23sp" android:textColor="#646C78"/>
     </LinearLayout>
-    <TextView android:id="@+id/first" style="@style/Pick" android:text="Loading priorities…"/>
-    <TextView android:id="@+id/second" style="@style/Pick"/>
-    <TextView android:id="@+id/third" style="@style/Pick"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="horizontal">
+        <LinearLayout android:id="@+id/lead" style="@style/Tile" android:layout_width="0dp"
+            android:layout_height="match_parent" android:background="@drawable/blue" android:paddingVertical="10dp">
+            <TextView android:id="@+id/project1" style="@style/Label"/>
+            <TextView android:id="@+id/first" style="@style/Title" android:autoSizeMaxTextSize="23sp"
+                android:maxLines="5" android:text="Loading priorities…" android:textColor="#FFFFFF"/>
+            <TextView android:id="@+id/effort" style="@style/Label"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/side" android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_marginStart="7dp" android:layout_weight="1" android:orientation="vertical">
+            <LinearLayout android:id="@+id/middle" style="@style/Tile" android:background="@drawable/coral">
+                <TextView android:id="@+id/project2" style="@style/Label"/>
+                <TextView android:id="@+id/second" style="@style/Title"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/last" style="@style/Tile" android:layout_marginTop="7dp" android:background="@drawable/sage">
+                <TextView android:id="@+id/project3" style="@style/Label"/>
+                <TextView android:id="@+id/third" style="@style/Title"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/finished" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:visibility="gone">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="30dp" android:gravity="center_vertical">
+            <TextView android:id="@+id/period" style="@style/Label" android:layout_width="0dp" android:layout_weight="1"
+                android:textSize="14sp" android:fontFamily="sans-serif-medium" android:textColor="#19202C"/>
+            <TextView android:id="@+id/count" style="@style/Label" android:layout_width="wrap_content"
+                android:textSize="13sp" android:textColor="#24745A"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/pile" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+    </LinearLayout>
+    <ImageView android:id="@+id/week" android:layout_width="match_parent" android:layout_height="92dp"
+        android:layout_marginTop="10dp" android:scaleType="fitCenter" android:visibility="gone"/>
 </LinearLayout>

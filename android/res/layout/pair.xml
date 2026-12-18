@@ -1,0 +1,6 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="23dp"
+    android:layout_marginTop="3dp" android:orientation="horizontal">
+    <TextView android:id="@+id/left" style="@style/Piece"/>
+    <TextView android:id="@+id/right" style="@style/Piece"/>
+</LinearLayout>
