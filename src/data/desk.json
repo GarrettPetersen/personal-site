@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reviewedAt": "2026-12-17T16:04:03.090Z",
-  "brief": "Check official Winter Sale entry, prepare the voiced trailer, and build the first Bombshells 1942 scenario.",
+  "brief": "Prepare the voiced M&R trailer and build the first playable Bombshells 1942 scenario. Steam promotions are scheduled.",
   "projects": [
     {
       "id": "marque-and-reprisal",
@@ -10,7 +10,7 @@
       "health": "moving",
       "stage": "Live · Steam Deck Playable",
       "summary": "Build for history and sailing enthusiasts; prioritize long-term play and word of mouth.",
-      "next": "Check official Winter Sale entry, prepare the voiced trailer, and verify the current build on affected devices.",
+      "next": "Prepare the voiced trailer and verify the current build on affected devices. Confirm the next public sale price before promotion.",
       "blocker": "Workshop promotion needs a clean public install and measurable reach.",
       "repo": "GarrettPetersen/polyglobe",
       "url": "https://marque-and-reprisal.com/",
@@ -2361,24 +2361,15 @@
       "id": "marque-winter-sale-eligibility",
       "projectId": "marque-and-reprisal",
       "priority": "now",
-      "checkedAt": "2026-12-18T18:53:17.094Z",
+      "checkedAt": "2026-12-18T19:27:10.602Z",
       "due": "2026-12-18",
-      "completedOn": null,
+      "completedOn": "2026-12-18",
       "completionKind": null,
       "owner": "Studio owner + marketing team",
-      "status": "open",
-      "lane": "active",
-      "title": "Check official Steam Winter Sale entry",
-      "source": "Valve discount rules and Steam launch date",
-      "note": "Check the official event after the release cooldown. Do not use a standalone discount. Promote only after official entry and the public sale price are confirmed.",
-      "importance": 5,
-      "tone": "blue",
-      "effortMinutes": {
-        "min": 10,
-        "max": 15
-      },
-      "signal": "The release cooldown sets the earliest time to check.",
-      "outcome": "Confirm official event entry and the public sale price before promotion."
+      "status": "done",
+      "title": "Winter Sale eligibility checked",
+      "source": "Verified Steamworks discount status",
+      "note": "The official Winter Sale slot stayed blocked. A separate holiday promotion is scheduled; storefront placement has not been verified."
     },
     {
       "id": "glossary-199-chapters-2026-12-14",
@@ -2684,6 +2675,50 @@
       "title": "Kindle catalogue settings checked",
       "source": "Verified studio update",
       "note": "The five live editions were reviewed; the Book of Jin update is live."
+    },
+    {
+      "id": "marque-steam-promotions-scheduled-2026-12-18",
+      "projectId": "marque-and-reprisal",
+      "priority": "next",
+      "checkedAt": "2026-12-18T19:27:10.602Z",
+      "due": null,
+      "completedOn": "2026-12-18",
+      "completionKind": null,
+      "owner": "Marketing team",
+      "status": "done",
+      "title": "Steam promotions scheduled through spring",
+      "source": "Verified Steamworks promotion schedule",
+      "note": "Steamworks accepted the holiday promotion, the official Spring Sale, and two additional custom promotions. None are live yet."
+    },
+    {
+      "id": "marque-prepare-holiday-discount-promotion",
+      "projectId": "marque-and-reprisal",
+      "priority": "next",
+      "checkedAt": "2026-12-18T19:27:10.602Z",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "owner": "Marketing team",
+      "status": "open",
+      "title": "Prepare M&R holiday sale promotion",
+      "source": "Verified Steamworks promotion schedule",
+      "note": "Prepare gameplay clips and the store link. Verify the public discount before posting, and do not claim official Winter Sale placement.",
+      "lane": "active"
+    },
+    {
+      "id": "marque-steam-later-seasonal-slots",
+      "projectId": "marque-and-reprisal",
+      "priority": "next",
+      "checkedAt": "2026-12-18T19:27:10.602Z",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "owner": "Marketing team",
+      "status": "open",
+      "title": "Wait for later Steam sale slots",
+      "source": "Verified Steamworks promotion schedule",
+      "note": "Check official seasonal events as they become available to schedule. Keep future custom promotions spaced around the official sales.",
+      "lane": "waiting"
     }
   ],
   "metrics": [
@@ -2840,10 +2875,10 @@
       "projectId": "marque-and-reprisal",
       "date": "2026-12-18",
       "title": "M&R Winter Sale eligibility check",
-      "kind": "planned",
-      "note": "The Steam sale runs Dec 17–Jan 4. Check the package once its release cooldown is expected to end.",
+      "kind": "confirmed",
+      "note": "Completed the eligibility check. Official entry stayed blocked; a separate promotion was scheduled.",
       "sourceUrl": "https://partner.steamgames.com/doc/marketing/discounts",
-      "verifiedAt": "2026-12-14T16:06:28.275Z"
+      "verifiedAt": "2026-12-18T19:27:10.602Z"
     },
     {
       "id": "marque-trailer-casting-deadline",
@@ -3140,9 +3175,9 @@
     },
     {
       "id": "marque-winter-sale",
-      "label": "Steam Winter Sale eligibility",
-      "checkedAt": "2026-12-14T16:06:28.275Z",
-      "note": "Valve’s event runs Dec 17–Jan 4. Its rules allow entry after a release cooldown ends mid-sale. M&R reaches 30 days Dec 18. The package’s eligibility is unverified."
+      "label": "Steam holiday promotion check",
+      "checkedAt": "2026-12-18T19:27:10.602Z",
+      "note": "Official event entry stayed blocked. A custom promotion was accepted in Steamworks. Verify the public store price before promoting it."
     }
   ],
   "prototypeStrategy": {
@@ -3349,14 +3384,13 @@
   ],
   "dailyPlan": {
     "date": "2026-12-18",
-    "checkedAt": "2026-12-18T18:53:17.094Z",
+    "checkedAt": "2026-12-18T19:27:10.602Z",
     "taskIds": [
-      "marque-winter-sale-eligibility",
       "marque-trailer-casting-review",
       "bombshells-first-scenario"
     ],
-    "focus": "Check official Winter Sale entry. Prepare the trailer script and cut while auditions stay open; put the next development block into one playable Bombshells 1942 handoff.",
-    "basis": "The Steam short description is complete. Sale eligibility needs a separate check; casting can wait until the audition deadline."
+    "focus": "Prepare the M&R trailer script and cut while auditions stay open. Use the next development block for one playable Bombshells 1942 handoff.",
+    "basis": "The Steam promotions are scheduled. The holiday promotion waits for a live price check, and casting can wait until the audition deadline."
   },
   "telemetry": {
     "observedAt": "2026-12-17T16:01:03.333Z",
