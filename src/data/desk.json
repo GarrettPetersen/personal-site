@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reviewedAt": "2026-12-17T16:04:03.090Z",
-  "brief": "Pick one Bombshells 1942 scenario for the first trailer.",
+  "brief": "Check Winter Sale eligibility, refine the M&R Steam pitch, and build the first Bombshells 1942 scenario.",
   "projects": [
     {
       "id": "marque-and-reprisal",
@@ -33,7 +33,7 @@
       "health": "moving",
       "stage": "Next game · first playable slice",
       "summary": "World War II strategy game selected for development.",
-      "next": "Choose one playable scenario and one visible handoff between roles.",
+      "next": "Build one playable scenario around a visible handoff between two roles.",
       "blocker": "The first scenario, footage and audience test are still being scoped.",
       "repo": null,
       "url": null,
@@ -2360,17 +2360,25 @@
     {
       "id": "marque-winter-sale-eligibility",
       "projectId": "marque-and-reprisal",
-      "priority": "next",
-      "checkedAt": "2026-12-14T16:06:28.275Z",
+      "priority": "now",
+      "checkedAt": "2026-12-18T15:55:40.667Z",
       "due": "2026-12-18",
       "completedOn": null,
       "completionKind": null,
-      "owner": "Marketing team",
+      "owner": "Studio owner + marketing team",
       "status": "open",
-      "lane": "waiting",
-      "title": "Confirm Winter Sale eligibility after release cooldown",
+      "lane": "active",
+      "title": "Check Steam Winter Sale discount eligibility",
       "source": "Valve discount rules and Steam launch date",
-      "note": "Check package eligibility when the 30-day release cooldown is expected to end Dec 18. If eligible, compare expected kept sales and net store revenue with the latest full-price week before requesting an owner decision."
+      "note": "Check Steamworks for a custom discount around 11 a.m. Victoria time on December 18, when the release cooldown is expected to clear. Eligibility is unconfirmed. Start promotion once the discounted price is visible on the public store.",
+      "importance": 5,
+      "tone": "blue",
+      "effortMinutes": {
+        "min": 10,
+        "max": 15
+      },
+      "signal": "The release cooldown sets the earliest time to check.",
+      "outcome": "Verify package eligibility and confirm the public price before promotion."
     },
     {
       "id": "glossary-199-chapters-2026-12-14",
@@ -2462,24 +2470,24 @@
       "id": "bombshells-first-scenario",
       "projectId": "bombshells-1942",
       "priority": "now",
-      "checkedAt": "2026-12-17T16:04:03.090Z",
+      "checkedAt": "2026-12-18T15:55:40.667Z",
       "due": null,
       "completedOn": null,
       "completionKind": null,
       "owner": "Garrett",
       "status": "open",
       "lane": "active",
-      "importance": 5,
+      "importance": 3,
       "tone": "sage",
       "effortMinutes": {
         "min": 30,
         "max": 60
       },
-      "title": "Choose the first Bombshells 1942 scenario",
+      "title": "Build the first playable Bombshells 1942 scenario",
       "source": "December 16 portfolio decision",
-      "note": "Choose one scenario with a clear handoff between two roles. For the trailer, show the first player’s decision and the next player’s visible result. Check whether a newcomer can explain the handoff after a short playtest.",
-      "signal": "A representative scene gives the Steam page and trailer a concrete player experience to show.",
-      "outcome": "One scenario, a trailer moment, and a short playtest agreed."
+      "note": "Build one representative playable prototype scenario around a handoff between two roles. Show one player’s decision and the visible result for the other role.",
+      "signal": "One playable handoff gives the Steam page and trailer a concrete moment to show.",
+      "outcome": "A playable prototype that shows the two-role handoff."
     },
     {
       "id": "steadier-helm-release-2026-12-16",
@@ -2527,17 +2535,100 @@
     {
       "id": "marque-trailer-casting-review",
       "projectId": "marque-and-reprisal",
-      "checkedAt": "2026-12-17T16:04:03.090Z",
+      "checkedAt": "2026-12-18T15:55:40.667Z",
+      "priority": "now",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "owner": "Studio owner + marketing team",
+      "status": "open",
+      "lane": "active",
+      "title": "Revise the Steam short description and shortlist trailer voice",
+      "source": "Public trailer casting call",
+      "note": "Revise the Steam short description around the game’s core verbs. Shortlist a voice actor for a voiced trailer.",
+      "importance": 4,
+      "tone": "coral",
+      "effortMinutes": {
+        "min": 25,
+        "max": 45
+      },
+      "signal": "The store description and trailer should show what players do.",
+      "outcome": "Revised short description and a voice shortlist ready for review."
+    },
+    {
+      "id": "marque-trailer-coverage",
+      "projectId": "marque-and-reprisal",
       "priority": "next",
+      "checkedAt": "2026-12-18T15:55:40.667Z",
       "due": null,
       "completedOn": null,
       "completionKind": null,
       "owner": "Marketing team",
+      "title": "Evaluate outlets for trailer coverage",
       "status": "open",
       "lane": "waiting",
-      "title": "Prepare an M&R trailer audition shortlist",
-      "source": "Public trailer casting call",
-      "note": "After the submission deadline, summarize delivery and recording quality for a short owner review."
+      "source": "December 18 project priorities",
+      "note": "Evaluate Indie Games Hub and IGN as candidates once the voiced trailer is ready. Submission status is unconfirmed."
+    },
+    {
+      "id": "marque-more-shorts",
+      "projectId": "marque-and-reprisal",
+      "priority": "next",
+      "checkedAt": "2026-12-18T15:55:40.667Z",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "owner": "Marketing team",
+      "title": "Prepare more gameplay Shorts",
+      "status": "open",
+      "lane": "active",
+      "source": "December 18 project priorities",
+      "note": "Choose the next gameplay moments for short-form clips."
+    },
+    {
+      "id": "studio-corporate-filings",
+      "projectId": null,
+      "priority": "next",
+      "checkedAt": "2026-12-18T15:55:40.667Z",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "owner": "Studio administration",
+      "title": "Prepare corporate filings",
+      "status": "open",
+      "lane": "active",
+      "source": "December 18 project priorities",
+      "note": "Prepare the filing materials for review."
+    },
+    {
+      "id": "studio-banking-setup",
+      "projectId": null,
+      "priority": "next",
+      "checkedAt": "2026-12-18T15:55:40.667Z",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "owner": "Studio administration",
+      "title": "Set up studio banking",
+      "status": "open",
+      "lane": "active",
+      "source": "December 18 project priorities",
+      "note": "Prepare the setup for studio review."
+    },
+    {
+      "id": "studio-steam-publisher-transition",
+      "projectId": null,
+      "priority": "next",
+      "checkedAt": "2026-12-18T15:55:40.667Z",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "owner": "Studio administration",
+      "title": "Prepare the Steam publisher transition",
+      "status": "open",
+      "lane": "active",
+      "source": "December 18 project priorities",
+      "note": "Prepare the transition plan for studio review."
     }
   ],
   "metrics": [
@@ -3177,8 +3268,8 @@
         "label": "Project selected"
       },
       "effort": "0.5–1 h",
-      "effortNote": "Pick the first scenario",
-      "gate": "Choose one playable scenario that shows the game’s appeal and can supply representative trailer footage.",
+      "effortNote": "Scope and review the first scenario",
+      "gate": "Build one playable scenario that shows a two-role handoff and can supply representative trailer footage.",
       "milestones": [
         {
           "label": "Project picked",
@@ -3202,13 +3293,15 @@
     }
   ],
   "dailyPlan": {
-    "date": "2026-12-17",
-    "checkedAt": "2026-12-17T16:04:03.090Z",
+    "date": "2026-12-18",
+    "checkedAt": "2026-12-18T15:55:40.667Z",
     "taskIds": [
+      "marque-winter-sale-eligibility",
+      "marque-trailer-casting-review",
       "bombshells-first-scenario"
     ],
-    "focus": "Use one playable Bombshells 1942 scenario to show how a player’s action changes what another role can do. Keep M&R on live support and check Winter Sale eligibility Dec 18.",
-    "basis": "The playable scenario comes before the Steam page and demand test. M&R averaged 19 gross purchases a day Dec 10–16 versus 49 in its first four full-price days."
+    "focus": "Check M&R’s Winter Sale eligibility when the cooldown clears, then revise the Steam short description and shortlist a trailer voice. Build one Bombshells 1942 scenario around a handoff between two roles.",
+    "basis": "The sale check is time-sensitive. The store description and voiced trailer support the next M&R marketing work, and a playable handoff gives Bombshells 1942 a first trailer moment."
   },
   "telemetry": {
     "observedAt": "2026-12-17T16:01:03.333Z",
