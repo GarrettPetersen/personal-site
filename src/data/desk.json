@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reviewedAt": "2026-12-17T16:04:03.090Z",
-  "brief": "Check Winter Sale eligibility, refine the M&R Steam pitch, and build the first Bombshells 1942 scenario.",
+  "brief": "Check official Winter Sale entry, prepare the voiced trailer, and build the first Bombshells 1942 scenario.",
   "projects": [
     {
       "id": "marque-and-reprisal",
@@ -10,7 +10,7 @@
       "health": "moving",
       "stage": "Live · Steam Deck Playable",
       "summary": "Build for history and sailing enthusiasts; prioritize long-term play and word of mouth.",
-      "next": "Verify the current build on affected devices. Check Winter Sale eligibility Dec 18 and track the trailer casting call.",
+      "next": "Check official Winter Sale entry, prepare the voiced trailer, and verify the current build on affected devices.",
       "blocker": "Workshop promotion needs a clean public install and measurable reach.",
       "repo": "GarrettPetersen/polyglobe",
       "url": "https://marque-and-reprisal.com/",
@@ -2361,16 +2361,16 @@
       "id": "marque-winter-sale-eligibility",
       "projectId": "marque-and-reprisal",
       "priority": "now",
-      "checkedAt": "2026-12-18T15:55:40.667Z",
+      "checkedAt": "2026-12-18T18:53:17.094Z",
       "due": "2026-12-18",
       "completedOn": null,
       "completionKind": null,
       "owner": "Studio owner + marketing team",
       "status": "open",
       "lane": "active",
-      "title": "Check Steam Winter Sale discount eligibility",
+      "title": "Check official Steam Winter Sale entry",
       "source": "Valve discount rules and Steam launch date",
-      "note": "Check Steamworks for a custom discount around 11 a.m. Victoria time on December 18, when the release cooldown is expected to clear. Eligibility is unconfirmed. Start promotion once the discounted price is visible on the public store.",
+      "note": "Check the official event after the release cooldown. Do not use a standalone discount. Promote only after official entry and the public sale price are confirmed.",
       "importance": 5,
       "tone": "blue",
       "effortMinutes": {
@@ -2378,7 +2378,7 @@
         "max": 15
       },
       "signal": "The release cooldown sets the earliest time to check.",
-      "outcome": "Verify package eligibility and confirm the public price before promotion."
+      "outcome": "Confirm official event entry and the public sale price before promotion."
     },
     {
       "id": "glossary-199-chapters-2026-12-14",
@@ -2535,7 +2535,7 @@
     {
       "id": "marque-trailer-casting-review",
       "projectId": "marque-and-reprisal",
-      "checkedAt": "2026-12-18T15:55:40.667Z",
+      "checkedAt": "2026-12-18T18:53:17.094Z",
       "priority": "now",
       "due": null,
       "completedOn": null,
@@ -2543,17 +2543,17 @@
       "owner": "Studio owner + marketing team",
       "status": "open",
       "lane": "active",
-      "title": "Revise the Steam short description and shortlist trailer voice",
+      "title": "Prepare the voiced M&R trailer",
       "source": "Public trailer casting call",
-      "note": "Revise the Steam short description around the game’s core verbs. Shortlist a voice actor for a voiced trailer.",
+      "note": "Lock the script and rough cut while auditions are open. Compare finalists after the December 30 deadline before making the casting decision.",
       "importance": 4,
       "tone": "coral",
       "effortMinutes": {
         "min": 25,
         "max": 45
       },
-      "signal": "The store description and trailer should show what players do.",
-      "outcome": "Revised short description and a voice shortlist ready for review."
+      "signal": "The trailer needs clear gameplay beats and a convincing voice.",
+      "outcome": "Script and rough cut ready for the final casting decision."
     },
     {
       "id": "marque-trailer-coverage",
@@ -2589,46 +2589,101 @@
       "id": "studio-corporate-filings",
       "projectId": null,
       "priority": "next",
-      "checkedAt": "2026-12-18T15:55:40.667Z",
+      "checkedAt": "2026-12-18T18:53:17.094Z",
       "due": null,
       "completedOn": null,
       "completionKind": null,
       "owner": "Studio administration",
-      "title": "Prepare corporate filings",
+      "title": "Finish the remaining corporate filings",
       "status": "open",
-      "lane": "active",
+      "lane": "waiting",
       "source": "December 18 project priorities",
-      "note": "Prepare the filing materials for review."
+      "note": "The first filing was submitted. Wait for the assessment before proceeding with the remaining filings."
     },
     {
       "id": "studio-banking-setup",
       "projectId": null,
       "priority": "next",
-      "checkedAt": "2026-12-18T15:55:40.667Z",
+      "checkedAt": "2026-12-18T18:53:17.094Z",
       "due": null,
-      "completedOn": null,
+      "completedOn": "2026-12-18",
       "completionKind": null,
       "owner": "Studio administration",
-      "title": "Set up studio banking",
-      "status": "open",
-      "lane": "active",
-      "source": "December 18 project priorities",
-      "note": "Prepare the setup for studio review."
+      "title": "Studio banking setup complete",
+      "status": "done",
+      "source": "Owner-confirmed studio update",
+      "note": "The studio accounts are open. The Steam payout connection is a separate step."
     },
     {
       "id": "studio-steam-publisher-transition",
       "projectId": null,
       "priority": "next",
-      "checkedAt": "2026-12-18T15:55:40.667Z",
+      "checkedAt": "2026-12-18T18:53:17.094Z",
       "due": null,
       "completedOn": null,
       "completionKind": null,
       "owner": "Studio administration",
-      "title": "Prepare the Steam publisher transition",
+      "title": "Wait for Steam publisher transition instructions",
       "status": "open",
-      "lane": "active",
+      "lane": "waiting",
       "source": "December 18 project priorities",
-      "note": "Prepare the transition plan for studio review."
+      "note": "The support request is in. Wait for confirmation of how to onboard the studio and transfer the existing game."
+    },
+    {
+      "id": "marque-steam-short-description-updated",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-18T18:53:17.094Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": "2026-12-18",
+      "completionKind": null,
+      "owner": "Studio owner",
+      "status": "done",
+      "title": "Steam short description updated",
+      "source": "Verified studio update",
+      "note": "The short description revision is complete; voiced trailer work remains open."
+    },
+    {
+      "id": "studio-first-filing-submitted",
+      "projectId": null,
+      "checkedAt": "2026-12-18T18:53:17.094Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": "2026-12-18",
+      "completionKind": null,
+      "owner": "Studio administration",
+      "status": "done",
+      "title": "First corporate filing submitted",
+      "source": "Verified studio update",
+      "note": "Submission is complete; assessment and remaining filings are separate."
+    },
+    {
+      "id": "studio-steam-transfer-support-requested",
+      "projectId": null,
+      "checkedAt": "2026-12-18T18:53:17.094Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": "2026-12-18",
+      "completionKind": null,
+      "owner": "Studio administration",
+      "status": "done",
+      "title": "Steam publisher transition request submitted",
+      "source": "Verified studio update",
+      "note": "The setup request was submitted; the game and its demo have not moved."
+    },
+    {
+      "id": "histories-kindle-editions-settings-checked",
+      "projectId": "histories-kdp",
+      "checkedAt": "2026-12-18T18:53:17.094Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": "2026-12-18",
+      "completionKind": null,
+      "owner": "Histories project",
+      "status": "done",
+      "title": "Kindle catalogue settings checked",
+      "source": "Verified studio update",
+      "note": "The five live editions were reviewed; the Book of Jin update is live."
     }
   ],
   "metrics": [
@@ -3294,14 +3349,14 @@
   ],
   "dailyPlan": {
     "date": "2026-12-18",
-    "checkedAt": "2026-12-18T15:55:40.667Z",
+    "checkedAt": "2026-12-18T18:53:17.094Z",
     "taskIds": [
       "marque-winter-sale-eligibility",
       "marque-trailer-casting-review",
       "bombshells-first-scenario"
     ],
-    "focus": "Check M&R’s Winter Sale eligibility when the cooldown clears, then revise the Steam short description and shortlist a trailer voice. Build one Bombshells 1942 scenario around a handoff between two roles.",
-    "basis": "The sale check is time-sensitive. The store description and voiced trailer support the next M&R marketing work, and a playable handoff gives Bombshells 1942 a first trailer moment."
+    "focus": "Check official Winter Sale entry. Prepare the trailer script and cut while auditions stay open; put the next development block into one playable Bombshells 1942 handoff.",
+    "basis": "The Steam short description is complete. Sale eligibility needs a separate check; casting can wait until the audition deadline."
   },
   "telemetry": {
     "observedAt": "2026-12-17T16:01:03.333Z",
