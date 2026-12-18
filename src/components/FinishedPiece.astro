@@ -1,0 +1,15 @@
+---
+import { completionDay, formatDate } from "../lib/desk.mjs";
+
+interface Props {
+  task: { id: string; title: string; note: string; completionKind: string | null; completedOn: string | null; checkedAt: string };
+  projectName: string;
+}
+
+const { task, projectName } = Astro.props;
+const day = completionDay(task);
+---
+<details class="finished-piece" id={`task-${task.id}`} data-completion-day={day}>
+  <summary><span aria-hidden="true">✓</span><span>{task.title}<small>{task.completionKind === 'source' ? `${projectName} · Code complete` : projectName}</small></span></summary>
+  <div><p>{task.note}</p><small>{task.completedOn ? 'Completed' : 'Verified'} {formatDate(day)}</small></div>
+</details>

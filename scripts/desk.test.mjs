@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { calendarFeed, daysBetween, isStale, localDate, monthCells, publishedGlossaryMetric, validateDesk } from "../src/lib/desk.mjs";
+import { calendarFeed, completionDay, daysBetween, isRecentCompletion, isStale, localDate, monthCells, publishedGlossaryMetric, validateDesk } from "../src/lib/desk.mjs";
 import { parseDate } from "../src/lib/dates.mjs";
 import { validateKdpReport } from "../src/lib/kdp.mjs";
 import { calculateRevenueScenario, compareRevenueScenarios, defaultRevenueScenario, formatMoney, summarizeRevenue } from "../src/lib/revenue.mjs";
@@ -196,4 +196,18 @@ test("invalid references and misleading progress fail before publication", () =>
   const badMetric = structuredClone(snapshot);
   badMetric.metrics[0].total = 0;
   assert.throws(() => validateDesk(badMetric), /denominator/);
+});
+
+test("the done pile shows two Victoria calendar days without losing older work", () => {
+  const today = localDate(new Date("2026-12-19T06:59:59Z"));
+  assert.equal(today, "2026-12-18");
+  assert.equal(isRecentCompletion("2026-12-18", today), true);
+  assert.equal(isRecentCompletion("2026-12-17", today), true);
+  assert.equal(isRecentCompletion("2026-12-16", today), false);
+  assert.equal(isRecentCompletion("2026-12-19", today), false);
+  const crossing = localDate(new Date("2026-12-19T08:00:00Z"));
+  assert.equal(isRecentCompletion("2026-12-17", crossing), false);
+  assert.equal(isRecentCompletion("2026-12-31", "2027-01-01"), true);
+  assert.equal(completionDay({ completedOn: "2026-12-12", checkedAt: "2026-12-19T08:00:00Z" }), "2026-12-12");
+  assert.equal(completionDay({ completedOn: null, checkedAt: "2026-12-19T06:59:59Z" }), "2026-12-18");
 });

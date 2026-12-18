@@ -1,17 +1,22 @@
 ---
 import snapshot from "../data/desk.json";
 import { dailyTasks, formatEffort, totalEffort } from "../lib/tasks.mjs";
-import { formatChecked, formatDate, localDate } from "../lib/desk.mjs";
+import FinishedPiece from "./FinishedPiece.astro";
+import { completionDay, formatChecked, formatDate, isRecentCompletion, localDate } from "../lib/desk.mjs";
 import "../styles/daily.css";
 type DailyTask = (typeof snapshot.tasks)[number] & { effortMinutes: { min: number; max: number }; tone: string; signal: string; outcome: string };
 const picks = dailyTasks(snapshot.tasks, snapshot.dailyPlan) as DailyTask[];
-const complete = snapshot.tasks.filter(task => task.status === 'done').sort((a,b) => (b.completedOn || b.checkedAt).localeCompare(a.completedOn || a.checkedAt));
+const today = localDate();
+const complete = snapshot.tasks.filter(task => task.status === 'done')
+  .sort((a,b) => completionDay(b).localeCompare(completionDay(a)) || b.checkedAt.localeCompare(a.checkedAt));
+const recent = complete.filter(task => isRecentCompletion(completionDay(task), today));
+const older = complete.filter(task => !isRecentCompletion(completionDay(task), today));
 const projectNames = new Map([...snapshot.projects, ...snapshot.archive].map(project => [project.id, project.name]));
 const project = (id:string|null) => id === null ? 'Portfolio' : projectNames.get(id)!;
 ---
 <section class="daily-board" aria-labelledby="daily-title" data-daily-date={snapshot.dailyPlan.date}>
   <aside class="daily-focus" aria-label="Big picture"><span>Big picture</span><p>{snapshot.dailyPlan.focus}</p></aside>
-  <div class="daily-heading"><h2 id="daily-title" data-daily-title>{snapshot.dailyPlan.date === localDate() ? 'Owner priorities' : 'Last reviewed priorities'}</h2><time datetime={snapshot.dailyPlan.date}>{formatDate(snapshot.dailyPlan.date,{weekday:'long',month:'short',day:'numeric'})}</time></div>
+  <div class="daily-heading"><h2 id="daily-title" data-daily-title>{snapshot.dailyPlan.date === today ? 'Owner priorities' : 'Last reviewed priorities'}</h2><time datetime={snapshot.dailyPlan.date}>{formatDate(snapshot.dailyPlan.date,{weekday:'long',month:'short',day:'numeric'})}</time></div>
   <div class="daily-grid" data-count={picks.length}>
     {picks.map((task,index) => <details class:list={['task-tile',`task-tile--${task.tone}`,{'task-tile--lead':index === 0}]} id={`task-${task.id}`}>
       <summary>
@@ -25,10 +30,18 @@ const project = (id:string|null) => id === null ? 'Portfolio' : projectNames.get
   <div class="daily-footnote"><span>~{formatEffort(totalEffort(picks))} of your time across these decisions</span><span><a href="#team-queue">Team queue ↗</a></span></div>
   <details class="daily-evidence"><summary>What informed these picks</summary><p>{snapshot.dailyPlan.basis}</p><p><a href="https://dashboard.marque-and-reprisal.com/">M&R telemetry</a>: {snapshot.telemetry.crashReports} crash reports, {snapshot.telemetry.chartWarnings} chart warnings over 24 hours; these are reports, not distinct bugs. Snapshot: {formatChecked(snapshot.telemetry.observedAt)} Pacific.</p></details>
 </section>
-<section class="finished-work" aria-labelledby="finished-title">
+<section class="finished-work" aria-labelledby="finished-title" data-finished-day={today}>
   <div class="finished-heading"><h2 id="finished-title">The done pile<span>{complete.length}</span></h2></div>
-  {complete.length > 0 ? <div class="finished-pile">{complete.map(task => <details class="finished-piece" id={`task-${task.id}`}>
-    <summary><span aria-hidden="true">✓</span><span>{task.title}<small>{task.completionKind === 'source' ? `${project(task.projectId)} · Code complete` : project(task.projectId)}</small></span></summary>
-    <div><p>{task.note}</p><small>{task.completedOn ? `Completed ${formatDate(task.completedOn)}` : `Verified ${formatDate(localDate(new Date(task.checkedAt)))}`}</small></div>
-  </details>)}</div> : <p class="finished-empty">Finished tasks will collect here.</p>}
+  {complete.length > 0 ? <>
+    <div class="finished-pile" data-finished-recent hidden={recent.length === 0}>
+      {recent.map(task => <FinishedPiece task={task} projectName={project(task.projectId)} />)}
+    </div>
+    <p class="finished-empty" data-finished-empty hidden={recent.length > 0}>Nothing marked done today or yesterday.</p>
+    <details class="finished-archive" data-finished-archive hidden={older.length === 0}>
+      <summary><span>Older completions</span><small data-finished-older-count>{older.length}</small></summary>
+      <div class="finished-pile" data-finished-older>
+        {older.map(task => <FinishedPiece task={task} projectName={project(task.projectId)} />)}
+      </div>
+    </details>
+  </> : <p class="finished-empty">Finished tasks will collect here.</p>}
 </section>

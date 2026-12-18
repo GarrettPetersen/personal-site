@@ -1,4 +1,4 @@
-import { daysBetween, formatDate, isStale, localDate, monthCells } from "../lib/desk.mjs";
+import { daysBetween, formatDate, isRecentCompletion, isStale, localDate, monthCells } from "../lib/desk.mjs";
 import { requiredElement } from "../lib/dom";
 
 const calendar = requiredElement("[data-calendar]", HTMLElement);
@@ -57,7 +57,41 @@ for (const button of document.querySelectorAll<HTMLButtonElement>("[data-month-s
 }
 reset.addEventListener("click", () => { selectedDate = undefined; renderAgenda(); renderMonth(); });
 
+function refreshDonePile(today: string) {
+  const pile = document.querySelector<HTMLElement>("[data-finished-day]");
+  const archive = pile?.querySelector<HTMLDetailsElement>("[data-finished-archive]");
+  if (!pile || !archive || pile.dataset.finishedDay === today) return;
+
+  const recent = pile.querySelector<HTMLElement>("[data-finished-recent]")!;
+  const older = pile.querySelector<HTMLElement>("[data-finished-older]")!;
+  const oldCount = pile.querySelector<HTMLElement>("[data-finished-older-count]")!;
+  const empty = pile.querySelector<HTMLElement>("[data-finished-empty]")!;
+  for (const piece of pile.querySelectorAll<HTMLDetailsElement>("[data-completion-day]")) {
+    const day = piece.dataset.completionDay!;
+    const group = isRecentCompletion(day, today) ? recent : older;
+    if (piece.parentElement === group) continue;
+    const before = Array.from(group.children).find(el => (el as HTMLElement).dataset.completionDay! < day);
+    group.insertBefore(piece, before ?? null);
+  }
+  recent.hidden = recent.childElementCount === 0;
+  empty.hidden = !recent.hidden;
+  archive.hidden = older.childElementCount === 0;
+  oldCount.textContent = String(older.childElementCount);
+  pile.dataset.finishedDay = today;
+}
+
+function revealLinkedCompletion() {
+  const task = document.getElementById(location.hash.slice(1));
+  const archive = task?.closest<HTMLDetailsElement>("[data-finished-archive]");
+  if (archive && task instanceof HTMLDetailsElement) {
+    archive.open = true;
+    task.open = true;
+    task.scrollIntoView();
+  }
+}
+
 function refreshDates() {
+  refreshDonePile(localDate());
   const dailyBoard = requiredElement("[data-daily-date]", HTMLElement);
   requiredElement("[data-daily-title]", HTMLElement).textContent = dailyBoard.dataset.dailyDate === localDate() ? "Owner priorities" : "Last reviewed priorities";
   const freshness = requiredElement("[data-reviewed-at]", HTMLElement);
@@ -79,5 +113,6 @@ function refreshDates() {
   count.append(label);
 }
 
-refreshDates(); renderMonth(); renderAgenda();
+refreshDates(); renderMonth(); renderAgenda(); revealLinkedCompletion();
+window.addEventListener("hashchange", revealLinkedCompletion);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) { refreshDates(); renderMonth(); renderAgenda(selectedDate); } });

@@ -24,6 +24,17 @@ export function daysBetween(from, to) {
   return Math.round((parseDate(to).getTime() - parseDate(from).getTime()) / 86_400_000);
 }
 
+/** @param {string} date @param {string} today */
+export function isRecentCompletion(date, today) {
+  const age = daysBetween(date, today);
+  return age === 0 || age === 1;
+}
+
+/** @param {{completedOn: string|null, checkedAt: string}} task */
+export function completionDay(task) {
+  return task.completedOn ?? localDate(new Date(task.checkedAt));
+}
+
 /** @param {string} value @param {Date} [now] */
 export function isStale(value, now = new Date()) {
   const observedAt = new Date(value.length === 10 ? `${value}T23:59:59Z` : value).getTime();

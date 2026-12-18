@@ -63,6 +63,11 @@
 .finished-piece > div { padding: 0 .9rem 1rem; font-size: .67rem; }
 .finished-piece p { margin: 0 0 .7rem; }
 .finished-piece[open] { flex-basis: 280px; }
+.finished-pile[hidden] { display: none; }
+.finished-archive { margin-top: .75rem; border: 1px solid #d6e3d8; border-radius: 4px; padding: 0 .85rem; }
+.finished-archive > summary { cursor: pointer; padding: .7rem 0; color: #244b3a; font-size: .75rem; }
+.finished-archive > summary > small { margin-left: .45rem; color: var(--desk-muted); font-size: .65rem; }
+.finished-archive[open] > .finished-pile { padding-bottom: .85rem; }
 .finished-empty { font-size: .75rem; color: var(--desk-muted); padding: 1rem 0; }
 .desk-outlook { border-block: 1px solid var(--desk-line); padding-block: 1.15rem; margin-bottom: 2rem; }
 .desk-outlook > summary { display: flex; gap: .7rem; align-items: baseline; list-style: none; font-size: .9rem; font-weight: 500; }
