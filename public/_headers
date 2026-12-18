@@ -19,4 +19,5 @@
 
 /desk/project-desk.apk
   Content-Type: application/vnd.android.package-archive
-  Content-Disposition: attachment; filename="project-desk.apk"
+  Cache-Control: no-store
+  Content-Disposition: attachment; filename="project-desk-1.2.apk"

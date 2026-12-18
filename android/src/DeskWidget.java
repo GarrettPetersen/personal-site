@@ -33,7 +33,7 @@ public class DeskWidget extends AppWidgetProvider {
     private static final int[] PROJECTS = {R.id.project1, R.id.project2, R.id.project3};
     private static final int[] TILES = {R.id.lead, R.id.middle, R.id.last};
     private static final int[] PIECES = {R.drawable.mint, R.drawable.fern, R.drawable.lime};
-    private static final String REFRESH = "com.garrettpetersen.desk.REFRESH";
+    static final String REFRESH = "com.garrettpetersen.desk.REFRESH";
     private static final DateTimeFormatter DATE = DateTimeFormatter.ofPattern("EEE, MMM d", Locale.ENGLISH);
     private static final AtomicBoolean updating = new AtomicBoolean();
 
@@ -60,7 +60,7 @@ public class DeskWidget extends AppWidgetProvider {
     }
 
     private static RemoteViews panel(Context context) {
-        RemoteViews view = new RemoteViews(context.getPackageName(), R.layout.desk);
+        RemoteViews view = new RemoteViews(context.getPackageName(), R.layout.widget_board);
         view.setOnClickPendingIntent(R.id.panel, PendingIntent.getActivity(context, 0, openDesk(), PendingIntent.FLAG_IMMUTABLE));
         Intent refresh = new Intent(context, DeskWidget.class).setAction(REFRESH);
         view.setOnClickPendingIntent(R.id.refresh, PendingIntent.getBroadcast(context, 1, refresh, PendingIntent.FLAG_IMMUTABLE));
