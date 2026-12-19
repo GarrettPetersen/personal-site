@@ -1466,6 +1466,21 @@
       "lane": "waiting"
     },
     {
+      "id": "iron-pagoda-studio-website",
+      "projectId": null,
+      "priority": "next",
+      "checkedAt": "2026-12-19T03:49:18.463Z",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "title": "Buy an Iron Pagoda domain and launch the studio website",
+      "owner": "Studio owner",
+      "source": "December 18 owner request",
+      "note": "Choose and register a studio domain, then launch a simple Iron Pagoda Games homepage linking to its games and Steam studio page. Keep the Marque & Reprisal site separate.",
+      "status": "open",
+      "lane": "active"
+    },
+    {
       "id": "mr-mobile-ports",
       "projectId": "marque-and-reprisal",
       "priority": "next",
