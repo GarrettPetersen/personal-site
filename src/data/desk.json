@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-17T16:04:03.090Z",
+  "reviewedAt": "2026-12-19T16:00:00.000Z",
   "brief": "Prepare the voiced M&R trailer and build the first playable Bombshells 1942 scenario. Steam promotions are scheduled.",
   "projects": [
     {
@@ -2581,7 +2581,7 @@
       "lane": "active",
       "title": "Prepare the voiced M&R trailer",
       "source": "Public trailer casting call",
-      "note": "Lock the script and rough cut while auditions are open. Compare finalists after the December 30 deadline before making the casting decision.",
+      "note": "Lock the script and rough cut while auditions are open. Revisit the shortlist in time to record before the holiday promotion if feasible; keep existing assets as a fallback.",
       "importance": 4,
       "tone": "coral",
       "effortMinutes": {
@@ -2604,7 +2604,7 @@
       "status": "open",
       "lane": "waiting",
       "source": "December 18 project priorities",
-      "note": "Evaluate Indie Games Hub and IGN as candidates once the voiced trailer is ready. Submission status is unconfirmed."
+      "note": "Consider Indie Games Hub once the voiced trailer has a fresh hook and the finished video is ready to share. No submission yet."
     },
     {
       "id": "marque-more-shorts",
@@ -2736,6 +2736,34 @@
       "note": "Steamworks accepted the holiday promotion, the official Spring Sale, and two additional custom promotions. None are live yet."
     },
     {
+      "id": "marque-studio-site-attribution-2026-12-18",
+      "projectId": "marque-and-reprisal",
+      "priority": "next",
+      "checkedAt": "2026-12-19T16:00:00.000Z",
+      "due": null,
+      "completedOn": "2026-12-18",
+      "completionKind": null,
+      "owner": "Marketing team",
+      "status": "done",
+      "title": "Steam tracking links are live on both sites",
+      "source": "Verified public websites",
+      "note": "Tagged the official game-site hero and the personal-site project card separately."
+    },
+    {
+      "id": "marque-discord-emoji-prepared-2026-12-18",
+      "projectId": "marque-and-reprisal",
+      "priority": "next",
+      "checkedAt": "2026-12-19T16:00:00.000Z",
+      "due": null,
+      "completedOn": "2026-12-18",
+      "completionKind": null,
+      "owner": "Studio team",
+      "status": "done",
+      "title": "Iron Pagoda Discord emoji pack prepared",
+      "source": "Verified emoji pack",
+      "note": "Game art prepared and checked at chat size. Uploading to the server is a separate step."
+    },
+    {
       "id": "marque-prepare-holiday-discount-promotion",
       "projectId": "marque-and-reprisal",
       "priority": "next",
@@ -2747,7 +2775,7 @@
       "status": "open",
       "title": "Prepare M&R holiday sale promotion",
       "source": "Verified Steamworks promotion schedule",
-      "note": "Prepare gameplay clips and the store link. Verify the public discount before posting, and do not claim official Winter Sale placement.",
+      "note": "Prepare the tagged store link and check existing holiday assets before making more. Use existing gameplay footage if the voiced trailer is not ready. Verify the public discount before posting; it is not an official Winter Sale placement.",
       "lane": "active"
     },
     {
@@ -3428,14 +3456,14 @@
     }
   ],
   "dailyPlan": {
-    "date": "2026-12-18",
-    "checkedAt": "2026-12-18T19:27:10.602Z",
+    "date": "2026-12-19",
+    "checkedAt": "2026-12-19T16:00:00.000Z",
     "taskIds": [
       "marque-trailer-casting-review",
       "bombshells-first-scenario"
     ],
     "focus": "Prepare the M&R trailer script and cut while auditions stay open. Use the next development block for one playable Bombshells 1942 handoff.",
-    "basis": "The Steam promotions are scheduled. The holiday promotion waits for a live price check, and casting can wait until the audition deadline."
+    "basis": "The holiday discount is scheduled. Prepare assets now, verify the live price before posting, and keep the studio site and devlog behind holiday readiness."
   },
   "telemetry": {
     "observedAt": "2026-12-17T16:01:03.333Z",
