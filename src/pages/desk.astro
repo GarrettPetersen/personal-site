@@ -17,6 +17,7 @@ const data=validateDesk(snapshot) as typeof snapshot;
 validateKdpReport(kdp);
 const today=localDate();
 const lanes = taskLanes(data.tasks, data.dailyPlan) as Record<'active'|'waiting'|'backburner',(typeof data.tasks)[number][]>;
+const mobilePort = lanes.active.find(task => task.id === 'mr-mobile-ports');
 const archiveGroups=[{title:'On hold',projects:data.archive.filter(p=>p.status==='On hold')},{title:'Shipped & reference',projects:data.archive.filter(p=>p.status!=='On hold')}];
 const launch=data.events.find(e=>e.id==='marque-launch')!;
 const daysToLaunch=daysBetween(today,launch.date);
@@ -41,6 +42,11 @@ const healthLabels:Record<string,string>={attention:'Needs attention',moving:'In
   <header class="desk-header"><a class="identity" href="/" aria-label="Garrett Petersen, home"><span class="identity__mark" aria-hidden="true"><span>G</span><span>P</span></span><span class="identity__name">Garrett Petersen</span></a><nav aria-label="Dashboard"><a href="#daily-title">Today</a><a href="#decisions-title">Projects</a><a href="#calendar-title">Calendar</a></nav><a class="desk-home" href="/">Back to site ↗</a></header>
   <main id="desk-main" class="desk-shell">
     <section class="desk-intro"><div><h1>Project desk.</h1><p>{data.brief}</p></div><div class="desk-freshness" data-reviewed-at={data.reviewedAt}><span class:list={['check-state',{'check-state--stale':isStale(data.reviewedAt)}]} data-check-state>{isStale(data.reviewedAt)?'Review overdue':'Reviewed'}</span><time datetime={data.reviewedAt}>{formatChecked(data.reviewedAt)} Pacific</time><span>Daily check-in · 9 a.m.</span></div></section>
+    {mobilePort && <aside id="mobile-ports" class="desk-platform-next" aria-label="Next platform work">
+      <span>Next platform work</span>
+      <a href={`#task-${mobilePort.id}`}>M&amp;R: iOS and Android ports</a>
+      <small>Consoles, including Switch, are on the backburner.</small>
+    </aside>}
     <DailyBoard />
     <section class="desk-pulse" aria-label="Current signals">
       <div class="desk-launch" data-launch-date={launch.date}><div data-launch-count class="desk-launch__days">{daysToLaunch>0?daysToLaunch:daysToLaunch===0?'Today':'Past date'}<span>{daysToLaunch>0?'days to launch':daysToLaunch===0?'Launch day':'Confirm outcome'}</span></div><a href={launch.sourceUrl!}>M&R · {formatDate(launch.date,{month:'short',day:'numeric',year:'numeric'})}</a></div>

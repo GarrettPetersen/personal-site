@@ -80,11 +80,11 @@ function refreshDonePile(today: string) {
   pile.dataset.finishedDay = today;
 }
 
-function revealLinkedCompletion() {
+function revealLinkedTask() {
   const task = document.getElementById(location.hash.slice(1));
-  const archive = task?.closest<HTMLDetailsElement>("[data-finished-archive]");
-  if (archive && task instanceof HTMLDetailsElement) {
-    archive.open = true;
+  const shelf = task?.closest<HTMLDetailsElement>("[data-finished-archive], .desk-task-shelf");
+  if (shelf && task instanceof HTMLDetailsElement) {
+    shelf.open = true;
     task.open = true;
     task.scrollIntoView();
   }
@@ -113,6 +113,6 @@ function refreshDates() {
   count.append(label);
 }
 
-refreshDates(); renderMonth(); renderAgenda(); revealLinkedCompletion();
-window.addEventListener("hashchange", revealLinkedCompletion);
+refreshDates(); renderMonth(); renderAgenda(); revealLinkedTask();
+window.addEventListener("hashchange", revealLinkedTask);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) { refreshDates(); renderMonth(); renderAgenda(selectedDate); } });
