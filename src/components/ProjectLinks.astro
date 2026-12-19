@@ -10,7 +10,13 @@ const sameDestination = project.projectUrl === project.sourceUrl;
 ---
 
 <div class="project__links">
-  <a class="text-link text-link--primary" href={project.projectUrl} target="_blank" rel="noreferrer">
+  {project.steamUrl && (
+    <a class="text-link text-link--primary" href={project.steamUrl} target="_blank" rel="noreferrer">
+      Buy on Steam
+      <span aria-hidden="true">↗</span>
+    </a>
+  )}
+  <a class:list={["text-link", { "text-link--primary": !project.steamUrl }]} href={project.projectUrl} target="_blank" rel="noreferrer">
     {project.projectLabel}
     <span aria-hidden="true">↗</span>
   </a>

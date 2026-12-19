@@ -12,6 +12,7 @@ export type Project = {
   technologies: string[];
   projectUrl: string;
   projectLabel: string;
+  steamUrl?: string;
   sourceUrl: string;
   image: {
     src: string;
@@ -25,7 +26,7 @@ export const projects: Project[] = [
     index: "01",
     name: "Marque & Reprisal",
     category: "Game",
-    status: "Coming soon on Steam",
+    status: "Out now on Steam",
     tier: "primary",
     thesis: "A globe-spanning sailing roguelike · 1522",
     description:
@@ -33,6 +34,7 @@ export const projects: Project[] = [
     technologies: ["Canvas", "Electron", "Geospatial data", "Cloudflare"],
     projectUrl: "https://marque-and-reprisal.com/",
     projectLabel: "Play browser demo",
+    steamUrl: "https://store.steampowered.com/app/4516500/?utm_source=garrett_site&utm_medium=card",
     sourceUrl: "https://github.com/GarrettPetersen/polyglobe",
     image: {
       src: "/projects/marque-and-reprisal.png",

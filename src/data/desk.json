@@ -1476,7 +1476,22 @@
       "title": "Buy an Iron Pagoda domain and launch the studio website",
       "owner": "Studio owner",
       "source": "December 18 owner request",
-      "note": "Choose and register a studio domain, then launch a simple Iron Pagoda Games homepage linking to its games and Steam studio page. Keep the Marque & Reprisal site separate.",
+      "note": "Choose and register a studio domain. Use the Marque & Reprisal site as a visual reference for an Iron Pagoda hub with all studio games and links, press, contact and a devlog signup. Keep the separate game site.",
+      "status": "open",
+      "lane": "active"
+    },
+    {
+      "id": "iron-pagoda-email-devlog",
+      "projectId": null,
+      "priority": "next",
+      "checkedAt": "2026-12-19T05:45:53.000Z",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "title": "Start the Iron Pagoda email devlog",
+      "owner": "Studio owner + marketing team",
+      "source": "December 18 studio marketing plan",
+      "note": "Confirm a monthly cadence before launch: what shipped, one history story and one ask. Use a hosted provider and a single landing page with an opt-in perk such as the M&R world map PDF or a first look at the next game. Require explicit double opt-in, sender identification and mailing address, and a working unsubscribe link; never import buyers or followers. After signup works, link it from Instagram, Steam news, Discord and in-game.",
       "status": "open",
       "lane": "active"
     },
