@@ -10,7 +10,7 @@
       "health": "moving",
       "stage": "Live · Steam Deck Playable",
       "summary": "Build for history and sailing enthusiasts; prioritize long-term play and word of mouth.",
-      "next": "Prepare the voiced trailer and verify the current build on affected devices. Confirm the next public sale price before promotion.",
+      "next": "Prepare the voiced trailer and confirm the public sale price before promotion. Next for platform expansion: test native builds on iOS and Android.",
       "blocker": "Workshop promotion needs a clean public install and measurable reach.",
       "repo": "GarrettPetersen/polyglobe",
       "url": "https://marque-and-reprisal.com/",
@@ -1466,6 +1466,21 @@
       "lane": "waiting"
     },
     {
+      "id": "mr-mobile-ports",
+      "projectId": "marque-and-reprisal",
+      "priority": "next",
+      "checkedAt": "2026-12-19T02:08:01.972Z",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "title": "Port Marque & Reprisal to iOS and Android",
+      "owner": "Platform team",
+      "source": "December 18 platform decision",
+      "note": "First milestone: run a native build on an iPhone and an Android phone. Test touch controls, sustained performance and save/resume before scoping the store unlock. No release date set.",
+      "status": "open",
+      "lane": "active"
+    },
+    {
       "id": "console-publishing-fit",
       "projectId": "marque-and-reprisal",
       "priority": "later",
@@ -1473,10 +1488,10 @@
       "due": null,
       "completedOn": null,
       "completionKind": null,
-      "title": "Screen partner-led console port feasibility",
+      "title": "Revisit console ports, including Nintendo Switch",
       "owner": "Platform team",
       "source": "Public console catalogue and runtime requirements",
-      "note": "After the full-price review, assess comparable shipped ports and whether a partner can support the present runtime. A project-specific proposal needs platform scope, rights, revenue basis, support responsibilities and owner time.",
+      "note": "Backburner while mobile comes first. Revisit when there is a credible runtime path and the platform, publishing and support blockers are understood. No platform or release commitment.",
       "status": "open",
       "lane": "backburner"
     },
@@ -3217,8 +3232,8 @@
   ],
   "platformExpansion": {
     "model": "iOS/Android: free Mediterranean/Black Sea demo and connected rivers, with one purchase unlocking the full world. No time cutoff. Unlock price undecided.",
-    "timing": "Revisit after the Steam first-week review. A short native smoke test comes before any feasibility sprint or release commitment.",
-    "gates": "Native-device tests must prove touch, saves, performance and purchases. Screen partner-led console feasibility after full-price review, with runtime and support scope verified before any commitment."
+    "timing": "iOS and Android are the next ports. Start with native builds on real phones; no release date is committed.",
+    "gates": "Verify touch controls, save and resume, sustained performance and purchase restore. Console ports, including Nintendo Switch, are on the backburner until there is a viable path."
   },
   "opportunities": [
     {
@@ -3306,7 +3321,7 @@
       "projectId": "marque-and-reprisal",
       "name": "M&R · mobile ports",
       "kind": "Learn",
-      "priority": "later",
+      "priority": "next",
       "returnKind": "unknown",
       "returnNote": "Study first",
       "demand": {
@@ -3338,7 +3353,7 @@
           "state": "later"
         }
       ],
-      "timing": "H1 2027 · tentative",
+      "timing": "Mobile first · release date TBD",
       "effortAssumptions": "AI builds the prototypes; you test devices and review results. Full ports: very roughly 20–50 hands-on hours if feasible."
     },
     {
