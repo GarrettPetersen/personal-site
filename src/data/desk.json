@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reviewedAt": "2026-12-19T16:00:00.000Z",
-  "brief": "Prepare the voiced M&R trailer and build the first playable Bombshells 1942 scenario. Steam promotions are scheduled.",
+  "brief": "Prepare the Bombshells 1942 Steam page and the voiced M&R trailer. Use one playable Bombshells scenario for store screenshots and footage.",
   "projects": [
     {
       "id": "marque-and-reprisal",
@@ -31,10 +31,10 @@
       "name": "Bombshells 1942",
       "group": "prototype",
       "health": "moving",
-      "stage": "Next game · first playable slice",
+      "stage": "Next game · Steam page preparation",
       "summary": "World War II strategy game selected for development.",
-      "next": "Build one playable scenario around a visible handoff between two roles.",
-      "blocker": "The first scenario, footage and audience test are still being scoped.",
+      "next": "Prepare the Steam Coming Soon page. Use one playable scenario for representative screenshots and footage.",
+      "blocker": "The store assets and first playable scenario are in preparation.",
       "repo": null,
       "url": null,
       "activity": null
@@ -2503,9 +2503,32 @@
       "note": "Check one creator’s recent first looks for audience fit and organic Steam link placement. Keep the candidate ready for the trailer."
     },
     {
-      "id": "bombshells-first-scenario",
+      "id": "bombshells-steam-page",
       "projectId": "bombshells-1942",
       "priority": "now",
+      "checkedAt": "2026-12-20T13:12:43Z",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "owner": "Garrett",
+      "status": "open",
+      "lane": "active",
+      "importance": 3,
+      "tone": "sage",
+      "effortMinutes": {
+        "min": 30,
+        "max": 60
+      },
+      "title": "Prepare the Bombshells 1942 Steam page",
+      "source": "December 20 owner priority",
+      "note": "Review the existing capsule, write the store description, and capture real screenshots from one playable scenario. Prepare the Coming Soon page for Steam review.",
+      "signal": "A Coming Soon page gives interested players somewhere to wishlist the game.",
+      "outcome": "A Steam store page ready to submit for review."
+    },
+    {
+      "id": "bombshells-first-scenario",
+      "projectId": "bombshells-1942",
+      "priority": "next",
       "checkedAt": "2026-12-18T15:55:40.667Z",
       "due": null,
       "completedOn": null,
@@ -3254,7 +3277,7 @@
     }
   ],
   "prototypeStrategy": {
-    "approach": "For Bombshells 1942, build one representative playable scenario for the Steam page and trailer.",
+    "approach": "Prepare the Bombshells 1942 Steam page first. Build one representative playable scenario to supply screenshots and trailer footage.",
     "decision": "Use measured audience response and wishlist growth to size the next production commitment."
   },
   "revenue": [
@@ -3432,18 +3455,18 @@
       },
       "effort": "0.5–1 h",
       "effortNote": "Scope and review the first scenario",
-      "gate": "Build one playable scenario that shows a two-role handoff and can supply representative trailer footage.",
+      "gate": "Prepare the Steam Coming Soon page. Capture representative screenshots and footage from the first playable handoff.",
       "milestones": [
         {
           "label": "Project picked",
           "state": "done"
         },
         {
-          "label": "Playable slice",
+          "label": "Steam page preparation",
           "state": "next"
         },
         {
-          "label": "Steam page and trailer",
+          "label": "Playable slice and capture",
           "state": "later"
         },
         {
@@ -3456,13 +3479,13 @@
     }
   ],
   "dailyPlan": {
-    "date": "2026-12-19",
-    "checkedAt": "2026-12-19T16:00:00.000Z",
+    "date": "2026-12-20",
+    "checkedAt": "2026-12-20T13:12:43Z",
     "taskIds": [
-      "marque-trailer-casting-review",
-      "bombshells-first-scenario"
+      "bombshells-steam-page",
+      "marque-trailer-casting-review"
     ],
-    "focus": "Prepare the M&R trailer script and cut while auditions stay open. Use the next development block for one playable Bombshells 1942 handoff.",
+    "focus": "Make the Bombshells 1942 Steam page the next development priority. Scope one playable handoff for screenshots and footage, and keep preparing the M&R voiced trailer.",
     "basis": "The holiday discount is scheduled. Prepare assets now, verify the live price before posting, and keep the studio site and devlog behind holiday readiness."
   },
   "telemetry": {
