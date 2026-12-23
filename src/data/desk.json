@@ -2885,6 +2885,50 @@
       "title": "A Better View at the Shipyard notes published",
       "source": "Steam News · Marque & Reprisal",
       "note": "The Steam post covers shipyard browsing, faster economy saves, whale routes and Workshop version retention."
+    },
+    {
+      "id": "marque-steam-news-better-nose-trade-2026-12-22",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-23T16:25:13.051Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": "2026-12-22",
+      "completionKind": null,
+      "owner": "Release team",
+      "status": "done",
+      "title": "A Better Nose for Trade published",
+      "source": "Steam News and itch.io devlog · Marque & Reprisal",
+      "note": "The update covers merchant return cargo, market closures, towing through bends, and sailing interface fixes."
+    },
+    {
+      "id": "vauban-scaper-browser-playtest-2026-12-22",
+      "projectId": null,
+      "checkedAt": "2026-12-23T16:25:13.051Z",
+      "priority": "later",
+      "due": null,
+      "completedOn": "2026-12-22",
+      "completionKind": null,
+      "owner": "Prototype team",
+      "status": "done",
+      "title": "Vauban Scaper browser playtest deployed",
+      "source": "Live browser playtest",
+      "note": "WebGPU preview is live at https://vauban-scaper-preview.pages.dev/; physical mobile testing remains separate."
+    },
+    {
+      "id": "vauban-scaper-physical-mobile-playtest",
+      "projectId": null,
+      "checkedAt": "2026-12-23T16:25:13.051Z",
+      "priority": "later",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "owner": "Garrett + prototype team",
+      "status": "open",
+      "title": "Try Vauban Scaper on a physical phone",
+      "source": "Browser playtest",
+      "note": "On a WebGPU-capable phone, test touch controls, portrait and landscape layout, and basic performance. Preview: https://vauban-scaper-preview.pages.dev/.",
+      "lane": "backburner",
+      "optional": true
     }
   ],
   "metrics": [
