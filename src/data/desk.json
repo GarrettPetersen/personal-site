@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reviewedAt": "2026-12-22T16:25:38.583Z",
-  "brief": "Prepare the Bombshells 1942 Steam page and the voiced M&R trailer. Use one playable Bombshells scenario for store screenshots and footage.",
+  "brief": "Activate the studio devlog and prepare tomorrow’s M&R promotion. Keep Bombshells store-page assets moving while the studio partner approval is pending.",
   "projects": [
     {
       "id": "marque-and-reprisal",
@@ -10,7 +10,7 @@
       "health": "moving",
       "stage": "Live · Steam Deck Playable",
       "summary": "Build for history and sailing enthusiasts; prioritize long-term play and word of mouth.",
-      "next": "Prepare the voiced trailer and confirm the public sale price before promotion. Next for platform expansion: test native builds on iOS and Android.",
+      "next": "Verify the public holiday discount before promotion. Casting and script are complete; finish the voiced trailer after recording. Next for platform expansion: test native builds on iOS and Android.",
       "blocker": "Workshop promotion needs a clean public install and measurable reach.",
       "repo": "GarrettPetersen/polyglobe",
       "url": "https://marque-and-reprisal.com/",
@@ -33,8 +33,8 @@
       "health": "moving",
       "stage": "Next game · Steam page preparation",
       "summary": "World War II strategy game selected for development.",
-      "next": "Prepare the Steam Coming Soon page. Use one playable scenario for representative screenshots and footage.",
-      "blocker": "The store assets and first playable scenario are in preparation.",
+      "next": "Prepare Steam Coming Soon assets from one playable scenario, then register under the studio partner when approved.",
+      "blocker": "Studio partner approval is pending; store assets and the first playable scenario can proceed in parallel.",
       "repo": null,
       "url": null,
       "activity": null
@@ -1469,31 +1469,39 @@
       "id": "iron-pagoda-studio-website",
       "projectId": null,
       "priority": "next",
-      "checkedAt": "2026-12-19T03:49:18.463Z",
+      "checkedAt": "2026-12-24T16:17:44.417Z",
       "due": null,
-      "completedOn": null,
+      "completedOn": "2026-12-24",
       "completionKind": null,
-      "title": "Buy an Iron Pagoda domain and launch the studio website",
+      "title": "Iron Pagoda studio website launched",
       "owner": "Studio owner",
-      "source": "December 18 owner request",
-      "note": "Choose and register a studio domain. Use the Marque & Reprisal site as a visual reference for an Iron Pagoda hub with all studio games and links, press, contact and a devlog signup. Keep the separate game site.",
-      "status": "open",
+      "source": "Live studio website",
+      "note": "https://ironpagodagames.com/ is live with Marque & Reprisal, Discord and the devlog section. The mailing-list signup is a separate remaining step.",
+      "status": "done",
       "lane": "active"
     },
     {
       "id": "iron-pagoda-email-devlog",
       "projectId": null,
-      "priority": "next",
-      "checkedAt": "2026-12-19T05:45:53.000Z",
+      "priority": "now",
+      "checkedAt": "2026-12-24T16:17:44.417Z",
       "due": null,
       "completedOn": null,
       "completionKind": null,
-      "title": "Start the Iron Pagoda email devlog",
-      "owner": "Studio owner + marketing team",
+      "title": "Activate the Iron Pagoda devlog signup",
+      "owner": "Garrett + marketing team",
       "source": "December 18 studio marketing plan",
-      "note": "Confirm a monthly cadence before launch: what shipped, one history story and one ask. Use a hosted provider and a single landing page with an opt-in perk such as the M&R world map PDF or a first look at the next game. Require explicit double opt-in, sender identification and mailing address, and a working unsubscribe link; never import buyers or followers. After signup works, link it from Instagram, Steam news, Discord and in-game.",
+      "note": "Complete hosted newsletter setup and embed a prominent email form on the studio homepage. Require explicit opt-in and email confirmation, sender identification and an unsubscribe link. Test the confirmation flow before linking the signup from other channels. No buyer or follower imports.",
       "status": "open",
-      "lane": "active"
+      "lane": "active",
+      "importance": 5,
+      "tone": "gold",
+      "effortMinutes": {
+        "min": 10,
+        "max": 20
+      },
+      "signal": "Own a direct audience for current players and the next game.",
+      "outcome": "A tested opt-in signup on the studio website."
     },
     {
       "id": "mr-mobile-ports",
@@ -2506,7 +2514,7 @@
       "id": "bombshells-steam-page",
       "projectId": "bombshells-1942",
       "priority": "now",
-      "checkedAt": "2026-12-20T13:12:43Z",
+      "checkedAt": "2026-12-24T16:17:44.417Z",
       "due": null,
       "completedOn": null,
       "completionKind": null,
@@ -2521,9 +2529,9 @@
       },
       "title": "Prepare the Bombshells 1942 Steam page",
       "source": "December 20 owner priority",
-      "note": "Review the existing capsule, write the store description, and capture real screenshots from one playable scenario. Prepare the Coming Soon page for Steam review.",
+      "note": "Review the existing capsule, write the store description, and capture real screenshots from one playable scenario. Prepare assets while studio partner onboarding is reviewed; register the game under the studio once the partner is eligible.",
       "signal": "A Coming Soon page gives interested players somewhere to wishlist the game.",
-      "outcome": "A Steam store page ready to submit for review."
+      "outcome": "Authentic store assets and description ready for Steam review when the partner is active."
     },
     {
       "id": "bombshells-first-scenario",
@@ -2594,25 +2602,25 @@
     {
       "id": "marque-trailer-casting-review",
       "projectId": "marque-and-reprisal",
-      "checkedAt": "2026-12-18T18:53:17.094Z",
+      "checkedAt": "2026-12-24T16:17:44.417Z",
       "priority": "now",
       "due": null,
-      "completedOn": null,
+      "completedOn": "2026-12-23",
       "completionKind": null,
       "owner": "Studio owner + marketing team",
-      "status": "open",
+      "status": "done",
       "lane": "active",
-      "title": "Prepare the voiced M&R trailer",
-      "source": "Public trailer casting call",
-      "note": "Lock the script and rough cut while auditions are open. Revisit the shortlist in time to record before the holiday promotion if feasible; keep existing assets as a fallback.",
+      "title": "M&R trailer narrator selected and script finalized",
+      "source": "Studio trailer production milestone",
+      "note": "Casting is complete and the script is with the narrator. The production recording and finished edit are separate upcoming steps.",
       "importance": 4,
       "tone": "coral",
       "effortMinutes": {
         "min": 25,
         "max": 45
       },
-      "signal": "The trailer needs clear gameplay beats and a convincing voice.",
-      "outcome": "Script and rough cut ready for the final casting decision."
+      "signal": "Narrator selected and script ready.",
+      "outcome": "Casting and script handoff completed."
     },
     {
       "id": "marque-trailer-coverage",
@@ -2677,16 +2685,16 @@
       "id": "studio-steam-publisher-transition",
       "projectId": null,
       "priority": "next",
-      "checkedAt": "2026-12-18T18:53:17.094Z",
+      "checkedAt": "2026-12-24T16:17:44.417Z",
       "due": null,
       "completedOn": null,
       "completionKind": null,
       "owner": "Studio administration",
-      "title": "Wait for Steam publisher transition instructions",
+      "title": "Await studio Steam partner approval",
       "status": "open",
       "lane": "waiting",
-      "source": "December 18 project priorities",
-      "note": "The support request is in. Wait for confirmation of how to onboard the studio and transfer the existing game."
+      "source": "Studio publisher onboarding milestone",
+      "note": "Studio partner onboarding submitted and awaiting approval. Prepare the next game’s store assets; transfer the existing game separately after the partner is active."
     },
     {
       "id": "marque-steam-short-description-updated",
@@ -2789,8 +2797,8 @@
     {
       "id": "marque-prepare-holiday-discount-promotion",
       "projectId": "marque-and-reprisal",
-      "priority": "next",
-      "checkedAt": "2026-12-18T19:27:10.602Z",
+      "priority": "now",
+      "checkedAt": "2026-12-24T16:17:44.417Z",
       "due": null,
       "completedOn": null,
       "completionKind": null,
@@ -2798,8 +2806,16 @@
       "status": "open",
       "title": "Prepare M&R holiday sale promotion",
       "source": "Verified Steamworks promotion schedule",
-      "note": "Prepare the tagged store link and check existing holiday assets before making more. Use existing gameplay footage if the voiced trailer is not ready. Verify the public discount before posting; it is not an official Winter Sale placement.",
-      "lane": "active"
+      "note": "The separate holiday promotion is scheduled Dec. 25–Jan. 8. Prepare tagged store links and existing assets now; verify the public discount before posting. Use existing footage while the voiced trailer is being prepared.",
+      "lane": "active",
+      "importance": 5,
+      "tone": "coral",
+      "effortMinutes": {
+        "min": 15,
+        "max": 30
+      },
+      "signal": "The scheduled holiday promotion begins tomorrow.",
+      "outcome": "Tagged link and gameplay assets ready; verify the live price before posting."
     },
     {
       "id": "marque-steam-later-seasonal-slots",
@@ -2929,6 +2945,35 @@
       "note": "On a WebGPU-capable phone, test touch controls, portrait and landscape layout, and basic performance. Preview: https://vauban-scaper-preview.pages.dev/.",
       "lane": "backburner",
       "optional": true
+    },
+    {
+      "id": "marque-voiceover-trailer-production",
+      "projectId": "marque-and-reprisal",
+      "priority": "next",
+      "checkedAt": "2026-12-24T16:17:44.417Z",
+      "due": null,
+      "completedOn": null,
+      "completionKind": null,
+      "owner": "Trailer team",
+      "status": "open",
+      "lane": "waiting",
+      "title": "Produce the voiced M&R trailer",
+      "source": "Trailer production milestone",
+      "note": "Plan gameplay captures against the final script, then complete the edit once the approved voice recording arrives. Keep holiday promotion independent of the recording."
+    },
+    {
+      "id": "studio-steam-partner-application-submitted",
+      "projectId": null,
+      "priority": "next",
+      "checkedAt": "2026-12-24T16:17:44.417Z",
+      "due": null,
+      "completedOn": "2026-12-23",
+      "completionKind": null,
+      "owner": "Studio administration",
+      "status": "done",
+      "title": "Studio Steam partner application submitted",
+      "source": "Studio publisher onboarding milestone",
+      "note": "Submission complete; partner approval and existing game transfer remain separate steps."
     }
   ],
   "metrics": [
@@ -3096,9 +3141,29 @@
       "date": "2026-12-30",
       "title": "M&R trailer audition deadline",
       "kind": "confirmed",
-      "note": "The public listing closes at the start of December 30, midnight Pacific.",
+      "note": "Previously listed audition deadline; narrator selected December 23, so no casting decision remains.",
       "sourceUrl": "https://www.castingcall.club/projects/iron-pagoda-games",
-      "verifiedAt": "2026-12-17T16:04:03.090Z"
+      "verifiedAt": "2026-12-24T16:17:44.417Z"
+    },
+    {
+      "id": "marque-holiday-discount-start",
+      "projectId": "marque-and-reprisal",
+      "date": "2026-12-25",
+      "title": "M&R holiday promotion scheduled to begin",
+      "kind": "confirmed",
+      "note": "Custom promotion scheduled for 11 a.m. Victoria; verify live price before posting.",
+      "sourceUrl": "https://partner.steamgames.com/doc/marketing/discounts",
+      "verifiedAt": "2026-12-18T19:27:10.602Z"
+    },
+    {
+      "id": "marque-holiday-discount-end",
+      "projectId": "marque-and-reprisal",
+      "date": "2027-01-08",
+      "title": "M&R holiday promotion scheduled to end",
+      "kind": "confirmed",
+      "note": "Custom promotion scheduled to end at 11 a.m. Victoria.",
+      "sourceUrl": "https://partner.steamgames.com/doc/marketing/discounts",
+      "verifiedAt": "2026-12-18T19:27:10.602Z"
     }
   ],
   "archive": [
@@ -3593,14 +3658,15 @@
     }
   ],
   "dailyPlan": {
-    "date": "2026-12-20",
-    "checkedAt": "2026-12-20T13:12:43Z",
+    "date": "2026-12-24",
+    "checkedAt": "2026-12-24T16:17:44.417Z",
     "taskIds": [
-      "bombshells-steam-page",
-      "marque-trailer-casting-review"
+      "iron-pagoda-email-devlog",
+      "marque-prepare-holiday-discount-promotion",
+      "bombshells-steam-page"
     ],
-    "focus": "Make the Bombshells 1942 Steam page the next development priority. Scope one playable handoff for screenshots and footage, and keep preparing the M&R voiced trailer.",
-    "basis": "The holiday discount is scheduled. Prepare assets now, verify the live price before posting, and keep the studio site and devlog behind holiday readiness."
+    "focus": "Get the direct studio audience signup working and prepare the M&R holiday promotion. Use remaining development time for the Bombshells Steam page and scenario, rather than waiting for the voiced trailer.",
+    "basis": "The studio website is live; the mailing-list signup needs setup. M&R discount is scheduled for December 25; confirm it live before promotion. The trailer narrator is selected and the studio partner application awaits approval."
   },
   "telemetry": {
     "observedAt": "2026-12-17T16:01:03.333Z",
