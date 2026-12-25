@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reviewedAt": "2026-12-22T16:25:38.583Z",
-  "brief": "Activate the studio devlog and prepare tomorrow’s M&R promotion. Keep Bombshells store-page assets moving while the studio partner approval is pending.",
+  "brief": "The studio site and devlog signup are live. Verify today’s M&R holiday discount before promotion; Bombshells store-page preparation can continue when time allows.",
   "projects": [
     {
       "id": "marque-and-reprisal",
@@ -1476,7 +1476,7 @@
       "title": "Iron Pagoda studio website launched",
       "owner": "Studio owner",
       "source": "Live studio website",
-      "note": "https://ironpagodagames.com/ is live with Marque & Reprisal, Discord and the devlog section. The mailing-list signup is a separate remaining step.",
+      "note": "https://ironpagodagames.com/ is live with Marque & Reprisal, Discord and the devlog signup.",
       "status": "done",
       "lane": "active"
     },
@@ -1484,15 +1484,15 @@
       "id": "iron-pagoda-email-devlog",
       "projectId": null,
       "priority": "now",
-      "checkedAt": "2026-12-24T16:17:44.417Z",
+      "checkedAt": "2026-12-25T16:38:12.746Z",
       "due": null,
-      "completedOn": null,
+      "completedOn": "2026-12-24",
       "completionKind": null,
-      "title": "Activate the Iron Pagoda devlog signup",
+      "title": "Iron Pagoda devlog signup launched",
       "owner": "Garrett + marketing team",
-      "source": "December 18 studio marketing plan",
-      "note": "Complete hosted newsletter setup and embed a prominent email form on the studio homepage. Require explicit opt-in and email confirmation, sender identification and an unsubscribe link. Test the confirmation flow before linking the signup from other channels. No buyer or follower imports.",
-      "status": "open",
+      "source": "Live studio website",
+      "note": "The studio homepage has a tested email signup, explicit opt-in, confirmation and unsubscribe flow. First issue and promotion remain separate.",
+      "status": "done",
       "lane": "active",
       "importance": 5,
       "tone": "gold",
@@ -2974,6 +2974,21 @@
       "title": "Studio Steam partner application submitted",
       "source": "Studio publisher onboarding milestone",
       "note": "Submission complete; partner approval and existing game transfer remain separate steps."
+    },
+    {
+      "id": "iron-pagoda-site-search-setup",
+      "projectId": null,
+      "priority": "next",
+      "checkedAt": "2026-12-25T16:38:12.746Z",
+      "due": null,
+      "completedOn": "2026-12-24",
+      "completionKind": null,
+      "title": "Studio website search setup complete",
+      "owner": "Studio team",
+      "source": "Live studio website and verified search setup",
+      "note": "Social preview, canonical URLs, sitemap and four contextual backlinks are live. Sitemap submitted; search indexing is still pending.",
+      "status": "done",
+      "lane": "active"
     }
   ],
   "metrics": [
@@ -3658,15 +3673,14 @@
     }
   ],
   "dailyPlan": {
-    "date": "2026-12-24",
-    "checkedAt": "2026-12-24T16:17:44.417Z",
+    "date": "2026-12-25",
+    "checkedAt": "2026-12-25T16:38:12.746Z",
     "taskIds": [
-      "iron-pagoda-email-devlog",
       "marque-prepare-holiday-discount-promotion",
       "bombshells-steam-page"
     ],
-    "focus": "Get the direct studio audience signup working and prepare the M&R holiday promotion. Use remaining development time for the Bombshells Steam page and scenario, rather than waiting for the voiced trailer.",
-    "basis": "The studio website is live; the mailing-list signup needs setup. M&R discount is scheduled for December 25; confirm it live before promotion. The trailer narrator is selected and the studio partner application awaits approval."
+    "focus": "Keep Christmas light: verify the scheduled M&R discount before any promotion. If there is development time, prepare the Bombshells Steam page assets; the studio signup is complete.",
+    "basis": "The studio site and devlog signup are live and tested. Holiday discount starts today; the voiced trailer and studio partner approval are still waiting."
   },
   "telemetry": {
     "observedAt": "2026-12-17T16:01:03.333Z",
