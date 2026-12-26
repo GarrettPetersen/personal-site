@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "reviewedAt": "2026-12-22T16:25:38.583Z",
-  "brief": "The studio site and devlog signup are live. Verify today’s M&R holiday discount before promotion; Bombshells store-page preparation can continue when time allows.",
+  "brief": "M&R is 20% off on Steam in Canada. Use existing footage for an optional sale post. Prepare Bombshells store assets as time allows.",
   "projects": [
     {
       "id": "marque-and-reprisal",
@@ -10,7 +10,7 @@
       "health": "moving",
       "stage": "Live · Steam Deck Playable",
       "summary": "Build for history and sailing enthusiasts; prioritize long-term play and word of mouth.",
-      "next": "Verify the public holiday discount before promotion. Casting and script are complete; finish the voiced trailer after recording. Next for platform expansion: test native builds on iOS and Android.",
+      "next": "Use existing footage for the holiday sale. Casting and script are complete. Finish the trailer after recording. Next for platform expansion: test native builds on iOS and Android.",
       "blocker": "Workshop promotion needs a clean public install and measurable reach.",
       "repo": "GarrettPetersen/polyglobe",
       "url": "https://marque-and-reprisal.com/",
@@ -2422,7 +2422,7 @@
       "status": "done",
       "title": "Winter Sale eligibility checked",
       "source": "Verified Steamworks discount status",
-      "note": "The official Winter Sale slot stayed blocked. A separate holiday promotion is scheduled; storefront placement has not been verified."
+      "note": "The official Winter Sale slot stayed blocked. Steamworks accepted a separate holiday promotion."
     },
     {
       "id": "glossary-199-chapters-2026-12-14",
@@ -2685,7 +2685,7 @@
       "id": "studio-steam-publisher-transition",
       "projectId": null,
       "priority": "next",
-      "checkedAt": "2026-12-24T16:17:44.417Z",
+      "checkedAt": "2026-12-26T16:19:00.812Z",
       "due": null,
       "completedOn": null,
       "completionKind": null,
@@ -2694,7 +2694,7 @@
       "status": "open",
       "lane": "waiting",
       "source": "Studio publisher onboarding milestone",
-      "note": "Studio partner onboarding submitted and awaiting approval. Prepare the next game’s store assets; transfer the existing game separately after the partner is active."
+      "note": "Studio partner review is pending. Gather the remaining documents while store assets are prepared. Transfer the existing game after approval."
     },
     {
       "id": "marque-steam-short-description-updated",
@@ -2764,7 +2764,7 @@
       "status": "done",
       "title": "Steam promotions scheduled through spring",
       "source": "Verified Steamworks promotion schedule",
-      "note": "Steamworks accepted the holiday promotion, the official Spring Sale, and two additional custom promotions. None are live yet."
+      "note": "Steamworks accepted the holiday promotion, the official Spring Sale, and two additional custom promotions."
     },
     {
       "id": "marque-studio-site-attribution-2026-12-18",
@@ -2798,15 +2798,15 @@
       "id": "marque-prepare-holiday-discount-promotion",
       "projectId": "marque-and-reprisal",
       "priority": "now",
-      "checkedAt": "2026-12-24T16:17:44.417Z",
+      "checkedAt": "2026-12-26T16:19:00.812Z",
       "due": null,
       "completedOn": null,
       "completionKind": null,
       "owner": "Marketing team",
       "status": "open",
-      "title": "Prepare M&R holiday sale promotion",
-      "source": "Verified Steamworks promotion schedule",
-      "note": "The separate holiday promotion is scheduled Dec. 25–Jan. 8. Prepare tagged store links and existing assets now; verify the public discount before posting. Use existing footage while the voiced trailer is being prepared.",
+      "title": "Share the M&R holiday discount",
+      "source": "Steam Canada storefront",
+      "note": "Optional through January 8. Pair an existing gameplay clip with a tagged Steam link. The voiced trailer can follow separately.",
       "lane": "active",
       "importance": 5,
       "tone": "coral",
@@ -2814,8 +2814,8 @@
         "min": 15,
         "max": 30
       },
-      "signal": "The scheduled holiday promotion begins tomorrow.",
-      "outcome": "Tagged link and gameplay assets ready; verify the live price before posting."
+      "signal": "Steam Canada shows 20% off.",
+      "outcome": "One sale post published with a tagged Steam link."
     },
     {
       "id": "marque-steam-later-seasonal-slots",
@@ -2989,6 +2989,34 @@
       "note": "Social preview, canonical URLs, sitemap and four contextual backlinks are live. Sitemap submitted; search indexing is still pending.",
       "status": "done",
       "lane": "active"
+    },
+    {
+      "id": "marque-holiday-discount-2026-12-26",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-26T16:19:00.812Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": "2026-12-26",
+      "completionKind": null,
+      "owner": "Marketing team",
+      "status": "done",
+      "title": "M&R holiday discount verified",
+      "source": "Steam Canada storefront",
+      "note": "Steam Canada showed a 20% discount on December 26."
+    },
+    {
+      "id": "marque-flying-colours-2026-12-26",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-26T16:19:00.812Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": "2026-12-26",
+      "completionKind": null,
+      "owner": "Release team",
+      "status": "done",
+      "title": "Flying Colours published",
+      "source": "Steam News and itch.io devlog · Marque & Reprisal",
+      "note": "Ports show faction colours on the minimap and captain’s chart in the full game and demo."
     }
   ],
   "metrics": [
@@ -3467,7 +3495,7 @@
       "id": "marque-winter-sale",
       "label": "Steam holiday promotion check",
       "checkedAt": "2026-12-18T19:27:10.602Z",
-      "note": "Official event entry stayed blocked. A custom promotion was accepted in Steamworks. Verify the public store price before promoting it."
+      "note": "Steamworks accepted a separate holiday promotion. The public discount was unverified at this check."
     }
   ],
   "prototypeStrategy": {
@@ -3673,14 +3701,14 @@
     }
   ],
   "dailyPlan": {
-    "date": "2026-12-25",
-    "checkedAt": "2026-12-25T16:38:12.746Z",
+    "date": "2026-12-26",
+    "checkedAt": "2026-12-26T16:19:00.812Z",
     "taskIds": [
       "marque-prepare-holiday-discount-promotion",
       "bombshells-steam-page"
     ],
-    "focus": "Keep Christmas light: verify the scheduled M&R discount before any promotion. If there is development time, prepare the Bombshells Steam page assets; the studio signup is complete.",
-    "basis": "The studio site and devlog signup are live and tested. Holiday discount starts today; the voiced trailer and studio partner approval are still waiting."
+    "focus": "If you have 15 minutes, share the M&R discount with an existing gameplay clip. Save a longer block for Bombshells Steam page assets.",
+    "basis": "The discount is scheduled to end January 8. The trailer recording and studio partner approval are pending."
   },
   "telemetry": {
     "observedAt": "2026-12-17T16:01:03.333Z",
