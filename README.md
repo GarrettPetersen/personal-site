@@ -114,3 +114,13 @@ The reporting channel is the existing project chats; agents do not need to file 
 After every scheduled review, post a brief of at most 100 words in this dashboard chat. Lead with the recommended allocation, what changed enough to matter, and the next decision or trigger. Link the dashboard. Keep routine implementation, builds and email processing in the Team queue. Escalate a technical issue when it materially threatens revenue, playability, timing or a decision Garrett owns. Report unavailable sources or failed publication clearly.
 
 Planning owner-hour estimates (November 12; KDP revised after reading the introductions): M&R launch plus week-one support 8–16h; one researched KDP introduction 12–24h of human work, with glossary and technical QA separate; mobile feasibility 2–4h over roughly one elapsed week; Bombshells 1942 first-scenario decision 0.5–1h. Estimate trailer production once the scenario is chosen. Page/trailer preparation may take 1–2 elapsed weeks plus Steam review. A full mobile port is only a very rough 20–50h owner-time hypothesis pending feasibility. These are planning judgments, not measured productivity or release commitments. AI must not write introductions or original marketing copy.
+
+### Steam sales refresh
+
+From Steam Sales & Activations Home, export **Sales → view as .csv** for November 18, 2026 through yesterday (Steam reporting days). A wider start date works. Keep the original in Downloads. Supply the report’s “Sales data is up to date as of” timestamp with its displayed offset (PST −08:00, PDT −07:00). For example:
+
+```sh
+npm run desk:steam -- ~/Downloads/SteamSales_2026-09-27_to_2026-12-26.csv --as-of 2026-12-27T07:50:00-08:00
+```
+
+Use Python 3.9+ and the usual Desk checks and deploy steps above. Inspect only the aggregate diff in `src/data/steam-sales.json`. Each newer full export replaces all days to catch revisions. Incomplete days, gaps, incompatible columns and older reports fail closed. Direct Steam package 1575433 maps to app 4516500. Amounts retain four USD decimals as integers. Returns are deducted and signed VAT added once to reconcile Net Steam Sales. The November statement supplies the base-game developer share. Later days use its approximate 70% rate until another statement is reconciled in `src/lib/steam-sales.ts`. Exclude fee credits and other packages. The public revenue strip derives this estimate at build time.

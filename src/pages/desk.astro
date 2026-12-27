@@ -3,6 +3,8 @@ import "@fontsource-variable/geologica";
 import snapshot from "../data/desk.json";
 import kdp from "../data/kdp.json";
 import RevenueScenario from "../components/RevenueScenario.astro";
+import SteamSales from "../components/SteamSales.astro";
+import { steamReport } from "../lib/steam-sales";
 import RevenueBreakdown from "../components/RevenueBreakdown.astro";
 import DecisionBoard from "../components/DecisionBoard.astro";
 import KdpReport from "../components/KdpReport.astro";
@@ -15,6 +17,7 @@ import "../styles/global.css";
 import "../styles/desk.css";
 const data=validateDesk(snapshot) as typeof snapshot;
 validateKdpReport(kdp);
+const streams = data.revenue.map(stream => stream.id === 'steam' ? {...stream, report: steamReport} : stream);
 const today=localDate();
 const lanes = taskLanes(data.tasks, data.dailyPlan) as Record<'active'|'waiting'|'backburner',(typeof data.tasks)[number][]>;
 const mobilePort = lanes.active.find(task => task.id === 'mr-mobile-ports');
@@ -53,7 +56,8 @@ const healthLabels:Record<string,string>={attention:'Needs attention',moving:'In
       {data.metrics.map(metric=><article class="desk-signal" data-observed-at={metric.observedAt}><span>{metric.label}</span><strong>{metric.id==='wishlist-week'&&'+'}{counts.format(metric.value)}</strong><small>{metric.note}<br />As of {formatDate(localDate(new Date(metric.observedAt)))}<span class="desk-old" data-metric-stale hidden={!isStale(metric.observedAt)}> · Older snapshot</span></small></article>)}
     </section>
     <details class="desk-outlook"><summary><span>Portfolio outlook</span><small>Revenue, milestones & effort</small></summary><DecisionBoard /></details>
-    <RevenueBreakdown streams={data.revenue} />
+    <RevenueBreakdown streams={streams} />
+    <SteamSales />
     <div class="desk-columns">
       <div class="desk-main-column">
         <KdpReport />

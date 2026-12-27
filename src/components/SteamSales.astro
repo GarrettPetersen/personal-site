@@ -1,0 +1,114 @@
+---
+import { days, asOf, start, end, totals, valveCents, developerCents, novemberShareCents, developerPercent } from '../lib/steam-sales';
+import { formatDate } from '../lib/desk.mjs';
+
+const usd = new Intl.NumberFormat('en-US', {style:'currency', currency:'USD'});
+const money = (units: number) => usd.format(units / 10000);
+const date = (day: string) => formatDate(day, {month:'short', day:'numeric'});
+const rows = [
+  ['Gross revenue', money(totals.gross)],
+  ['Refunds & chargebacks', money(-totals.returns)],
+  ['VAT & sales tax', money(totals.tax)],
+  ['Net Steam sales', money(totals.store)],
+  ['Valve share · est.', usd.format(-valveCents / 100)],
+  ['Developer net · est.', usd.format(developerCents / 100)],
+];
+const series = days.map(d => ({...d, net: d.store * developerPercent / 100}));
+const windows = [series, series.slice(-14)];
+---
+<section class="sales" id="steam-sales" aria-labelledby="steam-title">
+  <header>
+    <h2 id="steam-title">Marque & Reprisal · Steam</h2>
+    <span>{date(start)} – {formatDate(end,{month:'short',day:'numeric',year:'numeric'})} · USD</span>
+  </header>
+  <div class="split">
+    <dl>{rows.map(([label,value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+    <div class="plot">
+      <div class="controls">
+        <span>Gross</span><span>Est. net</span>
+        <button type="button" aria-pressed="true">All days</button>
+        <button type="button" aria-pressed="false">Last 14</button>
+      </div>
+      {windows.map((values,index) => {
+        const peak = Math.max(1,...values.map(d=>Math.max(d.gross,d.net)));
+        const step = 10 ** Math.floor(Math.log10(peak));
+        const top = Math.ceil(peak / step) * step;
+        const tick = (amount: number) => '$' + (amount / 10000).toLocaleString('en-US',{maximumFractionDigits:2});
+        const low = Math.min(0,...values.map(d=>Math.min(d.gross,d.net)));
+        const percent = (v:number) => 100 * v / (top-low) + '%';
+        return <div class="window" hidden={index!==0}>
+          <div class="bars">
+            <span class="axis" aria-hidden="true"><span>{tick(top)}</span><span>{tick((top+low)/2)}</span><span>{tick(low)}</span></span>
+            {values.map(d => <button type="button" aria-label={date(d.date)+' · Gross '+money(d.gross)+' · Est. net '+money(d.net)}>
+              {[d.gross,d.net].map(v => <i style={{height:percent(Math.abs(v)),bottom:percent(Math.min(v,0)-low)}}></i>)}
+            </button>)}
+          </div>
+          <div class="dates"><span>{date(values[0]!.date)}</span><span>{date(values[Math.floor(values.length/2)]!.date)}</span><span>{date(end)}</span></div>
+        </div>
+      })}
+      <output></output>
+    </div>
+  </div>
+  <footer><span>Steam direct · Report as of <time datetime={asOf}>{asOf.slice(0,10)} {asOf.slice(11,16)} UTC</time></span>
+    <details><summary>How estimates work</summary>
+      Steam groups refunds with chargebacks and other returns. Net Steam sales already include returns and tax adjustments.
+      November’s statement reports {usd.format(novemberShareCents/100)} for the base game. The total uses that share plus {developerPercent}% of later net Steam sales.
+      Daily estimates use {developerPercent}% throughout. Valve’s estimated share is the balance. Figures round independently. Final payouts can vary.
+    </details>
+  </footer>
+</section>
+<script>
+  const sales = document.querySelector<HTMLElement>('#steam-sales')!;
+  const readout = sales.querySelector('output')!;
+  const tabs = sales.querySelectorAll<HTMLButtonElement>('.controls button');
+  const charts = sales.querySelectorAll<HTMLElement>('.window');
+  charts.forEach((chart, index) => {
+    const bars = chart.querySelectorAll('button');
+    function select(bar: HTMLButtonElement) {
+      sales.querySelector('.selected')?.classList.remove('selected');
+      bar.classList.add('selected');
+      readout.textContent = bar.getAttribute('aria-label');
+    }
+    for (const bar of bars) {
+      for (const event of ['pointerenter','focus','click']) bar.addEventListener(event, () => select(bar));
+    }
+    tabs[index]!.addEventListener('click', () => {
+      charts.forEach((panel,i) => panel.hidden = i !== index);
+      tabs.forEach((tab,i) => tab.setAttribute('aria-pressed', String(i === index)));
+      select(bars[bars.length-1]!);
+    });
+    if (!index) select(bars[bars.length-1]!);
+  });
+</script>
+<style>
+.sales{margin:-1.25rem 0 2rem;padding:1.2rem 1.4rem;border:1px solid var(--desk-line);border-radius:6px;font-size:.72rem}
+header,.split,footer,dl div,.controls,.dates{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+header,footer,.controls{flex-wrap:wrap}
+header,footer,.dates{color:var(--desk-muted);font-size:.65rem}
+h2{font-size:1rem;font-weight:560;letter-spacing:-.03em;margin:0;color:#19202c}
+.split{gap:2rem;margin:1rem 0;align-items:stretch}
+dl{width:34%;margin:0}
+dl div{padding:.33rem 0}
+dd,output{font-variant-numeric:tabular-nums;margin:0}
+dl div:nth-child(4),dl div:last-child{border-top:1px solid var(--desk-line);font-weight:550}
+dl div:last-child{color:var(--desk-green);font-size:.8rem}
+.plot{flex:1;min-width:0}
+.controls{justify-content:flex-start;font-size:.63rem}
+.controls span:before{content:'';display:inline-block;width:.5rem;height:.5rem;border-radius:2px;margin-right:.25rem;background:#abc6ff}
+.controls span+span:before{background:#3157d6}
+button{border:0;background:transparent;color:inherit;cursor:pointer;border-radius:3px;padding:.22rem .35rem}
+.controls button:first-of-type{margin-left:auto}
+button[aria-pressed=true]{background:#eaf0ff;color:#2449bd}
+.window{padding-left:2.65rem}
+.axis{position:absolute;inset:-.32rem calc(100% + .25rem) -.32rem -2.65rem;display:flex;flex-direction:column;justify-content:space-between;text-align:right;font-size:.57rem;color:var(--desk-muted)}
+.bars{position:relative;display:flex;height:6.8rem;margin:.45rem 0 .2rem;border-bottom:1px solid var(--desk-line);background:linear-gradient(#e8ecf3 1px,transparent 1px) 0 0/100% 50%}
+.bars button{flex:1;position:relative;min-width:0;padding:0}
+i{position:absolute;left:10%;width:80%;background:#abc6ff;border-radius:2px 2px 0 0}
+i+i{background:#3157d6}
+.bars button.selected{background:#3157d61a;box-shadow:0 2px #3157d6}
+output{display:block;margin-top:.35rem;font-size:.67rem;text-align:center}
+footer{align-items:baseline}
+details{max-width:38rem;line-height:1.6}
+summary{cursor:pointer;color:#3157d6}
+@media(max-width:800px){.split{flex-direction:column;gap:.65rem}dl{width:100%}.sales{padding:.85rem}.controls{gap:.25rem}output{font-size:.62rem}}
+</style>
