@@ -14,7 +14,9 @@ const rows = [
   ['Developer net · est.', usd.format(developerCents / 100)],
 ];
 const series = days.map(d => ({...d, net: d.store * developerPercent / 100}));
-const windows = [series, series.slice(-14)];
+const windows = [series.slice(-14), series];
+const readout = (day: typeof series[number]) =>
+  date(day.date) + ' · Gross ' + money(day.gross) + ' · Est. net ' + money(day.net);
 ---
 <section class="sales" id="steam-sales" aria-labelledby="steam-title">
   <header>
@@ -26,8 +28,8 @@ const windows = [series, series.slice(-14)];
     <div class="plot">
       <div class="controls">
         <span>Gross</span><span>Est. net</span>
-        <button type="button" aria-pressed="true">All days</button>
-        <button type="button" aria-pressed="false">Last 14</button>
+        <button type="button" aria-pressed="true">Last 14</button>
+        <button type="button" aria-pressed="false">All days</button>
       </div>
       {windows.map((values,index) => {
         const peak = Math.max(1,...values.map(d=>Math.max(d.gross,d.net)));
@@ -35,18 +37,23 @@ const windows = [series, series.slice(-14)];
         const top = Math.ceil(peak / step) * step;
         const tick = (amount: number) => '$' + (amount / 10000).toLocaleString('en-US',{maximumFractionDigits:2});
         const low = Math.min(0,...values.map(d=>Math.min(d.gross,d.net)));
-        const percent = (v:number) => 100 * v / (top-low) + '%';
+        const scale = (value: number) => 100 * value / (top - low);
         return <div class="window" hidden={index!==0}>
           <div class="bars">
             <span class="axis" aria-hidden="true"><span>{tick(top)}</span><span>{tick((top+low)/2)}</span><span>{tick(low)}</span></span>
-            {values.map(d => <button type="button" aria-label={date(d.date)+' · Gross '+money(d.gross)+' · Est. net '+money(d.net)}>
-              {[d.gross,d.net].map(v => <i style={{height:percent(Math.abs(v)),bottom:percent(Math.min(v,0)-low)}}></i>)}
+            {values.map(d => <button type="button" aria-label={readout(d)}>
+              <svg viewBox="0 0 10 100" width="100%" height="100%" preserveAspectRatio="none" aria-hidden="true">
+                {[d.gross, d.net].map((value, i) =>
+                  <rect x="1" width="8" y={scale(top - Math.max(value, 0))}
+                    height={scale(Math.abs(value))} fill={i === 0 ? '#abc6ff' : '#3157d6'} />
+                )}
+              </svg>
             </button>)}
           </div>
           <div class="dates"><span>{date(values[0]!.date)}</span><span>{date(values[Math.floor(values.length/2)]!.date)}</span><span>{date(end)}</span></div>
         </div>
       })}
-      <output></output>
+      <output>{readout(series.at(-1)!)}</output>
     </div>
   </div>
   <footer><span>Steam direct · Report as of <time datetime={asOf}>{asOf.slice(0,10)} {asOf.slice(11,16)} UTC</time></span>
@@ -103,8 +110,7 @@ button[aria-pressed=true]{background:#eaf0ff;color:#2449bd}
 .axis{position:absolute;inset:-.32rem calc(100% + .25rem) -.32rem -2.65rem;display:flex;flex-direction:column;justify-content:space-between;text-align:right;font-size:.57rem;color:var(--desk-muted)}
 .bars{position:relative;display:flex;height:6.8rem;margin:.45rem 0 .2rem;border-bottom:1px solid var(--desk-line);background:linear-gradient(#e8ecf3 1px,transparent 1px) 0 0/100% 50%}
 .bars button{flex:1;position:relative;min-width:0;padding:0}
-i{position:absolute;left:10%;width:80%;background:#abc6ff;border-radius:2px 2px 0 0}
-i+i{background:#3157d6}
+.bars svg{display:block;position:absolute;inset:0}
 .bars button.selected{background:#3157d61a;box-shadow:0 2px #3157d6}
 output{display:block;margin-top:.35rem;font-size:.67rem;text-align:center}
 footer{align-items:baseline}

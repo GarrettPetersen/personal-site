@@ -117,9 +117,16 @@
     "coverage": "US royalties only; all four existing titles. Two complete calendar months."
   },
   "catalogue": {
-    "liveWorks": 4,
+    "liveWorks": 5,
     "totalWorks": 26,
-    "checkedAt": "2026-11-12T20:40:34.000Z",
-    "source": "KDP Bookshelf"
+    "checkedAt": "2026-12-27T20:42:27Z",
+    "source": "Twenty-Four Histories public Kindle catalogue",
+    "titles": [
+      "Records of the Grand Historian",
+      "Book of Han",
+      "Book of Later Han",
+      "Records of the Three Kingdoms",
+      "Book of Jin"
+    ]
   }
 }

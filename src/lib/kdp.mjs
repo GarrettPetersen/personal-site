@@ -40,6 +40,9 @@ export function validateKdpReport(report) {
   require(benchmark.periodStart>=report.periodStart&&benchmark.periodEnd<=report.periodEnd&&benchmark.periodStart<=benchmark.periodEnd,'benchmark outside source window');
   require(benchmark.minMonthlyCents===Math.min(...report.titles.map(t=>t.recentMonthlyUsdCents))&&benchmark.maxMonthlyCents===Math.max(...report.titles.map(t=>t.recentMonthlyUsdCents)),'benchmark and title values disagree');
   const catalogue=report.catalogue;
+  require(Array.isArray(catalogue?.titles) && catalogue.titles.length === catalogue.liveWorks &&
+    catalogue.titles.every(title => typeof title === "string" && title.trim()) &&
+    new Set(catalogue.titles).size === catalogue.liveWorks, "published title list disagrees with catalogue");
   require(catalogue&&units(catalogue.liveWorks)&&Number.isSafeInteger(catalogue.totalWorks)&&catalogue.totalWorks>0&&catalogue.liveWorks<=catalogue.totalWorks&&Number.isFinite(Date.parse(catalogue.checkedAt)),'invalid published catalogue count');
   return report;
 }

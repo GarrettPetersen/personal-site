@@ -6,7 +6,8 @@ const monthMax=Math.max(...report.months.map(m=>m.units));
 const monthName=(month:string)=>new Intl.DateTimeFormat('en-CA',{month:'short',timeZone:'UTC'}).format(new Date(`${month}-01T12:00:00Z`));
 ---
 <section class="kdp-report" aria-labelledby="kdp-report-title">
-  <div class="desk-section-heading"><div><h2 id="kdp-report-title">KDP</h2><p>Export · Jun 1–Nov 12, 2026</p></div><span>{report.totalUnits} units</span></div>
+  <div class="desk-section-heading"><div><h2 id="kdp-report-title">KDP</h2><p>{report.catalogue.titles.join(" · ")}</p></div><span>{report.catalogue.liveWorks} live</span></div>
+  <p class="export-period">Jun 1–Nov 12, 2026 · {report.totalUnits} units across the first four titles. Book of Jin launched later.</p>
   <div class="kdp-charts">
     <figure class="kdp-title-chart"><figcaption>Monthly royalties (USD)<small>Sep–Oct average · US store</small></figcaption>
       <ol>{[...report.titles].sort((a,b)=>b.recentMonthlyUsdCents-a.recentMonthlyUsdCents).map(title=><li><div><span>{title.label}</span><strong>{formatMoney(title.recentMonthlyUsdCents)}</strong></div><svg class="kdp-track" viewBox="0 0 100 6" preserveAspectRatio="none" width="100%" height="6" aria-hidden="true"><rect width={titleMax===0?0:100*title.recentMonthlyUsdCents/titleMax} height="6" /></svg></li>)}</ol>
@@ -17,5 +18,8 @@ const monthName=(month:string)=>new Intl.DateTimeFormat('en-CA',{month:'short',t
     </figure>
   </div>
   <div class="kdp-currency-totals"><span>Royalties</span>{report.currencyTotals.map(total=><div><small>{total.currency}</small><strong>{formatMoney(total.amountCents,total.currency)}</strong></div>)}<small>CAD total above: Amazon FX estimate.</small></div>
-  <div class="book-progress"><div><strong>{report.catalogue.liveWorks} <span>/ {report.catalogue.totalWorks} live</span></strong><span>{report.catalogue.totalWorks-report.catalogue.liveWorks} intros needed</span></div><div class="book-spine" role="img" aria-label={`${report.catalogue.liveWorks} of ${report.catalogue.totalWorks} works published; ${report.catalogue.totalWorks-report.catalogue.liveWorks} remain`}>{Array.from({length:report.catalogue.totalWorks},(_,i)=><span class:list={{published:i<report.catalogue.liveWorks}} />)}</div></div>
+  <div class="book-progress"><div><strong>{report.catalogue.liveWorks} <span>/ {report.catalogue.totalWorks} live</span></strong><span>{report.catalogue.totalWorks-report.catalogue.liveWorks} remaining</span></div><div class="book-spine" role="img" aria-label={`${report.catalogue.liveWorks} of ${report.catalogue.totalWorks} works published; ${report.catalogue.totalWorks-report.catalogue.liveWorks} remain`}>{Array.from({length:report.catalogue.totalWorks},(_,i)=><span class:list={{published:i<report.catalogue.liveWorks}} />)}</div></div>
 </section>
+<style>
+  .export-period { font-size: .7rem; color: var(--desk-muted); }
+</style>

@@ -60,7 +60,6 @@ const healthLabels:Record<string,string>={attention:'Needs attention',moving:'In
     <SteamSales />
     <div class="desk-columns">
       <div class="desk-main-column">
-        <KdpReport />
         <details class="desk-tool"><summary><span>Launch calculator</span></summary><RevenueScenario /></details>
         <details class="desk-task-shelf" id="team-queue"><summary><span>Team queue</span><small>{lanes.active.length} open</small></summary>
           <TaskList tasks={lanes.active} />
@@ -70,6 +69,7 @@ const healthLabels:Record<string,string>={attention:'Needs attention',moving:'In
         <section class="desk-context" aria-labelledby="context-title"><div class="desk-section-heading"><h2 id="context-title">Project context</h2></div>
           {data.projects.map(project=><details class="desk-project" id={project.id}><summary><span>{project.name}<small>{project.stage}</small></span><span class={`desk-status desk-status--${project.health}`}>{healthLabels[project.health]}</span></summary><div class="desk-project__body" id={`${project.id}-context`}><p>{project.summary}</p><dl><div><dt>Blocker</dt><dd>{project.blocker}</dd></div><div><dt>Next</dt><dd>{project.next}</dd></div></dl>{project.id==='marque-and-reprisal'&&<div class="desk-platform"><h3>After Steam: mobile & consoles</h3><p>{data.platformExpansion.model}</p><p>{data.platformExpansion.timing}</p><p>{data.platformExpansion.gates}</p></div>}{project.group==='prototype'&&<p>{data.prototypeStrategy.approach} {data.prototypeStrategy.decision}</p>}<div class="desk-project__bottom">{project.url&&<a href={project.url}>Project site</a>}{project.activity&&<span>Latest code {formatDate(localDate(new Date(project.activity.lastCommitAt)))}</span>}</div></div></details>)}
         </section>
+        <KdpReport />
         {archiveGroups.map(group=><details class="desk-archive"><summary>{group.title}<span>{group.projects.length}</span></summary><ul>{group.projects.map(project=><li><div>{project.url?<a href={project.url}>{project.name}</a>:<span>{project.name}</span>}{project.description&&<p>{project.description}</p>}</div><small>{project.status}</small></li>)}</ul></details>)}
       </div>
       <aside class="desk-side-column" aria-label="Calendar and source checks">
