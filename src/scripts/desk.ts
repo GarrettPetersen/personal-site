@@ -116,3 +116,29 @@ function refreshDates() {
 refreshDates(); renderMonth(); renderAgenda(); revealLinkedTask();
 window.addEventListener("hashchange", revealLinkedTask);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) { refreshDates(); renderMonth(); renderAgenda(selectedDate); } });
+
+function setupSteamSales() {
+  const sales = requiredElement("#steam-sales", HTMLElement);
+  const readout = sales.querySelector('output')!;
+  const tabs = sales.querySelectorAll<HTMLButtonElement>('.controls button');
+  const charts = sales.querySelectorAll<HTMLElement>('.window');
+  charts.forEach((chart, index) => {
+    const bars = chart.querySelectorAll('button');
+    function select(bar: HTMLButtonElement) {
+      sales.querySelector('.selected')?.classList.remove('selected');
+      bar.classList.add('selected');
+      readout.textContent = bar.getAttribute('aria-label');
+    }
+    for (const bar of bars) {
+      for (const event of ['pointerenter','focus','click']) bar.addEventListener(event, () => select(bar));
+    }
+    tabs[index]!.addEventListener('click', () => {
+      charts.forEach((panel,i) => panel.hidden = i !== index);
+      tabs.forEach((tab,i) => tab.setAttribute('aria-pressed', String(i === index)));
+      select(bars[bars.length-1]!);
+    });
+    if (!index) select(bars[bars.length-1]!);
+  });
+}
+
+setupSteamSales();
