@@ -64,11 +64,26 @@ test("telemetry imports only aggregates and rejects missing or invalid observati
   for (const change of [{ schemaVersion: 6 }, { windowDays: 7 }, { generatedAt: "invalid" }, { totals: { players: 62, sessions: 164 } }, { mapIntegrityIssues: [{ reports: -1 }] }]) assert.throws(() => marqueTelemetrySnapshot({ ...payload, ...change }));
 });
 
-test("KDP charts reject mismatched units, currencies and historical benchmarks", () => {
-  assert.equal(validateKdpReport(structuredClone(kdpSnapshot)).schemaVersion,1);
-  for(const mutate of [r=>r.totalUnits++,r=>r.currencyTotals[0].amountCents++,r=>r.currencyTotals.pop(),r=>r.benchmark.maxMonthlyCents++,r=>r.months.reverse(),r=>r.catalogue.liveWorks=r.catalogue.totalWorks+1]){
-    const broken=structuredClone(kdpSnapshot);mutate(broken);
-    assert.throws(()=>validateKdpReport(broken),/KDP report:/);
+test("Kindle catalogue accepts publication details only", () => {
+  validateKdpReport(kdpSnapshot);
+  for (const change of [{months: []}, {benchmark: {}}, {currencyTotals: []},
+    {catalogue: {...kdpSnapshot.catalogue, orders: 1}},
+    {catalogue: {...kdpSnapshot.catalogue, liveWorks: 0}}]) {
+    assert.throws(() => validateKdpReport({...kdpSnapshot, ...change}), /KDP/);
+  }
+});
+
+test("private publishing figures cannot enter earnings, source notes or projections", () => {
+  for (const mutate of [
+    d => d.revenue.push({id:"kdp", projectId:"histories-kdp"}),
+    d => d.metrics.push({id:"kdp-orders", value:1}),
+    d => d.sources.push({id:"kdp-review", note:"10 units"}),
+    d => d.opportunities.find(o=>o.projectId==="histories-kdp").returnNote = "USD 1",
+    d => d.tasks.find(t=>t.projectId==="histories-kdp").note = "2 orders",
+  ]) {
+    const copy = structuredClone(snapshot);
+    mutate(copy);
+    assert.throws(() => validateDesk(copy), /private publishing/);
   }
 });
 
@@ -102,13 +117,13 @@ test("invalid financial assumptions fail instead of showing plausible results", 
   }
 });
 
-const earningsReport = { amountCents: 1912, currency: "CAD", periodStart: "2026-11-01", periodEnd: "2026-11-12", basis: "estimated", observedAt: "2026-11-12T20:40:34Z", source: "Test royalty report" };
+const earningsReport = { amountCents: 2500, currency: "CAD", periodStart: "2026-11-01", periodEnd: "2026-11-12", basis: "estimated", observedAt: "2026-11-12T20:40:34Z", source: "Synthetic earnings" };
 const revenueStream = (id, report) => ({ id, label: id, projectId: null, note: "Test source", report });
 
 test("revenue distinguishes unreported sources from measured zero and refunds", () => {
   assert.deepEqual(summarizeRevenue([revenueStream("missing", null)]), { totals: [], reported: 0, missing: 1 });
-  const result = summarizeRevenue([revenueStream("kdp", earningsReport), revenueStream("zero", { ...earningsReport, amountCents: 0 }), revenueStream("refund", { ...earningsReport, amountCents: -100 }), revenueStream("missing", null)]);
-  assert.equal(result.totals[0].amountCents, 1812);
+  const result = summarizeRevenue([revenueStream("sample", earningsReport), revenueStream("zero", { ...earningsReport, amountCents: 0 }), revenueStream("refund", { ...earningsReport, amountCents: -100 }), revenueStream("missing", null)]);
+  assert.equal(result.totals[0].amountCents, 2400);
   assert.equal(result.reported, 3);
   assert.equal(result.missing, 1);
   assert.equal(formatMoney(-100, "CAD"), "-$1");
@@ -116,20 +131,20 @@ test("revenue distinguishes unreported sources from measured zero and refunds", 
 
 test("revenue never adds incompatible currencies, periods or reporting bases", () => {
   const result = summarizeRevenue([
-    revenueStream("kdp", earningsReport),
+    revenueStream("sample", earningsReport),
     revenueStream("usd", { ...earningsReport, currency: "USD" }),
     revenueStream("earlier", { ...earningsReport, periodEnd: "2026-11-11" }),
     revenueStream("final", { ...earningsReport, basis: "finalized" }),
   ]);
   assert.equal(result.totals.length, 4);
-  assert.ok(result.totals.every((total) => total.amountCents === 1912));
+  assert.ok(result.totals.every((total) => total.amountCents === 2500));
 });
 
 test("incomplete or invalid revenue evidence fails before publication", () => {
   for (const change of [{ amountCents: 1.1 }, { currency: undefined }, { currency: "XXX" }, { currency: "JPY" }, { periodEnd: "2026-02-30" }, { periodStart: "2026-11-13" }, { basis: "cash" }, { observedAt: "2026-11-11T20:00:00Z" }, { source: "" }]) {
-    assert.throws(() => summarizeRevenue([revenueStream("kdp", { ...earningsReport, ...change })]));
+    assert.throws(() => summarizeRevenue([revenueStream("sample", { ...earningsReport, ...change })]));
   }
-  assert.throws(() => summarizeRevenue([revenueStream("kdp", undefined)]), /explicitly unreported/);
+  assert.throws(() => summarizeRevenue([revenueStream("sample", undefined)]), /explicitly unreported/);
   assert.throws(() => summarizeRevenue([revenueStream("same", earningsReport), revenueStream("same", earningsReport)]), /duplicate/);
   assert.throws(() => summarizeRevenue([revenueStream("large", { ...earningsReport, amountCents: Number.MAX_SAFE_INTEGER }), revenueStream("extra", earningsReport)]), /safe numeric/);
   const broken = structuredClone(snapshot);

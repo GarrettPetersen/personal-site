@@ -311,11 +311,11 @@
     {
       "id": "kdp-report-analyzed",
       "projectId": "histories-kdp",
-      "title": "KDP sales mapped",
+      "title": "KDP report reviewed",
       "owner": "Codex",
       "priority": "later",
-      "source": "Reconciled KDP export",
-      "note": "Reconciled 58 net paid units, separate native-currency totals and the historical monthly title benchmark. Selected aggregates are published on the desk.",
+      "source": "Publishing review",
+      "note": "Completed the private publishing review.",
       "status": "done",
       "due": null,
       "checkedAt": "2026-11-12T22:15:20.243Z",
@@ -3324,12 +3324,6 @@
       "note": "Hosted runtime checks failed at earlier f8e22924. The release record reports passing package tests and macOS launches at shipped 853d4588. Steamworks confirms the matching default builds."
     },
     {
-      "id": "kdp-publishing",
-      "label": "KDP publishing",
-      "checkedAt": "2026-12-17T16:02:50.648Z",
-      "note": "All-book Royalties Estimator shows CA$278.12 for Jun 1–Aug 29, CA$246.30 for Aug 30–Nov 27 and CA$96.14 for Nov 28–Dec 17. December to date is CA$86.74. The detailed export ends Nov 12."
-    },
-    {
       "id": "kdp-introductions",
       "label": "KDP introduction backlog",
       "checkedAt": "2026-11-12T20:52:22.000Z",
@@ -3346,12 +3340,6 @@
       "label": "M&R platform plan",
       "checkedAt": "2026-11-27T15:58:20.030Z",
       "note": "A partner-led console option is ready for a preliminary fit screen. Public console releases establish a publishing track record. Fit for this runtime, project-specific terms and support remain unverified."
-    },
-    {
-      "id": "kdp-export",
-      "label": "KDP export analysis",
-      "checkedAt": "2026-11-12T22:15:20.243Z",
-      "note": "June 1–November 12 export reconciled between Combined Sales and Summary: 58 net paid units. Native currencies remain separate. The title benchmark uses September–October USD royalties only; it is historical evidence, not a new-title forecast."
     },
     {
       "id": "effort-estimates",
@@ -3504,21 +3492,6 @@
   },
   "revenue": [
     {
-      "id": "kdp",
-      "label": "KDP ebooks",
-      "projectId": "histories-kdp",
-      "note": "Dec 1–17: CA$86.74 estimated · November estimate: CA$47.64.",
-      "report": {
-        "amountCents": 62056,
-        "currency": "CAD",
-        "periodStart": "2026-06-01",
-        "periodEnd": "2026-12-17",
-        "basis": "estimated",
-        "observedAt": "2026-12-17T16:02:50.648Z",
-        "source": "KDP Royalties Estimator · all books & marketplaces"
-      }
-    },
-    {
       "id": "steam",
       "label": "Steam · Marque & Reprisal",
       "projectId": "marque-and-reprisal",
@@ -3585,12 +3558,9 @@
       "name": "KDP · next book",
       "kind": "Earn",
       "priority": "later",
-      "returnKind": "kdp-history",
-      "returnNote": "Historical / title / month · US",
-      "demand": {
-        "level": 2,
-        "label": "Sales history"
-      },
+      "returnKind": "unknown",
+      "returnNote": "Private publishing review",
+      "demand": null,
       "delivery": {
         "level": 2,
         "label": "Five published titles"

@@ -129,6 +129,19 @@ export function validateDesk(data) {
     required(project.repo === null || /^[\w.-]+\/[\w.-]+$/.test(project.repo), "invalid repository");
     required(project.activity !== undefined && (project.activity !== null || project.repo === null), "repository projects need activity evidence");
   }
+  const publishingTerms = /\b(?:kdp|kindle|ebooks?|royalt(?:y|ies))\b/i;
+  required(Array.isArray(data.revenue), "missing revenue ledger");
+  for (const stream of data.revenue) {
+    required(!publishingTerms.test(JSON.stringify(stream)), "private publishing revenue");
+  }
+  for (const group of [data.sources, data.projects, data.metrics, data.tasks, data.events, data.archive, data.opportunities, [data.dailyPlan], [data.brief]]) {
+    for (const item of group) {
+      const content = JSON.stringify(item);
+      if (publishingTerms.test(content)) {
+        required(!/(?:[$€£¥]|\b(?:CAD|USD|EUR|GBP|royalt(?:y|ies)|orders?|units?|payouts?|sales volume)\b|\w*Cents|totalUnits|currencyTotals|salesCount|\d+\s+(?:sales|copies))/i.test(content), "private publishing data");
+      }
+    }
+  }
   summarizeRevenue(data.revenue);
   for (const stream of data.revenue) required(stream.projectId === null || ids.has(stream.projectId), "unknown revenue project");
   required(Array.isArray(data.opportunities)&&data.opportunities.length>0,"missing next-commitment decisions");
@@ -137,8 +150,11 @@ export function validateDesk(data) {
     required(id(opportunity.id)&&!opportunityIds.has(opportunity.id)&&ids.has(opportunity.projectId),"invalid decision reference");
     opportunityIds.add(opportunity.id);
     for(const field of ["name","returnNote","timing","effort","effortNote","effortAssumptions","gate"])required(text(opportunity[field]),`decision needs ${field}`);
-    required(["Earn","Learn"].includes(opportunity.kind)&&["now","next","later"].includes(opportunity.priority)&&["steam-scenario","kdp-history","unknown"].includes(opportunity.returnKind),"invalid decision category");
-    for(const evidence of [opportunity.demand,opportunity.delivery])required(evidence&&Number.isInteger(evidence.level)&&evidence.level>=0&&evidence.level<=3&&text(evidence.label),"invalid qualitative evidence");
+    required(["Earn","Learn"].includes(opportunity.kind)&&["now","next","later"].includes(opportunity.priority)&&["steam-scenario","unknown"].includes(opportunity.returnKind),"invalid decision category");
+    const publishing = opportunity.projectId === "histories-kdp";
+    if (publishing) required(opportunity.demand === null && opportunity.returnKind === "unknown", "private publishing evidence");
+    const signals = publishing ? [opportunity.delivery] : [opportunity.demand, opportunity.delivery];
+    for(const evidence of signals)required(evidence&&Number.isInteger(evidence.level)&&evidence.level>=0&&evidence.level<=3&&text(evidence.label),"invalid qualitative evidence");
     required(Array.isArray(opportunity.milestones)&&opportunity.milestones.length>=2&&opportunity.milestones.filter(s=>s.state==='next').length===1,"a decision needs one next gate");
     for(const step of opportunity.milestones)required(text(step.label)&&["done","next","later"].includes(step.state),"invalid milestone");
   }
