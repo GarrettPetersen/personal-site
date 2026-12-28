@@ -3017,6 +3017,20 @@
       "title": "Flying Colours published",
       "source": "Steam News and itch.io devlog · Marque & Reprisal",
       "note": "Ports show faction colours on the minimap and captain’s chart in the full game and demo."
+    },
+    {
+      "id": "marque-clear-of-the-riverbank-2026-12-27",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-28T16:09:04.916Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": "2026-12-27",
+      "completionKind": null,
+      "owner": "Release team",
+      "status": "done",
+      "title": "Clear of the Riverbank published",
+      "source": "Steam News and itch.io devlog · Marque & Reprisal",
+      "note": "In the full game and demo, the crew can steer clear of river bends and help grounded ships get back into the water."
     }
   ],
   "metrics": [
