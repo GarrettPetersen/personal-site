@@ -3031,6 +3031,20 @@
       "title": "Clear of the Riverbank published",
       "source": "Steam News and itch.io devlog · Marque & Reprisal",
       "note": "In the full game and demo, the crew can steer clear of river bends and help grounded ships get back into the water."
+    },
+    {
+      "id": "marque-flags-above-the-fleet-2026-12-29",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-29T16:18:59.947Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": "2026-12-29",
+      "completionKind": null,
+      "owner": "Release team",
+      "status": "done",
+      "title": "Flags Above the Fleet published",
+      "source": "Steam News and itch.io devlog · Marque & Reprisal",
+      "note": "In the full game and demo, the targeted ship’s flag stays visible above nearby sails."
     }
   ],
   "metrics": [
