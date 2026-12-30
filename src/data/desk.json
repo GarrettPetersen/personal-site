@@ -10,7 +10,7 @@
       "health": "moving",
       "stage": "Live · Steam Deck Playable",
       "summary": "Build for history and sailing enthusiasts; prioritize long-term play and word of mouth.",
-      "next": "Use existing footage for the holiday sale. Casting and script are complete. Finish the trailer after recording. Next for platform expansion: test native builds on iOS and Android.",
+      "next": "Use existing footage for the holiday sale. Cut the trailer to the recorded narration, then pitch it for coverage. Test native builds on iOS and Android next.",
       "blocker": "Workshop promotion needs a clean public install and measurable reach.",
       "repo": "GarrettPetersen/polyglobe",
       "url": "https://marque-and-reprisal.com/",
@@ -2685,7 +2685,7 @@
       "id": "studio-steam-publisher-transition",
       "projectId": null,
       "priority": "next",
-      "checkedAt": "2026-12-26T16:19:00.812Z",
+      "checkedAt": "2026-12-30T16:24:43.249Z",
       "due": null,
       "completedOn": null,
       "completionKind": null,
@@ -2694,7 +2694,7 @@
       "status": "open",
       "lane": "waiting",
       "source": "Studio publisher onboarding milestone",
-      "note": "Studio partner review is pending. Gather the remaining documents while store assets are prepared. Transfer the existing game after approval."
+      "note": "Studio partner review is pending. Prepare store assets while waiting for approval."
     },
     {
       "id": "marque-steam-short-description-updated",
@@ -2950,7 +2950,7 @@
       "id": "marque-voiceover-trailer-production",
       "projectId": "marque-and-reprisal",
       "priority": "next",
-      "checkedAt": "2026-12-24T16:17:44.417Z",
+      "checkedAt": "2026-12-30T16:24:43.249Z",
       "due": null,
       "completedOn": null,
       "completionKind": null,
@@ -2959,7 +2959,7 @@
       "lane": "waiting",
       "title": "Produce the voiced M&R trailer",
       "source": "Trailer production milestone",
-      "note": "Plan gameplay captures against the final script, then complete the edit once the approved voice recording arrives. Keep holiday promotion independent of the recording."
+      "note": "Narration received. Match gameplay footage to the voice track and finish the cut."
     },
     {
       "id": "studio-steam-partner-application-submitted",
@@ -3045,6 +3045,34 @@
       "title": "Flags Above the Fleet published",
       "source": "Steam News and itch.io devlog · Marque & Reprisal",
       "note": "In the full game and demo, the targeted ship’s flag stays visible above nearby sails."
+    },
+    {
+      "id": "marque-mediterranean-chart-2026-12-29",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-30T16:24:43.249Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": "2026-12-29",
+      "completionKind": null,
+      "owner": "Release team",
+      "status": "done",
+      "title": "Mediterranean Demo – Chart fix published",
+      "source": "itch.io devlog · Marque & Reprisal",
+      "note": "The chart now recovers sooner if it warps again as fog lifts."
+    },
+    {
+      "id": "marque-colony-save-2026-12-29",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2026-12-30T16:24:43.249Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": "2026-12-29",
+      "completionKind": null,
+      "owner": "Release team",
+      "status": "done",
+      "title": "Colony save fixes published",
+      "source": "Steam News · Marque & Reprisal",
+      "note": "Reloading a save preserves the economy after Roanoke disappears or an expedition pauses. Developing Nagasaki no longer resets fleets on reload."
     }
   ],
   "metrics": [
@@ -3699,14 +3727,14 @@
     }
   ],
   "dailyPlan": {
-    "date": "2026-12-26",
-    "checkedAt": "2026-12-26T16:19:00.812Z",
+    "date": "2026-12-30",
+    "checkedAt": "2026-12-30T16:24:43.249Z",
     "taskIds": [
       "marque-prepare-holiday-discount-promotion",
       "bombshells-steam-page"
     ],
     "focus": "If you have 15 minutes, share the M&R discount with an existing gameplay clip. Save a longer block for Bombshells Steam page assets.",
-    "basis": "The discount is scheduled to end January 8. The trailer recording and studio partner approval are pending."
+    "basis": "The discount ends January 8. Trailer narration is in hand. Studio partner approval is pending."
   },
   "telemetry": {
     "observedAt": "2026-12-17T16:01:03.333Z",
