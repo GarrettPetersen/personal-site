@@ -3073,6 +3073,20 @@
       "title": "Colony save fixes published",
       "source": "Steam News · Marque & Reprisal",
       "note": "Reloading a save preserves the economy after Roanoke disappears or an expedition pauses. Developing Nagasaki no longer resets fleets on reload."
+    },
+    {
+      "id": "marque-knights-samurai-2026-12-31",
+      "projectId": "marque-and-reprisal",
+      "checkedAt": "2027-01-01T16:47:25.309Z",
+      "priority": "next",
+      "due": null,
+      "completedOn": "2026-12-31",
+      "completionKind": null,
+      "owner": "Release team",
+      "status": "done",
+      "title": "Knights & Samurai published",
+      "source": "Steam News · Marque & Reprisal",
+      "note": "Twelve courts offer fifteen honours. Swearing allegiance voids foreign letters of marque."
     }
   ],
   "metrics": [
